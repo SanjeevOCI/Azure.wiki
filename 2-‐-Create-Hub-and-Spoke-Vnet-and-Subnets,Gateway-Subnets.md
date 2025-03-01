@@ -52,3 +52,19 @@
 ![Create Vnet and Subnets_24](https://github.com/user-attachments/assets/2b527092-61db-4706-a334-c807f1fa67c3)
 
 ![Create Vnet and Subnets_25](https://github.com/user-attachments/assets/ff661f49-ef4c-43dc-99d0-77ad5a440f36)
+
+![Create Vnet and Subnets_26](https://github.com/user-attachments/assets/926a733c-c924-4105-9734-59e19a0c0ffe)
+
+![Create Vnet and Subnets_27](https://github.com/user-attachments/assets/5aa32484-d7d0-4703-8d4a-98e9fa9083ec)
+
+![Create Vnet and Subnets_28](https://github.com/user-attachments/assets/a6f42268-c02f-4891-a056-a16a2a8c54f1)
+
+![Create Vnet and Subnets_29](https://github.com/user-attachments/assets/95b26fac-699a-46c1-96d1-1fb88a35a192)
+
+![Create Vnet and Subnets_30](https://github.com/user-attachments/assets/168cbca8-a336-4851-b31f-17c447298935)
+
+![Create Vnet and Subnets_31](https://github.com/user-attachments/assets/328fc690-d8a9-4d92-9e6b-fa59a9b87c86)
+
+![Create Vnet and Subnets_32](https://github.com/user-attachments/assets/42b18049-87a4-4673-8e31-7b5dea06fdab)
+
+
