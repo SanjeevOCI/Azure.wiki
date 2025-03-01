@@ -20,3 +20,35 @@
 ![Create Vnet and Subnets_10](https://github.com/user-attachments/assets/1154aedc-03f3-4bc5-bdc9-fa42317f3849)
 
 ![Create Vnet and Subnets_11](https://github.com/user-attachments/assets/9f7f9494-05c0-42cc-9b72-b974587c06fa)
+
+![Create Vnet and Subnets_12](https://github.com/user-attachments/assets/2eac50fb-58a2-40d9-82cb-5a86f1405e21)
+
+![Create Vnet and Subnets_13](https://github.com/user-attachments/assets/cd06d4b0-dd0d-4f9b-804d-37e0a726c2db)
+
+![Create Vnet and Subnets_14](https://github.com/user-attachments/assets/0e74e4ee-426f-4d26-9636-37f96c8a8cd7)
+
+![Create Vnet and Subnets_15](https://github.com/user-attachments/assets/be43231c-e8c8-4a92-a0db-bc11099c576a)
+
+![Create Vnet and Subnets_16](https://github.com/user-attachments/assets/daeaf446-c8c4-47cf-a967-4abd7653d724)
+
+![Create Vnet and Subnets_17](https://github.com/user-attachments/assets/dab24ac2-70d5-4670-9eb9-c380f075c4e3)
+
+![Create Vnet and Subnets_18](https://github.com/user-attachments/assets/150f205c-6aa3-4e62-b930-283aed989c61)
+
+![Create Vnet and Subnets_19](https://github.com/user-attachments/assets/a4e1b6fc-3bfd-41e9-9d74-660799a89517)
+
+![Create Vnet and Subnets_20](https://github.com/user-attachments/assets/7925eb2c-b9f2-45e6-b488-fbec2c9be736)
+
+![Create Vnet and Subnets_21](https://github.com/user-attachments/assets/0348467d-a8a2-40dd-917b-c9d565816102)
+
+![Create Vnet and Subnets_22](https://github.com/user-attachments/assets/2cd9344a-3fc6-44ad-a85b-7a5c7ac2d65d)
+
+![Create Vnet and Subnets_23](https://github.com/user-attachments/assets/b61f4907-b933-42b6-bb5f-c647cca66b99)
+
+![Create Vnet and Subnets_23_1](https://github.com/user-attachments/assets/06596230-2c40-4a48-8cb5-5530d3b645a8)
+
+![Create Vnet and Subnets_23_2](https://github.com/user-attachments/assets/22a11ff4-ce45-4415-85ec-2afccfcba256)
+
+![Create Vnet and Subnets_24](https://github.com/user-attachments/assets/2b527092-61db-4706-a334-c807f1fa67c3)
+
+![Create Vnet and Subnets_25](https://github.com/user-attachments/assets/ff661f49-ef4c-43dc-99d0-77ad5a440f36)
