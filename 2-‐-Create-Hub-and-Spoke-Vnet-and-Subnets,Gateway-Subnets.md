@@ -13,3 +13,10 @@
 
 ![Create Vnet and Subnets_7](https://github.com/user-attachments/assets/0497ec53-472a-4e2c-aa15-660ead6ffce3)
 
+![Create Vnet and Subnets_8](https://github.com/user-attachments/assets/2dac981c-4831-4fab-ac8f-88a1af519529)
+
+![Create Vnet and Subnets_9](https://github.com/user-attachments/assets/58696aed-2585-4809-8df3-33c36b49856a)
+
+![Create Vnet and Subnets_10](https://github.com/user-attachments/assets/1154aedc-03f3-4bc5-bdc9-fa42317f3849)
+
+![Create Vnet and Subnets_11](https://github.com/user-attachments/assets/9f7f9494-05c0-42cc-9b72-b974587c06fa)
