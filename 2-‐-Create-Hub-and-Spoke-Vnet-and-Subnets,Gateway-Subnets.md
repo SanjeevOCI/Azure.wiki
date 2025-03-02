@@ -61,6 +61,12 @@
 
 ![Create Vnet and Subnets_28](https://github.com/user-attachments/assets/a6f42268-c02f-4891-a056-a16a2a8c54f1)
 
+### Updated Hub & Spoke Vnet and Subnets
+
+![1_HUB_Vnet_Subnet](https://github.com/user-attachments/assets/02502768-4d7a-45b8-8723-a550429dd34f)
+
+![1_Spoke_Vnet_Subnet](https://github.com/user-attachments/assets/8f13dc20-1c51-4aee-b6ac-a116149d0830)
+
 ![Create Vnet and Subnets_29](https://github.com/user-attachments/assets/95b26fac-699a-46c1-96d1-1fb88a35a192)
 
 ![Create Vnet and Subnets_30](https://github.com/user-attachments/assets/168cbca8-a336-4851-b31f-17c447298935)
