@@ -1,4 +1,6 @@
 
+![Azure_Hub_and_Spoke_Diagram](https://github.com/user-attachments/assets/d14fe4e3-1ecf-4bce-9261-e1e19c50126d)
+
 ![Create Vnet and Subnets_1](https://github.com/user-attachments/assets/cef9f644-9ce1-448e-b0d9-3a50f3f5eff7)
 
 ![Create Vnet and Subnets_2](https://github.com/user-attachments/assets/efec729b-e4cc-4d7d-b8db-dc5672837d6e)
