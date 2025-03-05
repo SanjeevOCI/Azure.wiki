@@ -37,7 +37,8 @@
 
 ![3_Virtual_Machine_Creation_19](https://github.com/user-attachments/assets/6f7c5c22-9deb-4765-a663-2ed2703f5a69)
 
-![3_Virtual_Machine_Creation_20](https://github.com/user-attachments/assets/941207fd-0115-4241-b6f3-a54543683e90)
+![3_Virtual_Machine_Creation_20](https://github.com/user-attachments/assets/d19bb12e-1166-4c8e-b496-705d1c2701a1)
+
 
 
 
