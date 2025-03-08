@@ -8,6 +8,28 @@ Utilize the **Azure Pricing Calculator** to estimate migration costs from **OCI 
 ### **2. Activities & Assignments**  
 📌 *Tasks and responsibilities assigned to respective teams.*  
 
+Step | Activity | Responsible Team
+-- | -- | --
+1.1 | Cost Estimation using Azure Pricing Calculator | Architect
+2.1 | Document OCI Inventory | Architect
+2.2 | Plan Network Architecture in Azure | Architect
+2.3 | Obtain Sign-Off on Network Plan | Architect, Stakeholders
+2.4 | Implement Landing Zone in Azure | Architect
+2.5 | Provision App & Database Services | Architect
+2.6 | Establish OCI-Azure Connectivity | Architect
+2.7 | Request Data Sharing for Migration | App/DB Admin
+2.8 | Execute Data Transfer from OCI to Azure | Architect
+2.9 | Configure Application & Database in Azure | App/DB Admin
+2.10 | Validate Subnet Interconnectivity | Architect
+2.11 | Perform Application & Database Testing | Testing Team
+2.12 | Set Up Development Environment | Dev Team
+2.13 | Configure Test/UAT Environment | Testing Team
+2.14 | Deploy Production Environment | Prod/Testing Team
+2.15 | Execute Final Cutover to Azure | All Teams
+2.16 | Conduct Go/No-Go Review | All Teams, Client
+2.17 | Confirm Migration Completion & Post-Migration Review | All Teams
+
+
 ### **3. Migration Process - Step by Step**  
 
 #### **3.1 Inventory Documentation (Architect)**  
