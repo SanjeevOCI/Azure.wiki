@@ -98,3 +98,7 @@
 ![FastConnect to ExpressRoute_49](https://github.com/user-attachments/assets/02603fab-2a70-40dd-bb09-3af6ff09a922)
 
 ![FastConnect to ExpressRoute_50](https://github.com/user-attachments/assets/66403017-bb03-43ee-aee2-ffa3debfa2c2)
+
+![FastConnect to ExpressRoute_51](https://github.com/user-attachments/assets/eff6bcbe-95f5-418d-906d-9c1f6aaa8744)
+
+![FastConnect to ExpressRoute_52](https://github.com/user-attachments/assets/1e9b862d-dfca-49d5-a1e3-5a312a8bb19e)
