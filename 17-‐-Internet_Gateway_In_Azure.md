@@ -1,4 +1,4 @@
-Scenario 1 : Reaching to any specific IP of Google
+## Scenario 1 : Reaching to any specific IP of Google
 
 By default Azure Internet Gateway gets attached to VM, when we create a VM on a public subnet.
 
@@ -40,6 +40,14 @@ We have added the specific IP of google into the rule and now we can see we able
 
 ![17_Internet_Gateway_Azure_8](https://github.com/user-attachments/assets/f321d9ed-0631-4e37-a73c-17cdd55562c2)
 
+
+## Scenario 2: Reaching to VM from Personal Laptop Only
+
+For connecting to the VM from only our personal laptop , then we have to add a rule and give the source to our IP only.
+
+Now we can only connect to VM through our personal laptop only.
+
+![17_Internet_Gateway_Azure_9](https://github.com/user-attachments/assets/eb5830c8-9c87-4cae-bb88-23f9c093ff1b)
 
 
 
