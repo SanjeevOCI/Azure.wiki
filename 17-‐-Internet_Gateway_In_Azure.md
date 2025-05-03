@@ -33,12 +33,14 @@ After adding this rule, we can see that now we are not able to ping google.com
 
 2. Now we have to allow this specific IP of google from which we want the access to internet, add below rule.
 
-![17_Internet_Gateway_Azure_7](https://github.com/user-attachments/assets/ad0e3931-72cf-4b39-bbb2-b401922ade27)
+![17_Internet_Gateway_Azure_7](https://github.com/user-attachments/assets/5d6459ea-9922-428e-9b16-0ac9f92b8982)
 
 
 We have added the specific IP of google into the rule and now we can see we able to ping that specific IP
 
-![17_Internet_Gateway_Azure_8](https://github.com/user-attachments/assets/9e8c0808-46a4-4cab-9670-8064c398706e)
+![17_Internet_Gateway_Azure_8](https://github.com/user-attachments/assets/f321d9ed-0631-4e37-a73c-17cdd55562c2)
+
+
 
 
 
