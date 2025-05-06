@@ -1,4 +1,4 @@
-Here’s a refined version with better readability and structure:  
+OCI to Azure Migration Steps:  
 
 ---
 
