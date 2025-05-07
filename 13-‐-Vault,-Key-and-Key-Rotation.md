@@ -24,9 +24,9 @@ In the Azure Portal, Go to “Key Vaults” and select the Key Vault.
 
 In the Key Vault settings, select “Keys” and click on “+Generate/Import”.
 
-![13_Vault_Key_and_Key_Rotation_4](https://github.com/user-attachments/assets/b754e854-dde0-4f3d-bc88-8d116e6480dd)
+![13_Vault_Key_and_Key_Rotation_4](https://github.com/user-attachments/assets/7c4c7ecd-063b-4dbe-80a2-047f27e1694c)
 
-`The error message "The operation is not allowed by RBAC. If role assignments were recently changed, please wait several minutes for role assignments to become effective." indicates that our Azure user/account does not have the required RBAC (Role-Based Access Control) permissions to perform the action (e.g., generate/import keys) in the Azure Key Vault.`
+**The error message "The operation is not allowed by RBAC. If role assignments were recently changed, please wait several minutes for role assignments to become effective." indicates that our Azure user/account does not have the required RBAC (Role-Based Access Control) permissions to perform the action (e.g., generate/import keys) in the Azure Key Vault.**
 
 To fix this, 
 
@@ -35,7 +35,7 @@ To fix this,
 ![Vault_Key_and_Key_Rotation_Error_Resolution_1](https://github.com/user-attachments/assets/4ea42ea9-c3a3-497e-b266-43162f9a3be4)
 
 
-2. As Azure RBAC is being used, we need to assign Key Vault Administrator (Full access) or Key Vault Crypto Officer (for keys only). we will go with Key Vault Administrator role.
+2. As Azure RBAC is being used, we need to assign Key Vault Administrator (Full access) or Key Vault Crypto Officer (for keys only). **we will go with Key Vault Administrator role.**
 
 3. To assign the role, Navigate to Key Vault --> Access control (IAM) --> Click + Add --> Add role assignment --> Select "Key Vault Administrator" --> Assign to your user account, group, or service principal --> Click Save.
 
