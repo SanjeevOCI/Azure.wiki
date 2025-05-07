@@ -59,7 +59,7 @@ After that we have to click on “Review + Create” and click on “Create”.
 ![8_Monitoring_Metrics_Alert_Setup_10](https://github.com/user-attachments/assets/3e82f3fe-77b5-4f2c-aa84-73e5d8824eb4)
 
 
-Once the alert is set, we will receive an alert on the email we added above.
+### Once the alert is set, we will receive an alert on the email we added above.
 
 ![8_Monitoring_Metrics_Alert_Setup_12](https://github.com/user-attachments/assets/a2566be2-5f60-4a87-9b6d-fec9055acf92)
 
