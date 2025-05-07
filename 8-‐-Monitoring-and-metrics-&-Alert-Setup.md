@@ -1,34 +1,30 @@
-
-Monitoring and metrics & Alert Setup
-
-![8_Monitoring_Metrics_Alert_Setup_1](https://github.com/user-attachments/assets/c474c39a-aec8-45f6-91b9-a85d395cc7b0)
+## Monitoring and metrics & Alert Setup
 
 
 Navigate to the VM, select “Monitoring” then click on “Insights”.
 
-![8_Monitoring_Metrics_Alert_Setup_2](https://github.com/user-attachments/assets/911e55ca-8812-4ba0-94c7-38e9fb80291c)
+![8_Monitoring_Metrics_Alert_Setup_1](https://github.com/user-attachments/assets/c474c39a-aec8-45f6-91b9-a85d395cc7b0)
 
 
 Click on Enable, In the “Monitor Configuration” click on “Configure”.
 
-![8_Monitoring_Metrics_Alert_Setup_3](https://github.com/user-attachments/assets/6c54173d-060a-4fb6-ba31-7c4cfec1f7b3)
+![8_Monitoring_Metrics_Alert_Setup_2](https://github.com/user-attachments/assets/911e55ca-8812-4ba0-94c7-38e9fb80291c)
 
 
 Once the monitoring is configure , we can go into the VM , click on “Monitoring” then select “Insights”, click on “Analyze Data”
+
+![8_Monitoring_Metrics_Alert_Setup_3](https://github.com/user-attachments/assets/6c54173d-060a-4fb6-ba31-7c4cfec1f7b3)
 
 Now we can see the performance details of the VM.
 
 ![8_Monitoring_Metrics_Alert_Setup_4](https://github.com/user-attachments/assets/7743fa45-3945-4081-b1f2-9abad788be55)
 
 
-
-
-
-
 View Metrics
 In the VM, select “Monitoring, click on “Metrics” and select the required details.
 
 ![8_Monitoring_Metrics_Alert_Setup_5](https://github.com/user-attachments/assets/cfc9add2-09d4-4df9-9496-e0e36783f649)
+
 
 Create Alerts
 In the VM, select “Monitoring” then click on “Alerts”.
