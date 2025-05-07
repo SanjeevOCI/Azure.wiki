@@ -26,8 +26,31 @@ In the Key Vault settings, select “Keys” and click on “+Generate/Import”
 
 ![13_Vault_Key_and_Key_Rotation_4](https://github.com/user-attachments/assets/b754e854-dde0-4f3d-bc88-8d116e6480dd)
 
+`The error message "The operation is not allowed by RBAC. If role assignments were recently changed, please wait several minutes for role assignments to become effective." indicates that our Azure user/account does not have the required RBAC (Role-Based Access Control) permissions to perform the action (e.g., generate/import keys) in the Azure Key Vault.`
 
-Fill the required details and click on “Create”.
+To fix this, 
+
+1. Navigate to Key Vault --> Access Configuration --> Check if it's using Azure RBAC or Vault access policy.
+
+![Vault_Key_and_Key_Rotation_Error_Resolution_1](https://github.com/user-attachments/assets/4ea42ea9-c3a3-497e-b266-43162f9a3be4)
+
+
+2. As Azure RBAC is being used, we need to assign Key Vault Administrator (Full access) or Key Vault Crypto Officer (for keys only). we will go with Key Vault Administrator role.
+
+3. To assign the role, Navigate to Key Vault --> Access control (IAM) --> Click + Add --> Add role assignment --> Select "Key Vault Administrator" --> Assign to your user account, group, or service principal --> Click Save.
+
+![Vault_Key_and_Key_Rotation_Error_Resolution_2](https://github.com/user-attachments/assets/d3025bfe-5f15-4280-9e90-42721a5e998e)
+
+![Vault_Key_and_Key_Rotation_Error_Resolution_7](https://github.com/user-attachments/assets/9b690f17-478b-4921-ab46-764e03e1a71f)
+
+
+4. RBAC assignments can take 5–10 minutes to take effect. Wait a few minutes before retrying.
+
+5. After few minutes, Navigate to Key Vault settings, select “Keys” and click on “+Generate/Import”. **We do not see the error message now.**
+
+6. Fill the required details and click on “Create”.
+
+![Vault_Key_and_Key_Rotation_Error_Resolution_8](https://github.com/user-attachments/assets/31be0914-4c64-465a-8e02-518f3f38846b)
 
 ![Vault_Key_and_Key_Rotation_Error_Resolution_9](https://github.com/user-attachments/assets/74114217-2ee8-4491-84c6-d9ebbe4c7e34)
 
