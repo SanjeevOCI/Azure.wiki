@@ -1,4 +1,4 @@
-### **Azure CLI: A Comprehensive Guide**
+### **Azure CLI**
 
 ---
 
@@ -148,7 +148,7 @@ az account set --subscription "<subscription-id>"
 
 ---
 
-### **Steps to Practice Azure CLI Manually**
+### **Steps to access Azure CLI**
 
 #### **Step 1: Install Azure CLI**
 - Follow the installation steps for your platform (Windows, macOS, Linux, or Docker).
