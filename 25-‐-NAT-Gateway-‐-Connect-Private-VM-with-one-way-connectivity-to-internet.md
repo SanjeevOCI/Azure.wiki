@@ -37,6 +37,9 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
    - **Public IP**: **None** (to ensure the VM is private).
 3. Complete the setup and deploy the VM.
 
+![NAT_Gateway_3](https://github.com/user-attachments/assets/483094be-3bc5-436d-8a5f-719fc9f45568)
+
+
 ---
 
 #### **Step 3: Create a NAT Gateway**
@@ -47,6 +50,9 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
    - **Subnet Association**: Associate the NAT Gateway with the **Public Subnet** (`10.0.2.0/24`).
 3. Click **Create** to deploy the NAT Gateway.
 
+![NAT_Gateway_4](https://github.com/user-attachments/assets/68dbcbe8-c044-45cd-8cc8-c0dbdcfaf8d0)
+
+
 ---
 
 #### **Step 4: Update the Route Table for the Private Subnet**
@@ -54,7 +60,16 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 2. Configure the Route Table:
    - **Name**: `PrivateSubnetRouteTable`
    - **Region**: Same as the VNet.
+
+![NAT_Gateway_5](https://github.com/user-attachments/assets/ef3eb4bc-2215-40d5-94f0-38a2e267be24)
+
+
 3. After creation, associate the route table with the **Private Subnet** (`10.0.1.0/24`).
+
+![NAT_Gateway_6](https://github.com/user-attachments/assets/bf25095d-8e51-4b66-89f7-c335942cfa80)
+![NAT_Gateway_7](https://github.com/user-attachments/assets/b17e84e4-67de-4b4b-b378-42827c79dc6c)
+
+
 4. Add a route to the route table:
    - **Address Prefix**: `0.0.0.0/0` (for all outbound internet traffic).
    - **Next Hop Type**: **NAT Gateway**.
@@ -66,9 +81,15 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 1. SSH or RDP into the **Private VM** using a **bastion host** or **VPN**.
 2. Test outbound internet connectivity by running a command like:
    ```bash
-   ping 8.8.8.8
+   ping www.google.com
    ```
 3. Verify that the VM can access the internet but cannot be accessed from the internet.
+
+
+![NAT_Gateway_8](https://github.com/user-attachments/assets/76a5a07a-881c-4bf1-a605-cdfa48fe6acd)
+
+![NAT_Gateway_9](https://github.com/user-attachments/assets/6b4e9e67-71da-47d7-9e82-bbf7bd8af8b2)
+
 
 ---
 
