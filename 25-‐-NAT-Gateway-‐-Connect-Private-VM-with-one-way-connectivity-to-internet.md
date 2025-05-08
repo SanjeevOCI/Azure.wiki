@@ -1,0 +1,100 @@
+### **One-Way Connectivity to the Internet in Azure Using NAT Gateway**
+
+---
+
+### **Objective**  
+To connect a **private instance** (VM in a private subnet) to the internet for outbound traffic (e.g., downloading updates) while ensuring **one-way connectivity** (no inbound traffic from the internet).
+
+---
+
+### **Steps to Accomplish One-Way Connectivity Using NAT Gateway in Azure**
+
+#### **Step 1: Create a Virtual Network (VNet)**
+1. Go to the **Azure Portal**.
+2. Navigate to **Virtual Networks** and click **Create**.
+3. Configure the VNet:
+   - **Name**: `MyVNet`
+   - **Address Space**: `10.0.0.0/16`
+   - **Region**: Select your preferred region.
+4. Add two subnets:
+   - **Private Subnet**: `10.0.1.0/24` (for the private VM).
+   - **Public Subnet**: `10.0.2.0/24` (for NAT Gateway association).
+
+---
+
+#### **Step 2: Deploy a Virtual Machine in the Private Subnet**
+1. Navigate to **Virtual Machines** and click **Create**.
+2. Configure the VM:
+   - **Name**: `PrivateVM`
+   - **Region**: Same as the VNet.
+   - **VNet/Subnet**: Select `MyVNet` and the **Private Subnet** (`10.0.1.0/24`).
+   - **Public IP**: **None** (to ensure the VM is private).
+3. Complete the setup and deploy the VM.
+
+---
+
+#### **Step 3: Create a NAT Gateway**
+1. Navigate to **NAT Gateways** in the Azure Portal and click **Create**.
+2. Configure the NAT Gateway:
+   - **Name**: `MyNATGateway`
+   - **Public IP**: Create a new Public IP or associate an existing one.
+   - **Subnet Association**: Associate the NAT Gateway with the **Public Subnet** (`10.0.2.0/24`).
+3. Click **Create** to deploy the NAT Gateway.
+
+---
+
+#### **Step 4: Update the Route Table for the Private Subnet**
+1. Navigate to **Route Tables** in the Azure Portal and click **Create**.
+2. Configure the Route Table:
+   - **Name**: `PrivateSubnetRouteTable`
+   - **Region**: Same as the VNet.
+3. After creation, associate the route table with the **Private Subnet** (`10.0.1.0/24`).
+4. Add a route to the route table:
+   - **Address Prefix**: `0.0.0.0/0` (for all outbound internet traffic).
+   - **Next Hop Type**: **NAT Gateway**.
+   - **Next Hop**: Select `MyNATGateway`.
+
+---
+
+#### **Step 5: Test the Connectivity**
+1. SSH or RDP into the **Private VM** using a **bastion host** or **VPN**.
+2. Test outbound internet connectivity by running a command like:
+   ```bash
+   ping 8.8.8.8
+   ```
+3. Verify that the VM can access the internet but cannot be accessed from the internet.
+
+---
+
+### **Diagram: One-Way Connectivity Using NAT Gateway in Azure**
+
+```plaintext
++-----------------------------+       +-----------------------------+
+|         Private VM          |       |       NAT Gateway          |
+|  Subnet: 10.0.1.0/24        |       |  Subnet: 10.0.2.0/24        |
+|  No Public IP               |       |  Public IP Associated       |
++-----------------------------+       +-----------------------------+
+            |                                     |
+            +-------------------------------------+
+                          VNet: MyVNet
+                          Address Space: 10.0.0.0/16
+            |
++-------------------------------------------------------------+
+|                     Azure Internet Gateway                  |
++-------------------------------------------------------------+
+```
+
+---
+
+### **Key Points**
+1. **NAT Gateway** ensures that the private VM can initiate outbound internet traffic while blocking inbound traffic.
+2. The **Private Subnet** does not have a public IP, ensuring it remains inaccessible from the internet.
+3. The **Route Table** directs all outbound traffic (`0.0.0.0/0`) from the private subnet to the NAT Gateway.
+
+---
+
+### **Comparison with OCI**
+- In **OCI**, a **NAT Gateway** is similarly used to provide one-way internet connectivity for private instances.
+- The process in Azure is conceptually the same but involves associating the NAT Gateway with a **public subnet** and updating the **route table** for the private subnet.
+
+This setup ensures secure, one-way connectivity to the internet in Azure.
