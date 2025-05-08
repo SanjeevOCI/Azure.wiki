@@ -90,6 +90,8 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 
 ![NAT_Gateway_9](https://github.com/user-attachments/assets/6b4e9e67-71da-47d7-9e82-bbf7bd8af8b2)
 
+![NAT_Gateway_10](https://github.com/user-attachments/assets/59e581c3-1592-4e33-a577-895b09a681c5)
+
 
 ---
 
