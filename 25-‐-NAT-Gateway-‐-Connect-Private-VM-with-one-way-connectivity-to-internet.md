@@ -15,10 +15,16 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 3. Configure the VNet:
    - **Name**: `MyVNet`
    - **Address Space**: `10.0.0.0/16`
-   - **Region**: Select your preferred region.
+   - **Region**: East US
+
+![NAT_Gateway_1](https://github.com/user-attachments/assets/5c62b00f-531a-4bc4-95ad-575c9d4dc59f)
+
+
 4. Add two subnets:
-   - **Private Subnet**: `10.0.1.0/24` (for the private VM).
-   - **Public Subnet**: `10.0.2.0/24` (for NAT Gateway association).
+   - **priv_hub_subnet**: `10.0.1.0/24` (for the private VM).
+   - **pub_hub_subnet**: `10.0.2.0/24` (for NAT Gateway association).
+
+![NAT_Gateway_2](https://github.com/user-attachments/assets/4276fa88-78b8-4d62-a8d4-7f96702debea)
 
 ---
 
@@ -26,8 +32,8 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 1. Navigate to **Virtual Machines** and click **Create**.
 2. Configure the VM:
    - **Name**: `PrivateVM`
-   - **Region**: Same as the VNet.
-   - **VNet/Subnet**: Select `MyVNet` and the **Private Subnet** (`10.0.1.0/24`).
+   - **Region**: East US
+   - **VNet/Subnet**: Select `MyVNet` and the **priv_hub_subnet** (`10.0.1.0/24`).
    - **Public IP**: **None** (to ensure the VM is private).
 3. Complete the setup and deploy the VM.
 
