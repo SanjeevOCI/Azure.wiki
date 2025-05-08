@@ -165,23 +165,21 @@ az account set --subscription "<subscription-id>"
 
 #### **Step 2: Login to Azure**
 - Use `az login` to authenticate with your Azure account.
+- Use `az --version` to display the current version.
 
 ![Azure_CLI_6](https://github.com/user-attachments/assets/938c5b4a-1d2d-47b9-9ce9-662cb42bc40a)
 
+![Azure_CLI_7](https://github.com/user-attachments/assets/417be9ed-ca1c-41e5-ac77-1fdc0ab51401)
 
 #### **Step 3: Create a Resource Group**
 - Run the following command to create a resource group:
   ```bash
   az group create --name AppGateway_RG --location eastus
   ```
-![Azure_CLI_7](https://github.com/user-attachments/assets/417be9ed-ca1c-41e5-ac77-1fdc0ab51401)
-
 ![Azure_CLI_8](https://github.com/user-attachments/assets/f5b2ab95-4487-4674-9c2c-7e64a06ac863)
 
 ![Azure_CLI_9](https://github.com/user-attachments/assets/e5774c0e-54c8-4a65-bc0b-2ab5902fd239)
 
-
-  ```
 
 #### **Step 4: Delete Resources**
 - Delete the resource group:
