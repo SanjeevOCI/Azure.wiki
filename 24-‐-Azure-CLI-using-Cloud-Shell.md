@@ -148,60 +148,49 @@ az account set --subscription "<subscription-id>"
 
 ---
 
-### **Steps to access Azure CLI**
+### **Steps to access Azure CLI using Cloud Shell**
 
-#### **Step 1: Install Azure CLI**
-- Follow the installation steps for your platform (Windows, macOS, Linux, or Docker).
+#### **Step 1: Open Cloud Shell in Azure**
+
+![Azure_CLI_1](https://github.com/user-attachments/assets/d293c767-db26-444b-978f-ee3a1b059002)
+
+![Azure_CLI_2](https://github.com/user-attachments/assets/caf7383a-7c11-4fbf-badc-d549c15d6ed2)
+
+![Azure_CLI_3](https://github.com/user-attachments/assets/493b0e9f-b806-472e-8be5-3c2c12ad1698)
+
+![Azure_CLI_4](https://github.com/user-attachments/assets/c229305d-f41a-4de0-b72c-84a3d47c092d)
+
+![Azure_CLI_5](https://github.com/user-attachments/assets/c26b3199-c638-4b09-8f15-8720aa1f7e14)
+
 
 #### **Step 2: Login to Azure**
 - Use `az login` to authenticate with your Azure account.
 
+![Azure_CLI_6](https://github.com/user-attachments/assets/938c5b4a-1d2d-47b9-9ce9-662cb42bc40a)
+
+
 #### **Step 3: Create a Resource Group**
 - Run the following command to create a resource group:
   ```bash
-  az group create --name PracticeResourceGroup --location eastus
+  az group create --name AppGateway_RG --location eastus
+  ```
+![Azure_CLI_7](https://github.com/user-attachments/assets/417be9ed-ca1c-41e5-ac77-1fdc0ab51401)
+
+![Azure_CLI_8](https://github.com/user-attachments/assets/f5b2ab95-4487-4674-9c2c-7e64a06ac863)
+
+![Azure_CLI_9](https://github.com/user-attachments/assets/e5774c0e-54c8-4a65-bc0b-2ab5902fd239)
+
+
   ```
 
-#### **Step 4: Deploy a Virtual Machine**
-- Create a virtual machine in the resource group:
-  ```bash
-  az vm create \
-    --resource-group PracticeResourceGroup \
-    --name PracticeVM \
-    --image UbuntuLTS \
-    --admin-username azureuser \
-    --generate-ssh-keys
-  ```
-
-#### **Step 5: Manage the Virtual Machine**
-- Start the VM:
-  ```bash
-  az vm start --resource-group PracticeResourceGroup --name PracticeVM
-  ```
-- Stop the VM:
-  ```bash
-  az vm stop --resource-group PracticeResourceGroup --name PracticeVM
-  ```
-
-#### **Step 6: Create a Storage Account**
-- Create a storage account:
-  ```bash
-  az storage account create \
-    --name practicestorageaccount \
-    --resource-group PracticeResourceGroup \
-    --location eastus \
-    --sku Standard_LRS
-  ```
-
-#### **Step 7: Delete Resources**
-- Delete the virtual machine:
-  ```bash
-  az vm delete --resource-group PracticeResourceGroup --name PracticeVM --yes
-  ```
+#### **Step 4: Delete Resources**
 - Delete the resource group:
   ```bash
-  az group delete --name PracticeResourceGroup --yes
+  az group delete --name AppGateway_RG --yes
   ```
+![Azure_CLI_10](https://github.com/user-attachments/assets/f3a6eda4-5624-4695-a7b7-26a1559487e7)
+
+![Azure_CLI_11](https://github.com/user-attachments/assets/5a997e77-9466-4515-9aa3-766250ad7f7f)
 
 ---
 
