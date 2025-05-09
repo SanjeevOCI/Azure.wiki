@@ -26,18 +26,30 @@ Create a Virtual Machine for the Application Gateway.
 3. Create an index file (/var/www/html/index.html)
 4. Enable firewalld service in VM.
 5. Add port 80 in firewall.
-6. Ensure that index.html is accessible on web
 
 ![19_Application_Gateway_Azure_4](https://github.com/user-attachments/assets/3cc3ed10-e50e-40bb-994e-33212ef39541)
+
 ![19_Application_Gateway_Azure_5](https://github.com/user-attachments/assets/a0dc1280-605c-49dc-8411-134b27a55c96)
+
 ![19_Application_Gateway_Azure_6](https://github.com/user-attachments/assets/43160e2a-9f33-4661-aeec-d4f1cd682e1f)
+
 ![19_Application_Gateway_Azure_7](https://github.com/user-attachments/assets/2c41fa2d-f6c6-48e5-ae2d-3c73c3a21aba)
+
 ![19_Application_Gateway_Azure_8](https://github.com/user-attachments/assets/17418161-0a98-4385-99d2-c4ed3483ded4)
+
 ![19_Application_Gateway_Azure_9](https://github.com/user-attachments/assets/21cdb3db-c2c0-4092-aef1-34c340406f44)
+
 ![19_Application_Gateway_Azure_10](https://github.com/user-attachments/assets/42569623-49e5-4d4f-9c54-bba9e86c7aa6)
+
 ![19_Application_Gateway_Azure_11](https://github.com/user-attachments/assets/4fd5105d-74a0-4a08-9cba-7f7e9a57be82)
+
 ![19_Application_Gateway_Azure_12](https://github.com/user-attachments/assets/4eb5d831-d2ac-4280-9ae6-845dd4dc4d9b)
+
 ![19_Application_Gateway_Azure_13](https://github.com/user-attachments/assets/bbeac3be-2912-4489-ac88-3a7d5a493c3e)
+
+
+## Ensure that index.html is accessible on web
+
 ![19_Application_Gateway_Azure_14](https://github.com/user-attachments/assets/19d27876-30c8-4268-b63c-43b318ddf2f8)
 
 
