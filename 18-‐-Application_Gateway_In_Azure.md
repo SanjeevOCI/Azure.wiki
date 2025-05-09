@@ -2,12 +2,20 @@
 
 Create a Resource Group for the Application Gateway.
 
+![18_Application_Gateway_Azure_1](https://github.com/user-attachments/assets/b444a87b-b4ec-4652-8c4b-d3abf12500df)
+
+
 
 ## Create Virtual Network
-Create a Virtual Network for the Application Gateway.
+Create a Virtual Network for the Application Gateway. Also create two Subnets of VNet
+
+![18_Application_Gateway_Azure_2](https://github.com/user-attachments/assets/71df0935-c99c-44ff-ab4f-f3bd4c94e076)
 
 
-Now we also have to create two Subnets of Vnet
+
+
+
+
 
 
 
