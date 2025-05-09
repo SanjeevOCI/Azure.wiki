@@ -9,7 +9,8 @@ Create a Resource Group for the Application Gateway.
 ## Create Virtual Network
 Create a Virtual Network for the Application Gateway. Also create two Subnets of VNet
 
-![18_Application_Gateway_Azure_2](https://github.com/user-attachments/assets/71df0935-c99c-44ff-ab4f-f3bd4c94e076)
+![18_Application_Gateway_Azure_2](https://github.com/user-attachments/assets/8b7ab1ac-ae52-4c8c-90e2-c2d40f6c148e)
+
 
 
 ## Create Virtual Machine
@@ -20,8 +21,11 @@ Create a Virtual Machine for the Application Gateway.
 
 ## After creating the VM, we need to follow the below steps :
 Install nd Enable httpd service in VM.
+
 Create an index file (/var/www/html/index.html)
+
 Enable firewalld service in VM.
+
 Add port 80 in firewall.
 
 ![18_Application_Gateway_Azure_4](https://github.com/user-attachments/assets/85cb7f88-88fb-4b32-939d-d8995baa4dba)
@@ -40,6 +44,7 @@ Add port 80 in firewall.
 ## Create a Public IP Address
 Create a Public IP for the Application Gateway.
 
+![18_Application_Gateway_Azure_15](https://github.com/user-attachments/assets/fc80b83b-06eb-4571-a167-3a4b027cc0ae)
 
 
 ## Create Application Gateway
