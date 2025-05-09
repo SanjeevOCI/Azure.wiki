@@ -16,99 +16,115 @@ Create a Virtual Network for the Application Gateway. Also create two Subnets of
 ## Create Virtual Machine
 Create a Virtual Machine for the Application Gateway. 
 
-![18_Application_Gateway_Azure_3](https://github.com/user-attachments/assets/68138ff9-0e23-438c-9331-c3a343d73a67)
+![19_Application_Gateway_Azure_3](https://github.com/user-attachments/assets/560a1273-2bf7-4f35-acd9-f24a32f06140)
 
 
 ## After creating the VM, we need to follow the below steps :
-Install nd Enable httpd service in VM.
 
-Create an index file (/var/www/html/index.html)
+1. Login to the VM and sudo to root.
+2. Install and Enable httpd service in VM.
+3. Create an index file (/var/www/html/index.html)
+4. Enable firewalld service in VM.
+5. Add port 80 in firewall.
+6. Ensure that index.html is accessible on web
 
-Enable firewalld service in VM.
-
-Add port 80 in firewall.
-
-![18_Application_Gateway_Azure_4](https://github.com/user-attachments/assets/85cb7f88-88fb-4b32-939d-d8995baa4dba)
-![18_Application_Gateway_Azure_5](https://github.com/user-attachments/assets/e2f3b4cf-a00f-4361-947e-1d5b5c229d01)
-![18_Application_Gateway_Azure_6](https://github.com/user-attachments/assets/720ec100-2abe-4225-8331-5b9373877ee9)
-![18_Application_Gateway_Azure_7](https://github.com/user-attachments/assets/a73410ae-57f7-481e-9e61-a2d79a9bdb5a)
-![18_Application_Gateway_Azure_8](https://github.com/user-attachments/assets/44184820-dfcf-4db7-9bd4-506c2ac1d663)
-![18_Application_Gateway_Azure_9](https://github.com/user-attachments/assets/1a8aee7f-80f8-4c1a-bef8-201c42db3336)
-![18_Application_Gateway_Azure_10](https://github.com/user-attachments/assets/f467c5d6-296c-4550-a9a0-68cf62602f33)
-![18_Application_Gateway_Azure_11](https://github.com/user-attachments/assets/54309d77-f8cd-46e4-8bde-4f7d22a58851)
-![18_Application_Gateway_Azure_12](https://github.com/user-attachments/assets/5cee2de0-940c-49c3-aafa-366fe9e2088a)
-![18_Application_Gateway_Azure_14](https://github.com/user-attachments/assets/4e75e11e-5a47-409e-a01f-8a9e8bfb677f)
-
+![19_Application_Gateway_Azure_4](https://github.com/user-attachments/assets/3cc3ed10-e50e-40bb-994e-33212ef39541)
+![19_Application_Gateway_Azure_5](https://github.com/user-attachments/assets/a0dc1280-605c-49dc-8411-134b27a55c96)
+![19_Application_Gateway_Azure_6](https://github.com/user-attachments/assets/43160e2a-9f33-4661-aeec-d4f1cd682e1f)
+![19_Application_Gateway_Azure_7](https://github.com/user-attachments/assets/2c41fa2d-f6c6-48e5-ae2d-3c73c3a21aba)
+![19_Application_Gateway_Azure_8](https://github.com/user-attachments/assets/17418161-0a98-4385-99d2-c4ed3483ded4)
+![19_Application_Gateway_Azure_9](https://github.com/user-attachments/assets/21cdb3db-c2c0-4092-aef1-34c340406f44)
+![19_Application_Gateway_Azure_10](https://github.com/user-attachments/assets/42569623-49e5-4d4f-9c54-bba9e86c7aa6)
+![19_Application_Gateway_Azure_11](https://github.com/user-attachments/assets/4fd5105d-74a0-4a08-9cba-7f7e9a57be82)
+![19_Application_Gateway_Azure_12](https://github.com/user-attachments/assets/4eb5d831-d2ac-4280-9ae6-845dd4dc4d9b)
+![19_Application_Gateway_Azure_13](https://github.com/user-attachments/assets/bbeac3be-2912-4489-ac88-3a7d5a493c3e)
+![19_Application_Gateway_Azure_14](https://github.com/user-attachments/assets/19d27876-30c8-4268-b63c-43b318ddf2f8)
 
 
 ## Create a Public IP Address
 Create a Public IP for the Application Gateway.
 
-![18_Application_Gateway_Azure_15](https://github.com/user-attachments/assets/fc80b83b-06eb-4571-a167-3a4b027cc0ae)
+![19_Application_Gateway_Azure_15](https://github.com/user-attachments/assets/eee9e238-eab0-43df-a8df-f350d1b74188)
+
 
 
 ## Create Application Gateway
 Now we have have to create the Application Gateway , Fill the Basic Part.
 
+![19_Application_Gateway_Azure_16](https://github.com/user-attachments/assets/ebeadc63-5a85-4ea4-bbea-c99d5e78beb6)
+
 
 In the Frontends section, select the Public IP
+
+![19_Application_Gateway_Azure_17](https://github.com/user-attachments/assets/b94a18dd-bc1c-4822-845d-20137f349b6a)
 
 
 In the Backends section, Click on Add a Backend Pool
 
+![19_Application_Gateway_Azure_18](https://github.com/user-attachments/assets/d300fe69-a960-4fe5-b97f-9da9fbee90c9)
+
 
 Fill the below details and click on Add
+
+![19_Application_Gateway_Azure_19](https://github.com/user-attachments/assets/ee5cca9c-190d-47ac-901c-de3fe7a5ad61)
 
 
 Now we can see the backend pool is Added.
 
+![19_Application_Gateway_Azure_20](https://github.com/user-attachments/assets/d6a010e4-333e-4fa8-9f2e-64480d2a0b39)
+
 
 Click on Next, In the Configuration section, we will connect the frontends and backend pools
 
+![19_Application_Gateway_Azure_21](https://github.com/user-attachments/assets/3be569b4-bf11-4240-9359-2376227e94f3)
 
 Click on Add a routing role, Now In Listener section, fill the below details ,
+
+![19_Application_Gateway_Azure_22](https://github.com/user-attachments/assets/9095c8ae-1d19-41dc-8b0a-50a4942de33c)
 
 
 And in Backend Targets section, select the Backend Target and for Backend Settings, click on Add new
 
+![19_Application_Gateway_Azure_23](https://github.com/user-attachments/assets/42fcadf4-433d-4168-814f-e8d3fa4d52a9)
+
 
 Fill the below details in Backend settings,
+
+![19_Application_Gateway_Azure_24](https://github.com/user-attachments/assets/fcd68395-5ce6-47f1-b889-7bf9db8bd45b)
 
 
 Now we have added both the Listener and Backend Targets, Click on Add.
 
+![19_Application_Gateway_Azure_25](https://github.com/user-attachments/assets/8425cbba-16c2-47c7-aa96-c7d416e9c546)
+
 
 Now the Routing rule is added.
 
+![19_Application_Gateway_Azure_26](https://github.com/user-attachments/assets/960de451-d95e-42c6-b3e2-300ba5d78548)
+
 Click on Next , Review and Create.
 
+![19_Application_Gateway_Azure_27](https://github.com/user-attachments/assets/ea109034-83f3-46bc-8d48-12d222023164)
 
 
 It will take 5 mins to get created, after that we can see the Application Gateway is created,
 
+![19_Application_Gateway_Azure_28](https://github.com/user-attachments/assets/46e1f68f-fa2f-448c-b17c-2b9db2a327a5)
 
 
-## Create a Virtual Machine
+## Check the Backend Health of the Application Gateway to ensure it is Healthy
 
-Create a Virtual Machine for the Application Gateway.
-
-
-After creating the VM, we need to follow the below steps :
-
-Install and Enable httpd service in VM.
-Create an index file (/var/www/html/index.html)
-Enable firewalld service in VM.
-Add port 80 in firewall.
+![19_Application_Gateway_Azure_29](https://github.com/user-attachments/assets/0f49f2a0-cc4e-43d8-9fac-9391ad717974)
 
 
+## Copy the Public IP of Application Gateway - http://52.226.176.40/
 
-Select the Backend Pool,
-
-
-Select the Backend targets and click on save.
+![19_Application_Gateway_Azure_30](https://github.com/user-attachments/assets/dc249f31-1a6d-4ba5-8fc0-e75155880d08)
 
 
-Now we will try to open the link - http://48.216.147.254/index.html
+## Try to open the link - http://52.226.176.40/index.html
+
+![19_Application_Gateway_Azure_31](https://github.com/user-attachments/assets/66d2ee65-3cf6-4574-9ee8-55b4de28c7f5)
 
 
 
