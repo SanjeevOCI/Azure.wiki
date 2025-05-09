@@ -67,23 +67,35 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 3. After creation, associate the route table with the **Private Subnet** (`10.0.1.0/24`).
 
 ![NAT_Gateway_6](https://github.com/user-attachments/assets/bf25095d-8e51-4b66-89f7-c335942cfa80)
+
 ![NAT_Gateway_7](https://github.com/user-attachments/assets/b17e84e4-67de-4b4b-b378-42827c79dc6c)
+
 
 
 4. Add a route to the route table:
    - **Address Prefix**: `0.0.0.0/0` (for all outbound internet traffic).
-   - **Next Hop Type**: **NAT Gateway**.
-   - **Next Hop**: Select `MyNATGateway`.
+   - **Next Hop Type**: **Internet**.
+   
+
+![NAT_Gateway_5_1](https://github.com/user-attachments/assets/63a5de92-6ea4-48ab-aaf2-9fe9dd4fc61e)
+
 
 ---
 
 #### **Step 5: Test the Connectivity**
-1. SSH or RDP into the **Private VM** using a **bastion host** or **VPN**.
+1. SSH into the **Private VM** using a **bastion host**.
 2. Test outbound internet connectivity by running a command like:
    ```bash
    ping www.google.com
    ```
-3. Verify that the VM can access the internet but cannot be accessed from the internet.
+3. As ping is not working, test using the below 2 commands
+   ```bash
+   nslookup www.google.com
+   ```
+
+   ```bash
+   curl https://www.google.com
+   ```
 
 
 ![NAT_Gateway_8](https://github.com/user-attachments/assets/76a5a07a-881c-4bf1-a605-cdfa48fe6acd)
@@ -91,6 +103,13 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 ![NAT_Gateway_9](https://github.com/user-attachments/assets/6b4e9e67-71da-47d7-9e82-bbf7bd8af8b2)
 
 ![NAT_Gateway_10](https://github.com/user-attachments/assets/59e581c3-1592-4e33-a577-895b09a681c5)
+
+![NAT_Gateway_11](https://github.com/user-attachments/assets/a278ac37-6e08-40ec-8f47-762b9ac05618)
+
+![NAT_Gateway_12](https://github.com/user-attachments/assets/b1f65244-cfbb-4591-bd0a-2130fbd5f000)
+
+![NAT_Gateway_13](https://github.com/user-attachments/assets/3954d024-28e0-429f-81ba-77b458639c94)
+
 
 
 ---
