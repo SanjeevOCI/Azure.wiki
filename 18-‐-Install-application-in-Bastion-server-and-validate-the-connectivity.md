@@ -35,6 +35,39 @@ Add port 80 in firewall.
 ![18_Application_Gateway_Azure_8](https://github.com/user-attachments/assets/44184820-dfcf-4db7-9bd4-506c2ac1d663)
 ![18_Application_Gateway_Azure_9](https://github.com/user-attachments/assets/1a8aee7f-80f8-4c1a-bef8-201c42db3336)
 ![18_Application_Gateway_Azure_10](https://github.com/user-attachments/assets/f467c5d6-296c-4550-a9a0-68cf62602f33)
+
+```bash
+   apt install firewalld -y
+```
+
+```bash
+   systemctl enable firewalld
+```
+
+```bash
+   systemctl start firewalld
+```
+
+```bash
+   firewall-cmd --state
+```
+
+```bash
+   firewall-cmd --permanent --add-port=80/tcp
+```
+
+```bash
+   firewall-cmd --reload
+```
+
+```bash
+   firewall-cmd --list-ports
+```
+
+```bash
+   systemctl enable firewalld
+```
+
 ![18_Application_Gateway_Azure_11](https://github.com/user-attachments/assets/54309d77-f8cd-46e4-8bde-4f7d22a58851)
 ![18_Application_Gateway_Azure_12](https://github.com/user-attachments/assets/5cee2de0-940c-49c3-aafa-366fe9e2088a)
 ![18_Application_Gateway_Azure_14](https://github.com/user-attachments/assets/4e75e11e-5a47-409e-a01f-8a9e8bfb677f)
