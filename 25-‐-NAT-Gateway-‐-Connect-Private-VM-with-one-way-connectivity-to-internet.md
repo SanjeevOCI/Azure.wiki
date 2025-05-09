@@ -88,7 +88,7 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
    ```bash
    ping www.google.com
    ```
-3. As ping is not working, test using the below 2 commands
+3. **As Azure NAT Gateway does NOT support ICMP (ping), we need test using the below 2 commands**
    ```bash
    nslookup www.google.com
    ```
