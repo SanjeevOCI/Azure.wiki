@@ -60,6 +60,7 @@
 3. Get the subscription id by navigating to Subscriptions directory
 
 ![20_Terraform_Resource_Creation_4](https://github.com/user-attachments/assets/c31345d3-82fd-44a9-a7b9-8c817e927177)
+
 --- 
   
 4. Save and exit the editor (`Ctrl+O`, `Enter`, `Ctrl+X`).
