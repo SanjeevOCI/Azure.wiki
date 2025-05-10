@@ -1,6 +1,6 @@
-### **Steps to Configure VNet Peering in Azure for Hub-and-Spoke Architecture**
+### **Configure VNet Peering in Azure for Hub-and-Spoke Architecture**
 
-In this setup, you will create **3 VNets**: one **Hub VNet** and two **Spoke VNets**. The **Hub VNet** will act as the central point for communication, and the **Spoke VNets** will communicate with each other only through the **Hub VNet**.
+In this setup, we will create **3 VNets**: one **Hub VNet** and two **Spoke VNets**. The **Hub VNet** will act as the central point for communication, and the **Spoke VNets** will communicate with each other only through the **Hub VNet**.
 
 ---
 
