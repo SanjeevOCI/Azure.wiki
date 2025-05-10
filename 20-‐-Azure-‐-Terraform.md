@@ -40,7 +40,7 @@
    ```
 
 ![20_Terraform_Resource_Creation_2](https://github.com/user-attachments/assets/a4ef5716-f008-4ba1-a9de-42e19dd8d409)
----
+
 
 2. Add the following configuration to create an Azure resource group:
    ```hcl
@@ -57,28 +57,45 @@
 
 ![20_Terraform_Resource_Creation_3](https://github.com/user-attachments/assets/8b90bc19-9e2f-4821-a74c-8df076d56855)
 
+
 3. Get the subscription id by navigating to Subscriptions directory
 
 ![20_Terraform_Resource_Creation_4](https://github.com/user-attachments/assets/c31345d3-82fd-44a9-a7b9-8c817e927177)
 
---- 
+ 
   
-4. Save and exit the editor (`Ctrl+O`, `Enter`, `Ctrl+X`).
+4. Save and exit the editor.
 ---
 
-### **4. Initialize Terraform**
+### **4. Create a Terraform Output File**
+1. Create a file named `output.tf`:
+   ```bash
+   vi output.tf
+   ```
+
+![20_Terraform_Resource_Creation_4_1](https://github.com/user-attachments/assets/fcd76c0e-22fd-412c-a92d-3c69b30d34d0)
+
+
+2. Add the following in the output.tf file:
+   ```hcl
+   output "resource_group_name" {
+	value       = azurerm_resource_group.rg.name
+	description = "The name of the resource group"
+   }
+   ```
+
+![20_Terraform_Resource_Creation_4_2](https://github.com/user-attachments/assets/1a6772f2-a8e7-469a-8370-a487313640f1)
+
+---
+
+
+### **5. Initialize Terraform**
 1. Run the following command to initialize Terraform and download the Azure provider:
    ```bash
    terraform init
    ```
 
----
-
-### **5. Validate the Configuration**
-1. Validate the syntax of your Terraform configuration:
-   ```bash
-   terraform validate
-   ```
+![20_Terraform_Resource_Creation_5](https://github.com/user-attachments/assets/21803c5a-2210-4116-8456-56b23853e903)
 
 ---
 
@@ -88,20 +105,28 @@
    terraform plan
    ```
 
+![20_Terraform_Resource_Creation_6](https://github.com/user-attachments/assets/b5e17fc1-dd02-4751-8c53-8be93b7c304b)
+
 ---
 
 ### **7. Apply the Configuration**
+
 1. Deploy the resources to Azure:
    ```bash
    terraform apply
    ```
+
 2. Confirm the deployment by typing `yes` when prompted.
+
+![20_Terraform_Resource_Creation_7](https://github.com/user-attachments/assets/fdc7deaa-a9c1-4ef3-935b-79d9a7b91d8b)
 
 ---
 
 ### **8. Verify the Resources**
 1. Check the created resource group in the Azure Portal:
    - Navigate to **Resource Groups** and look for `MyResourceGroup`.
+
+![20_Terraform_Resource_Creation_8](https://github.com/user-attachments/assets/f672da4f-0d0c-455f-baa2-d968f04d18be)
 
 ---
 
@@ -111,6 +136,8 @@
    terraform destroy
    ```
 2. Confirm the destruction by typing `yes` when prompted.
+
+![20_Terraform_Resource_Creation_9](https://github.com/user-attachments/assets/87f61320-8660-4149-9469-eaee30a3baf0)
 
 ---
 
