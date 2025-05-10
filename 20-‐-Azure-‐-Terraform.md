@@ -34,9 +34,9 @@
 ---
 
 ### **3. Create a Terraform Configuration File**
-1. Use a text editor (e.g., `nano`) to create a file named `main.tf`:
+1. Create a file named `main.tf`:
    ```bash
-   nano main.tf
+   vi main.tf
    ```
 2. Add the following configuration to create an Azure resource group:
    ```hcl
