@@ -6,27 +6,11 @@ In this setup, we will create **3 VNets**: one **Hub VNet** and two **Spoke VNet
 
 ### **1. Create the VNets**
 1. **Hub VNet**:
-   - Navigate to **Virtual Networks** in the Azure Portal and click **Create**.
-   - Configure the Hub VNet:
-     - **Name**: `HubVNet`
-     - **Address Space**: `10.0.0.0/16`
-     - **Region**: Select your preferred region.
-   - Add a subnet (e.g., `10.0.1.0/24`).
-
-2. **Spoke VNet 1**:
-   - Create another VNet:
-     - **Name**: `SpokeVNet1`
-     - **Address Space**: `10.1.0.0/16`
-     - **Region**: Same as the Hub VNet.
-   - Add a subnet (e.g., `10.1.1.0/24`).
-
-3. **Spoke VNet 2**:
-   - Create the third VNet:
-     - **Name**: `SpokeVNet2`
-     - **Address Space**: `10.2.0.0/16`
-     - **Region**: Same as the Hub VNet.
-   - Add a subnet (e.g., `10.2.1.0/24`).
-
+   We will use Terraform to create the 3 VNets as follows
+   - Hub VNet - HubVNet (10.0.0.0/24)
+   - Spoke VNet1 - SpokeVNet1 (10.0.0.0/27)
+   - Spoke VNet2 - SpokeVNet2 (10.0.0.32/27).
+  
 ---
 
 ### **2. Configure VNet Peering**
