@@ -38,6 +38,9 @@
    ```bash
    vi main.tf
    ```
+
+![20_Terraform_Resource_Creation_2](https://github.com/user-attachments/assets/a4ef5716-f008-4ba1-a9de-42e19dd8d409)
+
 2. Add the following configuration to create an Azure resource group:
    ```hcl
    provider "azurerm" {
@@ -49,18 +52,15 @@
      name     = "MyResourceGroup"
      location = "East US"
    }
-
-![20_Terraform_Resource_Creation_2](https://github.com/user-attachments/assets/a4ef5716-f008-4ba1-a9de-42e19dd8d409)
-
    ```
-3. Get the subscription id by navigating to Subscriptions directory
 
 ![20_Terraform_Resource_Creation_3](https://github.com/user-attachments/assets/8b90bc19-9e2f-4821-a74c-8df076d56855)
 
-   ```
-4. Save and exit the editor (`Ctrl+O`, `Enter`, `Ctrl+X`).
+3. Get the subscription id by navigating to Subscriptions directory
 
 ![20_Terraform_Resource_Creation_4](https://github.com/user-attachments/assets/c31345d3-82fd-44a9-a7b9-8c817e927177)
+   
+4. Save and exit the editor (`Ctrl+O`, `Enter`, `Ctrl+X`).
 ---
 
 ### **4. Initialize Terraform**
