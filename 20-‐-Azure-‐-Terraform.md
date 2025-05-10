@@ -147,16 +147,3 @@
 - Store your Terraform files in a version control system like **GitHub** for better management.
 
 This step-by-step guide ensures you can quickly create and manage Azure resources using Terraform in Azure Cloud Shell.
-
-
-
-
-
-
-
-![Terraform_6](https://github.com/user-attachments/assets/88e6af45-b07f-44a3-91af-859a896093be)
-
-![Terraform_7](https://github.com/user-attachments/assets/9355894b-b7c7-46cc-93cc-3f8848c7259d)
-
-![Terraform_8](https://github.com/user-attachments/assets/9c198a2f-5202-45a9-afeb-64cb52990762)
-
