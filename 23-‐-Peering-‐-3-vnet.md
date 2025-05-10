@@ -10,6 +10,8 @@ In this setup, we will create **3 VNets**: one **Hub VNet** and two **Spoke VNet
    - Hub VNet - HubVNet (10.0.0.0/24)
    - Spoke VNet1 - SpokeVNet1 (10.0.0.0/27)
    - Spoke VNet2 - SpokeVNet2 (10.0.0.32/27).
+
+![23_Peering_3_Vnet_1](https://github.com/user-attachments/assets/1f63fde3-c684-46ce-b300-9391f9869367)
   
 ---
 
