@@ -15,6 +15,8 @@
 
 ![Terraform_4](https://github.com/user-attachments/assets/646bdc1f-04e4-479d-ab88-2bd8f21f76f0)
 
+![Terraform_5](https://github.com/user-attachments/assets/da3e4858-acfc-4c32-8e31-14234e3dc7b6)
+
 ---
 
 ### **2. Initialize Terraform in Azure Cloud Shell**
@@ -108,7 +110,7 @@ This step-by-step guide ensures you can quickly create and manage Azure resource
 
 
 
-![Terraform_5](https://github.com/user-attachments/assets/da3e4858-acfc-4c32-8e31-14234e3dc7b6)
+
 
 ![Terraform_6](https://github.com/user-attachments/assets/88e6af45-b07f-44a3-91af-859a896093be)
 
