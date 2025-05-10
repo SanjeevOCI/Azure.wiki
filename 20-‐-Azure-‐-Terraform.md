@@ -1,3 +1,103 @@
+### **Step-by-Step Guide to Create Azure Resources Using Terraform in Azure Cloud Shell**
+
+---
+
+### **1. Open Azure Cloud Shell**
+1. Log in to the **Azure Portal**.
+2. Click on the **Cloud Shell** icon in the top-right corner.
+3. Select **Bash** as the shell environment.
+
+---
+
+### **2. Initialize Terraform in Azure Cloud Shell**
+1. Verify Terraform is pre-installed by running:
+   ```bash
+   terraform --version
+   ```
+2. Create a working directory for your Terraform files:
+   ```bash
+   mkdir terraform-azure && cd terraform-azure
+   ```
+
+---
+
+### **3. Create a Terraform Configuration File**
+1. Use a text editor (e.g., `nano`) to create a file named `main.tf`:
+   ```bash
+   nano main.tf
+   ```
+2. Add the following configuration to create an Azure resource group:
+   ```hcl
+   provider "azurerm" {
+     features = {}
+   }
+
+   resource "azurerm_resource_group" "example" {
+     name     = "MyResourceGroup"
+     location = "East US"
+   }
+   ```
+3. Save and exit the editor (`Ctrl+O`, `Enter`, `Ctrl+X`).
+
+---
+
+### **4. Initialize Terraform**
+1. Run the following command to initialize Terraform and download the Azure provider:
+   ```bash
+   terraform init
+   ```
+
+---
+
+### **5. Validate the Configuration**
+1. Validate the syntax of your Terraform configuration:
+   ```bash
+   terraform validate
+   ```
+
+---
+
+### **6. Plan the Deployment**
+1. Generate an execution plan to preview the resources Terraform will create:
+   ```bash
+   terraform plan
+   ```
+
+---
+
+### **7. Apply the Configuration**
+1. Deploy the resources to Azure:
+   ```bash
+   terraform apply
+   ```
+2. Confirm the deployment by typing `yes` when prompted.
+
+---
+
+### **8. Verify the Resources**
+1. Check the created resource group in the Azure Portal:
+   - Navigate to **Resource Groups** and look for `MyResourceGroup`.
+
+---
+
+### **9. Clean Up Resources**
+1. To delete the resources created by Terraform, run:
+   ```bash
+   terraform destroy
+   ```
+2. Confirm the destruction by typing `yes` when prompted.
+
+---
+
+### **Key Notes**
+- **Azure Cloud Shell** comes pre-installed with Terraform, so no additional setup is required.
+- Always use `terraform plan` to preview changes before applying them.
+- Store your Terraform files in a version control system like **GitHub** for better management.
+
+This step-by-step guide ensures you can quickly create and manage Azure resources using Terraform in Azure Cloud Shell.
+
+
+
 ![Terraform_1](https://github.com/user-attachments/assets/8f0b6340-b6c9-44aa-bebe-baac051ddaec)
 
 ![Terraform_2](https://github.com/user-attachments/assets/0e845235-753f-4366-b62e-a82cc4a05924)
