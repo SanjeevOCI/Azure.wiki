@@ -79,7 +79,7 @@
 2. Add the following in the output.tf file:
    ```hcl
    output "resource_group_name" {
-	value       = azurerm_resource_group.rg.name
+	value       = azurerm_resource_group.example.name
 	description = "The name of the resource group"
    }
    ```
