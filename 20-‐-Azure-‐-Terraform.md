@@ -1,4 +1,4 @@
-### **Step-by-Step Guide to Create Azure Resources Using Terraform in Azure Cloud Shell**
+### **Steps to Create Azure Resources Using Terraform in Azure Cloud Shell**
 
 ---
 
