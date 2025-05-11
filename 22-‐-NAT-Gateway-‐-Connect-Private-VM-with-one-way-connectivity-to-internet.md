@@ -114,15 +114,24 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
    ```
 
 
-![NAT_Gateway_8](https://github.com/user-attachments/assets/76a5a07a-881c-4bf1-a605-cdfa48fe6acd)
+![NAT_Gateway_8](https://github.com/user-attachments/assets/f388de52-870d-4bd8-b0a8-7197f65d868d)
 
-![NAT_Gateway_9](https://github.com/user-attachments/assets/6b4e9e67-71da-47d7-9e82-bbf7bd8af8b2)
+![NAT_Gateway_9](https://github.com/user-attachments/assets/6abd724f-12bc-4a7f-b4da-2e1df37b7950)
 
-![NAT_Gateway_11](https://github.com/user-attachments/assets/a278ac37-6e08-40ec-8f47-762b9ac05618)
+![NAT_Gateway_11](https://github.com/user-attachments/assets/fc12449b-109c-4009-b965-663454f0a340)
 
-![NAT_Gateway_12](https://github.com/user-attachments/assets/b1f65244-cfbb-4591-bd0a-2130fbd5f000)
+![NAT_Gateway_12](https://github.com/user-attachments/assets/1f1797b9-bca7-4128-a269-a02f45e7459c)
 
-![NAT_Gateway_13](https://github.com/user-attachments/assets/3954d024-28e0-429f-81ba-77b458639c94)
+![NAT_Gateway_13](https://github.com/user-attachments/assets/8949cf6a-a037-4a41-8e65-c805edc70995)
+
+![NAT_Gateway_14](https://github.com/user-attachments/assets/57c69b9b-a4be-4f69-8733-f09806ceed3a)
+
+![NAT_Gateway_15](https://github.com/user-attachments/assets/631cb1d2-a509-4f50-b256-a8e14cb44297)
+
+![NAT_Gateway_16](https://github.com/user-attachments/assets/d385b824-865a-42d1-9a97-1c989eb7f321)
+
+
+
 
 
 
