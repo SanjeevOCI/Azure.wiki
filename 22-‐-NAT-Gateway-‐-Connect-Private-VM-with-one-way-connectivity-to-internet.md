@@ -28,30 +28,41 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 
 ---
 
-#### **Step 2: Deploy a Virtual Machine in the Private Subnet**
+#### **Step 2: Deploy 2 Virtual Machines, one each in Public & Private Subnet**
 1. Navigate to **Virtual Machines** and click **Create**.
-2. Configure the VM:
-   - **Name**: `PrivateVM`
-   - **Region**: East US
-   - **VNet/Subnet**: Select `MyVNet` and the **priv_hub_subnet** (`10.0.1.0/24`).
+2. Configure the VM as below:
+   - **VM1**: `PrivateVM` in **priv_hub_subnet** (`10.0.1.0/24`).
    - **Public IP**: **None** (to ensure the VM is private).
-3. Complete the setup and deploy the VM.
 
-![NAT_Gateway_3](https://github.com/user-attachments/assets/483094be-3bc5-436d-8a5f-719fc9f45568)
+   - **VM2**: `BastionVM` in **pub_hub_subnet** (`10.0.2.0/24`).
+   
+3. Complete the setup and deploy the VMs.
 
+![NAT_Gateway_3](https://github.com/user-attachments/assets/50bfbc3d-5118-47dd-95ad-4f16e6911b8e)
 
 ---
 
 #### **Step 3: Create a NAT Gateway**
+
 1. Navigate to **NAT Gateways** in the Azure Portal and click **Create**.
+
 2. Configure the NAT Gateway:
+
    - **Name**: `MyNATGateway`
-   - **Public IP**: Create a new Public IP or associate an existing one.
-   - **Subnet Association**: Associate the NAT Gateway with the **Public Subnet** (`10.0.2.0/24`).
+  
+![NAT_Gateway_4_1](https://github.com/user-attachments/assets/61b11bdc-9e16-4fc6-917f-f81137ff687d)
+
+   - **Public IP**: Create a new Public IP.
+
+![NAT_Gateway_4_2](https://github.com/user-attachments/assets/9b02c5ec-8e31-4f92-bb75-e6f15127a49e)
+
+   - **Subnet Association**: Associate the NAT Gateway with the Private Subnet **priv_hub_subnet** (`10.0.1.0/24`).
+
+![NAT_Gateway_4_3](https://github.com/user-attachments/assets/9c7004fd-862c-4be4-90e8-898d9024da36)
+
 3. Click **Create** to deploy the NAT Gateway.
 
-![NAT_Gateway_4](https://github.com/user-attachments/assets/68dbcbe8-c044-45cd-8cc8-c0dbdcfaf8d0)
-
+![NAT_Gateway_4_4](https://github.com/user-attachments/assets/47f2a5ea-9371-44be-b60d-26f1038bc906)
 
 ---
 
