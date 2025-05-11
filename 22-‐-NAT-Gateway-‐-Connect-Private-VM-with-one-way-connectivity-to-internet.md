@@ -21,8 +21,9 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 
 
 4. Add two subnets:
-   - **priv_hub_subnet**: `10.0.1.0/24` (for the private VM).
-   - **pub_hub_subnet**: `10.0.2.0/24` (for NAT Gateway association).
+   
+   - **pub_hub_subnet**: `10.0.1.0/24` (for Bastion VM).
+   - **priv_hub_subnet**: `10.0.2.0/24` (for the private VM & NAT Gateway).
 
 ![NAT_Gateway_2](https://github.com/user-attachments/assets/4276fa88-78b8-4d62-a8d4-7f96702debea)
 
@@ -31,10 +32,10 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 #### **Step 2: Deploy 2 Virtual Machines, one each in Public & Private Subnet**
 1. Navigate to **Virtual Machines** and click **Create**.
 2. Configure the VM as below:
-   - **VM1**: `PrivateVM` in **priv_hub_subnet** (`10.0.1.0/24`).
+   - **VM1**: `PrivateVM` in **priv_hub_subnet** (`10.0.2.0/24`).
    - **Public IP**: **None** (to ensure the VM is private).
 
-   - **VM2**: `BastionVM` in **pub_hub_subnet** (`10.0.2.0/24`).
+   - **VM2**: `BastionVM` in **pub_hub_subnet** (`10.0.1.0/24`).
    
 3. Complete the setup and deploy the VMs.
 
@@ -58,16 +59,19 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 
    - **Subnet Association**: Associate the NAT Gateway with the Private Subnet **priv_hub_subnet** (`10.0.1.0/24`).
 
-![NAT_Gateway_4_3](https://github.com/user-attachments/assets/9c7004fd-862c-4be4-90e8-898d9024da36)
+![NAT_Gateway_4_3](https://github.com/user-attachments/assets/28890b78-6463-4a80-81d5-4492188f929a)
+![NAT_Gateway_4_4](https://github.com/user-attachments/assets/1b1f05d1-ea79-405a-9189-ba1cacb2a2a2)
 
 3. Click **Create** to deploy the NAT Gateway.
 
-![NAT_Gateway_4_4](https://github.com/user-attachments/assets/47f2a5ea-9371-44be-b60d-26f1038bc906)
+![NAT_Gateway_4_5](https://github.com/user-attachments/assets/4d3f47cb-13d6-4f83-8285-958cfe251ab7)
 
 ---
 
 #### **Step 4: Update the Route Table for the Private Subnet**
+
 1. Navigate to **Route Tables** in the Azure Portal and click **Create**.
+
 2. Configure the Route Table:
    - **Name**: `PrivateSubnetRouteTable`
    - **Region**: Same as the VNet.
@@ -75,12 +79,11 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 ![NAT_Gateway_5](https://github.com/user-attachments/assets/ef3eb4bc-2215-40d5-94f0-38a2e267be24)
 
 
-3. After creation, associate the route table with the **Private Subnet** (`10.0.1.0/24`).
+3. After creation, associate the route table with the **Private Subnet** (`10.0.2.0/24`).
 
 ![NAT_Gateway_6](https://github.com/user-attachments/assets/bf25095d-8e51-4b66-89f7-c335942cfa80)
 
-![NAT_Gateway_7](https://github.com/user-attachments/assets/b17e84e4-67de-4b4b-b378-42827c79dc6c)
-
+![NAT_Gateway_7](https://github.com/user-attachments/assets/bf9a6435-cf7e-45d1-82e1-9779fa20c4cb)
 
 
 4. Add a route to the route table:
