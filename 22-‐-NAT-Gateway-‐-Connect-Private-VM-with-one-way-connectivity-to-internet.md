@@ -33,6 +33,7 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 1. Navigate to **Virtual Machines** and click **Create**.
 2. Configure the VM as below:
    - **VM1**: `PrivateVM` in **priv_hub_subnet** (`10.0.2.0/24`).
+   
      **Public IP**: **None** (to ensure the VM is private).
 
    - **VM2**: `BastionVM` in **pub_hub_subnet** (`10.0.1.0/24`).
