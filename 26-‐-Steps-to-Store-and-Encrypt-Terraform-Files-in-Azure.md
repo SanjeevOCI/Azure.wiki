@@ -1,15 +1,20 @@
+### **Manual Steps to Store Terraform Files in Azure Storage Encrypted with Your Own Customer-Managed Key (CMK) via Azure Portal**
+
+---
+
+#### **1. Create a Resource Group - tf-rg**
 
 ![26_Store and Encrypt Terraform Files in Azure_1](https://github.com/user-attachments/assets/a1c68b8e-818f-4419-86b6-1910cc058cd3)
 
-![26_Store and Encrypt Terraform Files in Azure_2](https://github.com/user-attachments/assets/c102e0c2-8121-4dbc-91d3-d5ff9b3141b7)
+---
 
-![26_Store and Encrypt Terraform Files in Azure_3](https://github.com/user-attachments/assets/6e603160-5218-4544-9a6d-06f02f342327)
-
-![26_Store and Encrypt Terraform Files in Azure_4](https://github.com/user-attachments/assets/8758dd2f-06e5-4ef7-8969-a77e29d1bc5e)
-
-![26_Store and Encrypt Terraform Files in Azure_5](https://github.com/user-attachments/assets/4a6666c5-da52-4438-ac4e-2ee690889c8d)
-
-![26_Store and Encrypt Terraform Files in Azure_6](https://github.com/user-attachments/assets/1669a642-ef39-491e-958f-1783a78ea758)
+#### **2. Create a Key Vault and Generate a Key (CMK)**
+- Go to **Key Vaults** and click **Create**.
+- Fill in the details (resource group, name, region).
+- Click **Review + create** and **Create**.
+- After deployment, open the Key Vault.
+- Go to **Keys** > **Generate/Import**.
+- Choose **Generate**, enter a name, and click **Create**.
 
 ![26_Store and Encrypt Terraform Files in Azure_7](https://github.com/user-attachments/assets/1afe7258-f1bc-4db5-8ccc-94a5f8eba965)
 
@@ -22,6 +27,71 @@
 ![26_Store and Encrypt Terraform Files in Azure_10](https://github.com/user-attachments/assets/02482698-276f-4e7f-8814-8697566c2896)
 
 ![26_Store and Encrypt Terraform Files in Azure_11](https://github.com/user-attachments/assets/ac8e1704-38d1-4472-931a-80030a0d4769)
+
+---
+
+#### **3. Assign Permissions to Storage Account for Key Vault Access**
+- In the Key Vault, go to **Access policies** > **+ Add Access Policy**.
+- Select **Key permissions**: Get, Wrap Key, Unwrap Key.
+- Under **Principal**, search for and select **Microsoft Storage** (or the storage account’s managed identity if using one).
+- Click **Add**, then **Save**.
+
+---
+
+#### **4. Create a Storage Account with Encryption Using Your CMK**
+- Go to **Storage accounts** and click **Create**.
+- Fill in the details (resource group, name, region).
+- Under **Advanced** > **Encryption**, select **Customer-managed keys**.
+- Choose **Select from Key Vault**.
+- Select your Key Vault and the key you created.
+- Complete the wizard and click **Review + create** and **Create**.
+
+---
+
+#### **5. Create a Container for Terraform Files**
+- Open your storage account.
+- Go to **Containers** under **Data storage**.
+- Click **+ Container**, enter a name (e.g., `terraform`), and set the access level to **Private**.
+- Click **Create**.
+
+---
+
+#### **6. Upload Terraform Files**
+- Open the container you just created.
+- Click **Upload**.
+- Select your Terraform files (`.tf`, `.tfvars`, etc.) and click **Upload**.
+
+---
+
+### **Summary Diagram**
+
+```plaintext
++-------------------+      +-------------------+      +-------------------+
+|   Key Vault       |----->| Storage Account   |----->|   Blob Container  |
+| (CMK generated)   |      | (CMK encryption)  |      | (Terraform files) |
++-------------------+      +-------------------+      +-------------------+
+```
+
+---
+
+**Result:**  
+Your Terraform files are now stored in an Azure Storage Account, encrypted at rest with your own customer-managed key (CMK) from Azure Key Vault.
+
+
+
+
+
+![26_Store and Encrypt Terraform Files in Azure_2](https://github.com/user-attachments/assets/c102e0c2-8121-4dbc-91d3-d5ff9b3141b7)
+
+![26_Store and Encrypt Terraform Files in Azure_3](https://github.com/user-attachments/assets/6e603160-5218-4544-9a6d-06f02f342327)
+
+![26_Store and Encrypt Terraform Files in Azure_4](https://github.com/user-attachments/assets/8758dd2f-06e5-4ef7-8969-a77e29d1bc5e)
+
+![26_Store and Encrypt Terraform Files in Azure_5](https://github.com/user-attachments/assets/4a6666c5-da52-4438-ac4e-2ee690889c8d)
+
+![26_Store and Encrypt Terraform Files in Azure_6](https://github.com/user-attachments/assets/1669a642-ef39-491e-958f-1783a78ea758)
+
+
 
 ![26_Store and Encrypt Terraform Files in Azure_12](https://github.com/user-attachments/assets/a1d9b9c5-5f26-4c52-b44a-760f3e223913)
 
