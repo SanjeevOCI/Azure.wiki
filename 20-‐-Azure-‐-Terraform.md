@@ -65,13 +65,11 @@ variable "subnet_name" {
   default = "hub1_pub_subnet"
 }
 
-# Create Resource Group
 resource "azurerm_resource_group" "rg" {
   name     = var.resource_group_name
   location = var.location
 }
 
-# Create Virtual Network
 resource "azurerm_virtual_network" "vnet" {
   name                = var.vnet_name
   address_space       = ["172.1.0.0/24"]
@@ -79,7 +77,6 @@ resource "azurerm_virtual_network" "vnet" {
   resource_group_name = azurerm_resource_group.rg.name
 }
 
-# Create Subnet
 resource "azurerm_subnet" "subnet" {
   name                 = var.subnet_name
   resource_group_name  = azurerm_resource_group.rg.name
@@ -87,7 +84,6 @@ resource "azurerm_subnet" "subnet" {
   address_prefixes     = ["172.1.0.0/27"]
 }
 
-# Public IP
 resource "azurerm_public_ip" "vm_public_ip" {
   name                = "linux-vm1-public-ip"
   location            = var.location
@@ -96,7 +92,6 @@ resource "azurerm_public_ip" "vm_public_ip" {
   sku                 = "Basic"
 }
 
-# NIC
 resource "azurerm_network_interface" "vm_nic" {
   name                = "linuxserver1-nic"
   location            = var.location
@@ -110,7 +105,6 @@ resource "azurerm_network_interface" "vm_nic" {
   }
 }
 
-# Linux VM
 resource "azurerm_linux_virtual_machine" "vm" {
   name                            = "LinuxServer1"
   resource_group_name             = azurerm_resource_group.rg.name
