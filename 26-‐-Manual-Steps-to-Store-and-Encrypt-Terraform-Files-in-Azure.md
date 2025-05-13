@@ -17,6 +17,8 @@
 
 ![26_Store and Encrypt Terraform Files in Azure_9](https://github.com/user-attachments/assets/8939f5e4-f304-456a-ab74-79c61d0266f2)
 
+**Create a Managed Identity and assign "Key Vault Crypto Service Encryption User role". This is required for Azure services to access the key vault and use your Customer Managed Key (CMK) for encryption.**
+
 ![26_Store and Encrypt Terraform Files in Azure_10](https://github.com/user-attachments/assets/02482698-276f-4e7f-8814-8697566c2896)
 
 ![26_Store and Encrypt Terraform Files in Azure_11](https://github.com/user-attachments/assets/ac8e1704-38d1-4472-931a-80030a0d4769)
