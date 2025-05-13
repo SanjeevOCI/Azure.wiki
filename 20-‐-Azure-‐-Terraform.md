@@ -164,9 +164,40 @@ resource "azurerm_linux_virtual_machine" "vm" {
 2. Add the following in the output.tf file:
    ```hcl
    output "resource_group_name" {
-	value       = azurerm_resource_group.example.name
-	description = "The name of the resource group"
-   }
+  value       = azurerm_resource_group.rg.name
+  description = "The name of the resource group"
+}
+
+output "virtual_network_name" {
+  value       = azurerm_virtual_network.vnet.name
+  description = "The name of the virtual network"
+}
+
+output "public_subnet_name" {
+  value       = azurerm_subnet.subnet.name
+  description = "The name of the public subnet"
+}
+
+output "linux_vm_name" {
+  value       = azurerm_linux_virtual_machine.vm.name
+  description = "The name of the Linux virtual machine"
+}
+
+output "linux_vm_public_ip" {
+  value       = azurerm_public_ip.vm_public_ip.ip_address
+  description = "The public IP address of the Linux VM"
+}
+
+output "linux_vm_private_ip" {
+  value       = azurerm_network_interface.vm_nic.ip_configuration[0].private_ip_address
+  description = "The private IP address of the Linux VM"
+}
+
+output "linux_vm_nic_id" {
+  value       = azurerm_network_interface.vm_nic.id
+  description = "The ID of the network interface attached to the Linux VM"
+}
+
    ```
 
 ![20_Terraform_Resource_Creation_4_2](https://github.com/user-attachments/assets/1a6772f2-a8e7-469a-8370-a487313640f1)
@@ -190,7 +221,10 @@ resource "azurerm_linux_virtual_machine" "vm" {
    terraform plan
    ```
 
-![20_Terraform_Resource_Creation_6](https://github.com/user-attachments/assets/b5e17fc1-dd02-4751-8c53-8be93b7c304b)
+![20_Terraform_Resource_Creation_6_1](https://github.com/user-attachments/assets/dd4d3ca9-e128-44d2-98ee-3bba2f5a35ab)
+
+![20_Terraform_Resource_Creation_6_2](https://github.com/user-attachments/assets/2b100597-9a39-438f-8a25-0ba4983b7456)
+
 
 ---
 
@@ -203,7 +237,9 @@ resource "azurerm_linux_virtual_machine" "vm" {
 
 2. Confirm the deployment by typing `yes` when prompted.
 
-![20_Terraform_Resource_Creation_7](https://github.com/user-attachments/assets/fdc7deaa-a9c1-4ef3-935b-79d9a7b91d8b)
+![20_Terraform_Resource_Creation_7_1](https://github.com/user-attachments/assets/dab05f96-606e-4ef8-8b9c-bd1c3c65792e)
+
+![20_Terraform_Resource_Creation_7_2](https://github.com/user-attachments/assets/720bdd3c-be06-4578-8a26-604233395861)
 
 ---
 
