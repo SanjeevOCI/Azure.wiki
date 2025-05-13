@@ -7,32 +7,6 @@
 2. Click on the **Cloud Shell** icon in the top-right corner.
 3. Select **Bash** as the shell environment.
 
-`provider "azurerm" {`
-  `features {}`
-  `subscription_id = "024da94d-4ab2-429f-9b42-a588276a504b"`
-`}`
-
-`variable "resource_group_name" {`
-  `default = "hub1_rg"`
-`}`
-
-`variable "location" {`
-  `default = "East US"`
-`}`
-
-`variable "vnet_name" {`
-  `default = "hub1_vnet"`
-`}`
-
-`variable "subnet_name" {`
-  `default = "hub1_pub_subnet"`
-`}`
-
-`# Create Resource Group`
-`resource "azurerm_resource_group" "rg" {`
-  `name     = var.resource_group_name`
-  `location = var.location`
-`}`
 
 ![Terraform_1](https://github.com/user-attachments/assets/8f0b6340-b6c9-44aa-bebe-baac051ddaec)
 
