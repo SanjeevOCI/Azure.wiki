@@ -45,8 +45,8 @@
 2. Add the following configuration to create an Azure resource group:
    ```hcl
    provider "azurerm" {
-  features {}
-  subscription_id = "024da94d-4ab2-429f-9b42-a588276a504b"
+   features {}
+   subscription_id = "024da94d-4ab2-429f-9b42-a588276a504b"
 }
 
 variable "resource_group_name" {
@@ -141,6 +141,7 @@ resource "azurerm_linux_virtual_machine" "vm" {
  
   
 4. Save and exit the editor.
+
 ---
 
 ### **4. Create a Terraform Output File**
