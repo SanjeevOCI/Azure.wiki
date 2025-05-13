@@ -162,8 +162,10 @@ resource "azurerm_linux_virtual_machine" "vm" {
 
 
 2. Add the following in the output.tf file:
-   ```hcl
-   output "resource_group_name" {
+   
+   <pre>
+```hcl
+output "resource_group_name" {
   value       = azurerm_resource_group.rg.name
   description = "The name of the resource group"
 }
@@ -198,7 +200,8 @@ output "linux_vm_nic_id" {
   description = "The ID of the network interface attached to the Linux VM"
 }
 
-   ```
+```
+</pre>
 
 ![20_Terraform_Resource_Creation_4_2](https://github.com/user-attachments/assets/1a6772f2-a8e7-469a-8370-a487313640f1)
 
