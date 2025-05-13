@@ -43,7 +43,7 @@
 ![20_Terraform_Resource_Creation_2](https://github.com/user-attachments/assets/a4ef5716-f008-4ba1-a9de-42e19dd8d409)
 
 
-2. Add the following configuration to create an Azure resource group:
+2. Add the following configuration to create Azure resources:
    
    
 ```hcl
@@ -244,7 +244,8 @@ output "linux_vm_nic_id" {
 ---
 
 ### **8. Verify the Resources**
-1. Check the created resource group in the Azure Portal:
+
+Check the created resources in the Azure Portal:
    
 ![20_Terraform_Resource_Creation_8_1](https://github.com/user-attachments/assets/48a23c5b-302d-4cc7-999d-eda0a77a12ba)
 
@@ -261,7 +262,9 @@ output "linux_vm_nic_id" {
    ```
 2. Confirm the destruction by typing `yes` when prompted.
 
-![20_Terraform_Resource_Creation_9](https://github.com/user-attachments/assets/87f61320-8660-4149-9469-eaee30a3baf0)
+![20_Terraform_Resource_Creation_9_1](https://github.com/user-attachments/assets/3b383a28-e0e0-4f29-8fea-48532920e5f3)
+
+![20_Terraform_Resource_Creation_9_2](https://github.com/user-attachments/assets/d854b326-0203-4f9f-8c61-f5e37e85e862)
 
 ---
 
