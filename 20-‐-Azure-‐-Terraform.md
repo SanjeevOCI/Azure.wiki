@@ -120,7 +120,7 @@ resource "azurerm_linux_virtual_machine" "vm" {
   location                        = var.location
   size                            = "Standard_B1ls"
   admin_username                  = "azureuser"
-  admin_password                  = "Opccompute@2025"
+  admin_password                  = "Testuser@2025"
   disable_password_authentication = false
 
   network_interface_ids = [azurerm_network_interface.vm_nic.id]
