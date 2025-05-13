@@ -123,7 +123,49 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 
 ![NAT_Gateway_16](https://github.com/user-attachments/assets/d385b824-865a-42d1-9a97-1c989eb7f321)
 
+---
 
+---
+
+This is a common situation in Azure. By default, **Azure does not allow outbound ICMP (ping) to the internet from VMs**, even if you have a NAT Gateway and outbound NSG rule for ICMP.
+
+---
+
+### **Why?**
+
+- **Azure NAT Gateway** supports outbound TCP and UDP traffic only.  
+- **ICMP (ping) is not supported** for outbound internet traffic via NAT Gateway.
+- This is [documented by Microsoft](https://learn.microsoft.com/en-us/azure/virtual-network/nat-gateway/nat-overview#protocol-support).
+
+---
+
+### **What Works?**
+
+- Outbound **TCP/UDP** (e.g., `curl`, `wget`, `apt-get`, `yum`, etc.) will work from your private VM via NAT Gateway.
+- **ICMP (ping)** to the internet will **not** work, but pinging internal/private IPs within the VNet/subnet (if allowed by NSG) will work.
+
+---
+
+### **How to Test Internet Connectivity Instead?**
+
+From your private VM, try:
+```bash
+curl https://www.google.com
+```
+or
+```bash
+nslookup www.google.com
+```
+or
+```bash
+apt-get update
+```
+These commands should succeed if your NAT Gateway and NSG are configured correctly.
+
+---
+
+**Summary:**  
+You cannot ping (ICMP) public internet addresses from a private VM via Azure NAT Gateway. Use TCP/UDP-based tools to verify outbound internet connectivity.
 
 
 
@@ -147,6 +189,8 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 |                     Azure Internet Gateway                  |
 +-------------------------------------------------------------+
 ```
+
+
 
 ---
 
