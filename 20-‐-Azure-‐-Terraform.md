@@ -43,93 +43,16 @@
 
 
 2. Add the following configuration to create an Azure resource group:
-   ```hcl
-   provider "azurerm" {
-   features {}
-   subscription_id = "024da94d-4ab2-429f-9b42-a588276a504b"
+   ```provider "azurerm" {
+  features = {}
+  subscription_id = "024da94d-4ab2-429f-9b42-a588276a504b"
 }
 
-variable "resource_group_name" {
-  default = "hub1_rg"
+resource "azurerm_resource_group" "example" {
+  name     = "MyResourceGroup"
+  location = "East US"
 }
-
-variable "location" {
-  default = "East US"
-}
-
-variable "vnet_name" {
-  default = "hub1_vnet"
-}
-
-variable "subnet_name" {
-  default = "hub1_pub_subnet"
-}
-
-resource "azurerm_resource_group" "rg" {
-  name     = var.resource_group_name
-  location = var.location
-}
-
-resource "azurerm_virtual_network" "vnet" {
-  name                = var.vnet_name
-  address_space       = ["172.1.0.0/24"]
-  location            = var.location
-  resource_group_name = azurerm_resource_group.rg.name
-}
-
-resource "azurerm_subnet" "subnet" {
-  name                 = var.subnet_name
-  resource_group_name  = azurerm_resource_group.rg.name
-  virtual_network_name = azurerm_virtual_network.vnet.name
-  address_prefixes     = ["172.1.0.0/27"]
-}
-
-resource "azurerm_public_ip" "vm_public_ip" {
-  name                = "linux-vm1-public-ip"
-  location            = var.location
-  resource_group_name = azurerm_resource_group.rg.name
-  allocation_method   = "Static"
-  sku                 = "Basic"
-}
-
-resource "azurerm_network_interface" "vm_nic" {
-  name                = "linuxserver1-nic"
-  location            = var.location
-  resource_group_name = azurerm_resource_group.rg.name
-
-  ip_configuration {
-    name                          = "internal"
-    subnet_id                     = azurerm_subnet.subnet.id
-    private_ip_address_allocation = "Dynamic"
-    public_ip_address_id          = azurerm_public_ip.vm_public_ip.id
-  }
-}
-
-resource "azurerm_linux_virtual_machine" "vm" {
-  name                            = "LinuxServer1"
-  resource_group_name             = azurerm_resource_group.rg.name
-  location                        = var.location
-  size                            = "Standard_B1ls"
-  admin_username                  = "azureuser"
-  admin_password                  = "Testuser@2025"
-  disable_password_authentication = false
-
-  network_interface_ids = [azurerm_network_interface.vm_nic.id]
-
-  os_disk {
-    caching              = "ReadWrite"
-    storage_account_type = "Standard_LRS"
-  }
-
-  source_image_reference {
-    publisher = "Canonical"
-    offer     = "UbuntuServer"
-    sku       = "18.04-LTS"
-    version   = "latest"
-  }
-}
-
-   ```
+   ```   
 
 ![20_Terraform_Resource_Creation_3](https://github.com/user-attachments/assets/8b90bc19-9e2f-4821-a74c-8df076d56855)
 
