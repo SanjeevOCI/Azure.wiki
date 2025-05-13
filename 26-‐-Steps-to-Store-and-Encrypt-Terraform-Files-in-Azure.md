@@ -1,4 +1,4 @@
-### **Manual Steps to Store Terraform Files in Azure Storage Encrypted with Your Own Customer-Managed Key (CMK) via Azure Portal**
+### **Steps to Store Terraform Files in Azure Storage Encrypted with Your Own Customer-Managed Key (CMK) via Azure Portal**
 
 ---
 
@@ -30,15 +30,7 @@
 
 ---
 
-#### **3. Assign Permissions to Storage Account for Key Vault Access**
-- In the Key Vault, go to **Access policies** > **+ Add Access Policy**.
-- Select **Key permissions**: Get, Wrap Key, Unwrap Key.
-- Under **Principal**, search for and select **Microsoft Storage** (or the storage account’s managed identity if using one).
-- Click **Add**, then **Save**.
-
----
-
-#### **4. Create a Storage Account with Encryption Using Your CMK**
+#### **3. Create a Storage Account with Encryption Using Your CMK**
 - Go to **Storage accounts** and click **Create**.
 - Fill in the details (resource group, name, region).
 - Under **Advanced** > **Encryption**, select **Customer-managed keys**.
@@ -48,13 +40,23 @@
 
 ---
 
-#### **5. Create a Container for Terraform Files**
+#### **4. Create a Container for Terraform Files**
 - Open your storage account.
 - Go to **Containers** under **Data storage**.
 - Click **+ Container**, enter a name (e.g., `terraform`), and set the access level to **Private**.
 - Click **Create**.
 
 ---
+
+#### **5. Assign Permissions to Storage Account for Key Vault Access**
+- In the Key Vault, go to **Access policies** > **+ Add Access Policy**.
+- Select **Key permissions**: Get, Wrap Key, Unwrap Key.
+- Under **Principal**, search for and select **Microsoft Storage** (or the storage account’s managed identity if using one).
+- Click **Add**, then **Save**.
+
+---
+
+
 
 #### **6. Upload Terraform Files**
 - Open the container you just created.
