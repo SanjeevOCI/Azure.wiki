@@ -125,7 +125,7 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 
 ---
 
----
+**Unable to ping to www.google.com**
 
 This is a common situation in Azure. By default, **Azure does not allow outbound ICMP (ping) to the internet from VMs**, even if you have a NAT Gateway and outbound NSG rule for ICMP.
 
