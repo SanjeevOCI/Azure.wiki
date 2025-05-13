@@ -202,8 +202,6 @@ output "linux_vm_nic_id" {
 ```
 
 
-![20_Terraform_Resource_Creation_4_2](https://github.com/user-attachments/assets/1a6772f2-a8e7-469a-8370-a487313640f1)
-
 ---
 
 
@@ -247,9 +245,12 @@ output "linux_vm_nic_id" {
 
 ### **8. Verify the Resources**
 1. Check the created resource group in the Azure Portal:
-   - Navigate to **Resource Groups** and look for `MyResourceGroup`.
+   
+![20_Terraform_Resource_Creation_8_1](https://github.com/user-attachments/assets/48a23c5b-302d-4cc7-999d-eda0a77a12ba)
 
-![20_Terraform_Resource_Creation_8](https://github.com/user-attachments/assets/f672da4f-0d0c-455f-baa2-d968f04d18be)
+![20_Terraform_Resource_Creation_8_2](https://github.com/user-attachments/assets/7127fd4a-e072-4298-8def-d1a887c2b848)
+
+![20_Terraform_Resource_Creation_8_3](https://github.com/user-attachments/assets/77d23dba-fbf2-4c7b-ba6c-41382cccd0c5)
 
 ---
 
