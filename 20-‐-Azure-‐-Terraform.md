@@ -44,8 +44,9 @@
 
 2. Add the following configuration to create an Azure resource group:
    
-   ```hcl
-      provider "azurerm" {
+   <pre>
+```hcl
+provider "azurerm" {
   features {}
   subscription_id = "024da94d-4ab2-429f-9b42-a588276a504b"
 }
@@ -134,9 +135,9 @@ resource "azurerm_linux_virtual_machine" "vm" {
     sku       = "18.04-LTS"
     version   = "latest"
   }
-}   
-
-   ```
+}
+```
+</pre>
 
 ![20_Terraform_Resource_Creation_3](https://github.com/user-attachments/assets/8b90bc19-9e2f-4821-a74c-8df076d56855)
 
