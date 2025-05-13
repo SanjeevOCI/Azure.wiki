@@ -78,6 +78,15 @@
 
 ![26_Store and Encrypt Terraform Files in Azure_18](https://github.com/user-attachments/assets/c37911c9-66b6-49e0-b28f-cc8362eb0136)
 
+**We are getting this error because the Azure Storage Account is currently set to restrict access through its network rules (firewall settings), and our IP address(49.43.27.252) is not whitelisted.**
+
+To fix this error
+
+- Go to the **Storage Account** in Azure Portal.
+- Select **Networking → Firewalls and virtual networks**.
+- Under **Firewall**, click **+ Add your client IP address**
+- Click **Save**
+
 ![26_Store and Encrypt Terraform Files in Azure_19](https://github.com/user-attachments/assets/ba3dcb8d-8c7b-459c-8ab8-e0e683a24f35)
 
 ![26_Store and Encrypt Terraform Files in Azure_20](https://github.com/user-attachments/assets/7b3e924d-41eb-4b21-b53f-2933526df099)
