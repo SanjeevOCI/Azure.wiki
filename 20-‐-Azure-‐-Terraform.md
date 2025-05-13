@@ -44,7 +44,7 @@
 
 2. Add the following configuration to create an Azure resource group:
    
-   <pre>
+   
 ```hcl
 provider "azurerm" {
   features {}
