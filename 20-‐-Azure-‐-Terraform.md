@@ -137,7 +137,7 @@ resource "azurerm_linux_virtual_machine" "vm" {
   }
 }
 ```
-</pre>
+
 
 ![20_Terraform_Resource_Creation_3](https://github.com/user-attachments/assets/8b90bc19-9e2f-4821-a74c-8df076d56855)
 
