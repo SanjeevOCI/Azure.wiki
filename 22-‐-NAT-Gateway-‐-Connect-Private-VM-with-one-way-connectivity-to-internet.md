@@ -87,7 +87,7 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 ![NAT_Gateway_7](https://github.com/user-attachments/assets/bf9a6435-cf7e-45d1-82e1-9779fa20c4cb)
 
 
-4. Add a route to the route table: This step is not needed
+4. Add a route to the route table: **This step is not needed as No UDR (User-Defined Route) is required when using NAT Gateway.**
     
 ---
 
@@ -117,15 +117,19 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 
 ![NAT_Gateway_13](https://github.com/user-attachments/assets/8949cf6a-a037-4a41-8e65-c805edc70995)
 
-![NAT_Gateway_14](https://github.com/user-attachments/assets/57c69b9b-a4be-4f69-8733-f09806ceed3a)
+4. **Now disassociate NAT Gateway from the Subnet**
 
-![NAT_Gateway_15](https://github.com/user-attachments/assets/631cb1d2-a509-4f50-b256-a8e14cb44297)
+![NAT_Gateway_13_1](https://github.com/user-attachments/assets/5c10399b-3c5f-4b46-9cb2-12b9ab3e6ee1)
 
-![NAT_Gateway_16](https://github.com/user-attachments/assets/d385b824-865a-42d1-9a97-1c989eb7f321)
+![NAT_Gateway_13_2](https://github.com/user-attachments/assets/a8aa4d9c-9129-4e20-9303-c7642ef3cb41)
+
+5. **We are no longer able to connect to www.google.com now, as NAT Gateway has been disassociated**
+   
+![NAT_Gateway_13_3](https://github.com/user-attachments/assets/4de04f24-34c2-438c-872d-301121765f80)
 
 ---
 
-**Unable to ping to www.google.com**
+**Why we are unable to ping to www.google.com using NAT Gateway, even after creating outbound security rule for ICMP **
 
 This is a common situation in Azure. By default, **Azure does not allow outbound ICMP (ping) to the internet from VMs**, even if you have a NAT Gateway and outbound NSG rule for ICMP.
 
@@ -166,9 +170,6 @@ These commands should succeed if your NAT Gateway and NSG are configured correct
 
 **Summary:**  
 You cannot ping (ICMP) public internet addresses from a private VM via Azure NAT Gateway. Use TCP/UDP-based tools to verify outbound internet connectivity.
-
-
-
 
 ---
 
