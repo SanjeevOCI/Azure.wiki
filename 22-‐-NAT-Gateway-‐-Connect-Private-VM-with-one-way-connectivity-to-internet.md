@@ -69,25 +69,7 @@ To connect a **private instance** (VM in a private subnet) to the internet for o
 
 ---
 
-#### **Step 4: Update the Route Table for the Private Subnet**
-
-1. Navigate to **Route Tables** in the Azure Portal and click **Create**.
-
-2. Configure the Route Table:
-   - **Name**: `PrivateSubnetRouteTable`
-   - **Region**: Same as the VNet.
-
-![NAT_Gateway_5](https://github.com/user-attachments/assets/ef3eb4bc-2215-40d5-94f0-38a2e267be24)
-
-
-3. After creation, associate the route table with the **Private Subnet** (`10.0.2.0/24`).
-
-![NAT_Gateway_6](https://github.com/user-attachments/assets/bf25095d-8e51-4b66-89f7-c335942cfa80)
-
-![NAT_Gateway_7](https://github.com/user-attachments/assets/bf9a6435-cf7e-45d1-82e1-9779fa20c4cb)
-
-
-4. Add a route to the route table: **This step is not needed as No UDR (User-Defined Route) is required when using NAT Gateway.**
+#### **Step 4: Update the Route Table for the Private Subnet** --> **This step is not needed as No UDR (User-Defined Route) is required when using NAT Gateway.**
     
 ---
 
