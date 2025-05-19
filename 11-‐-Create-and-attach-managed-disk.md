@@ -15,11 +15,88 @@
 
 ![AppserverVM_creation_6](https://github.com/user-attachments/assets/c0f2ab66-30ed-4b9d-bd62-4aa54835403d)
 
-![AppserverVM_creation_7](https://github.com/user-attachments/assets/f4e0df05-1553-40b1-bd71-7406d4f79482)
-
-Run lsblk command to check the existing volumes in the server.
+**Run lsblk command to check the existing volumes in the server.**
 
 `lsblk`
+
+![AppserverVM_creation_7](https://github.com/user-attachments/assets/f4e0df05-1553-40b1-bd71-7406d4f79482)
+
+**Formatting the Disk**
+
+Run “fdisk /dev/sdb” command 
+
+`fdisk /dev/sdb`
+
+2. Type “n” to create a new partition. 
+
+
+**Create a Physical Volume**
+
+1. Run "pvcreate /dev/sdb1" to create the physical volume
+
+`pvcreate /dev/sdb1`
+
+2. Run "pvdisplay /dev/sdb1" to display the physical volume created
+
+`pvdisplay /dev/sdb1`
+
+
+
+
+**Create a Volume Group**
+
+1. Run "vgcreate vg_u01 /dev/sdb1" to create the volume group
+
+```
+vgcreate vg_u01 /dev/sdb1
+```
+
+2. Run “vgdisplay vg_u01” to display the volume group created and to see the Number of Physical Extent.
+
+`vgdisplay vg_u01`
+
+
+**Create a logical volume and map it to our volume group**
+
+1. Run the below commands to create the logical volume
+
+`lvcreate -l 12799 -n lv_u01 vg_u01`
+
+`ls -l /dev/mapper/vg_u01-lv_u01`
+
+
+2. Logical volume is now created inside our volume group
+
+
+**Format this logical volume using a file system**
+
+`mkfs.ext4 /dev/mapper/vg_u01-lv_u01`
+
+
+**Create a Directory to mount the logical volume**
+
+1. Run the below commands to mount the logical volume
+
+`mkdir /u01`
+
+`mount -t ext4  /dev/mapper/vg_u01-lv_u01  /u01`
+
+2. Now we are able to see that the logical volume is mounted.
+
+
+**Mount the volume permanently in /etc/fstab or else it will get removed after the server reboots.**
+
+1. Add the line below in /etc/fstab
+
+`/dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2`
+
+
+
+2. Run the command "systemctl daemon-reload" to mount this volume premanently
+
+`mount -a`
+
+
 
 ![AppserverVM_creation_8](https://github.com/user-attachments/assets/e2ef46a3-0436-433c-89f5-41eb0739a49e)
 
@@ -46,6 +123,8 @@ Run lsblk command to check the existing volumes in the server.
 ![AppserverVM_creation_19](https://github.com/user-attachments/assets/66e7bea5-a3f1-4459-9869-5ad84c81382a)
 
 ![AppserverVM_creation_20](https://github.com/user-attachments/assets/fcd29aee-b356-457c-ad94-9a2172c2a7e9)
+
+Restart the VM and run "df -h" command to check the space usage
 
 ![AppserverVM_creation_21](https://github.com/user-attachments/assets/e7bff75d-c661-4f0b-91f2-33c1a91c2b93)
 
