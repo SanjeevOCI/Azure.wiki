@@ -73,28 +73,10 @@ vgcreate vg_u01 /dev/sdb1
 `mkfs.ext4 /dev/mapper/vg_u01-lv_u01`
 
 
-**Create a Directory to mount the logical volume**
-
-1. Run the below commands to mount the logical volume
-
-`mkdir /u01`
-
-`mount -t ext4  /dev/mapper/vg_u01-lv_u01  /u01`
-
-2. Now we are able to see that the logical volume is mounted.
-
-
-**Mount the volume permanently in /etc/fstab or else it will get removed after the server reboots.**
-
-1. Add the line below in /etc/fstab
-
-`/dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2`
 
 
 
-2. Run the command "systemctl daemon-reload" to mount this volume premanently
 
-`mount -a`
 
 
 
@@ -112,11 +94,34 @@ vgcreate vg_u01 /dev/sdb1
 
 ![AppserverVM_creation_14](https://github.com/user-attachments/assets/0c1bf296-69b7-46cd-99b8-0d18ddbb5882)
 
+
+**Create a Directory to mount the logical volume**
+
+1. Run the below commands to mount the logical volume
+
+`mkdir /u01`
+
+`mount -t ext4  /dev/mapper/vg_u01-lv_u01  /u01`
+
+2. Now we are able to see that the logical volume is mounted.
+
 ![AppserverVM_creation_15](https://github.com/user-attachments/assets/bf738d24-dcd7-48f9-a2b4-ca8240258049)
 
 ![AppserverVM_creation_16](https://github.com/user-attachments/assets/5b4edd93-ee20-4a4b-8244-82df6b012310)
 
 ![AppserverVM_creation_17](https://github.com/user-attachments/assets/58da4b22-80cc-41a4-8c11-861235f924f5)
+
+
+**Mount the volume permanently in /etc/fstab or else it will get removed after the server reboots.**
+
+1. Add the line below in /etc/fstab
+
+`/dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2`
+
+
+2. Run the command "systemctl daemon-reload" to mount this volume premanently
+
+`mount -a`
 
 ![AppserverVM_creation_18](https://github.com/user-attachments/assets/2ea19c56-86d0-4eed-a65e-efe266cb844e)
 
@@ -124,7 +129,7 @@ vgcreate vg_u01 /dev/sdb1
 
 ![AppserverVM_creation_20](https://github.com/user-attachments/assets/fcd29aee-b356-457c-ad94-9a2172c2a7e9)
 
-Restart the VM and run "df -h" command to check the space usage
+Restart the VM and run "lsblk" and "df -h" command to check the new partition
 
 ![AppserverVM_creation_21](https://github.com/user-attachments/assets/e7bff75d-c661-4f0b-91f2-33c1a91c2b93)
 
