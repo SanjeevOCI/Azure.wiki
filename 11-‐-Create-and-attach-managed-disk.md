@@ -15,11 +15,15 @@
 
 ![AppserverVM_creation_6](https://github.com/user-attachments/assets/c0f2ab66-30ed-4b9d-bd62-4aa54835403d)
 
+---
+
 **Run lsblk command to check the existing volumes in the server.**
 
 `lsblk`
 
 ![AppserverVM_creation_7](https://github.com/user-attachments/assets/f4e0df05-1553-40b1-bd71-7406d4f79482)
+
+---
 
 **Formatting the Disk**
 
@@ -28,7 +32,7 @@ Run “fdisk /dev/sdb” command
 `fdisk /dev/sdb`
 
 2. Type “n” to create a new partition. 
-
+---
 
 **Create a Physical Volume**
 
@@ -39,26 +43,14 @@ Run “fdisk /dev/sdb” command
 2. Run "pvdisplay /dev/sdb1" to display the physical volume created
 
 `pvdisplay /dev/sdb1`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+---
 
 
 ![AppserverVM_creation_8](https://github.com/user-attachments/assets/e2ef46a3-0436-433c-89f5-41eb0739a49e)
 
 ![AppserverVM_creation_9](https://github.com/user-attachments/assets/26cff39b-152b-4306-a4a4-307cea0dd416)
+---
+
 
 **Create a Volume Group**
 
@@ -75,6 +67,7 @@ vgcreate vg_u01 /dev/sdb1
 ![AppserverVM_creation_10](https://github.com/user-attachments/assets/1c0a77b6-dd99-445d-89f8-03881dc1e51c)
 
 ![AppserverVM_creation_11](https://github.com/user-attachments/assets/f07b8363-014f-4fc6-bcd8-a6c64ae4c444)
+---
 
 
 **Create a logical volume and map it to our volume group**
@@ -92,6 +85,7 @@ vgcreate vg_u01 /dev/sdb1
 ![AppserverVM_creation_12](https://github.com/user-attachments/assets/a84ed9b7-3e2e-457b-a95b-6c4847a5b4c5)
 
 ![AppserverVM_creation_13](https://github.com/user-attachments/assets/6a0a3bfa-325a-44ef-a406-f8712c19f47d)
+---
 
 
 **Format this logical volume using a file system**
@@ -99,6 +93,7 @@ vgcreate vg_u01 /dev/sdb1
 `mkfs.ext4 /dev/mapper/vg_u01-lv_u01`
 
 ![AppserverVM_creation_14](https://github.com/user-attachments/assets/0c1bf296-69b7-46cd-99b8-0d18ddbb5882)
+---
 
 
 **Create a Directory to mount the logical volume**
@@ -116,6 +111,7 @@ vgcreate vg_u01 /dev/sdb1
 ![AppserverVM_creation_16](https://github.com/user-attachments/assets/5b4edd93-ee20-4a4b-8244-82df6b012310)
 
 ![AppserverVM_creation_17](https://github.com/user-attachments/assets/58da4b22-80cc-41a4-8c11-861235f924f5)
+---
 
 
 **Mount the volume permanently in /etc/fstab or else it will get removed after the server reboots.**
@@ -136,6 +132,8 @@ vgcreate vg_u01 /dev/sdb1
 ![AppserverVM_creation_19](https://github.com/user-attachments/assets/66e7bea5-a3f1-4459-9869-5ad84c81382a)
 
 ![AppserverVM_creation_20](https://github.com/user-attachments/assets/fcd29aee-b356-457c-ad94-9a2172c2a7e9)
+---
+
 
 Restart the VM and run "lsblk" and "df -h" command to check the new partition
 
