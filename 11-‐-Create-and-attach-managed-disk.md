@@ -43,6 +43,23 @@ Run “fdisk /dev/sdb” command
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+![AppserverVM_creation_8](https://github.com/user-attachments/assets/e2ef46a3-0436-433c-89f5-41eb0739a49e)
+
+![AppserverVM_creation_9](https://github.com/user-attachments/assets/26cff39b-152b-4306-a4a4-307cea0dd416)
+
 **Create a Volume Group**
 
 1. Run "vgcreate vg_u01 /dev/sdb1" to create the volume group
@@ -54,6 +71,10 @@ vgcreate vg_u01 /dev/sdb1
 2. Run “vgdisplay vg_u01” to display the volume group created and to see the Number of Physical Extent.
 
 `vgdisplay vg_u01`
+
+![AppserverVM_creation_10](https://github.com/user-attachments/assets/1c0a77b6-dd99-445d-89f8-03881dc1e51c)
+
+![AppserverVM_creation_11](https://github.com/user-attachments/assets/f07b8363-014f-4fc6-bcd8-a6c64ae4c444)
 
 
 **Create a logical volume and map it to our volume group**
@@ -68,29 +89,14 @@ vgcreate vg_u01 /dev/sdb1
 2. Logical volume is now created inside our volume group
 
 
-**Format this logical volume using a file system**
-
-`mkfs.ext4 /dev/mapper/vg_u01-lv_u01`
-
-
-
-
-
-
-
-
-
-![AppserverVM_creation_8](https://github.com/user-attachments/assets/e2ef46a3-0436-433c-89f5-41eb0739a49e)
-
-![AppserverVM_creation_9](https://github.com/user-attachments/assets/26cff39b-152b-4306-a4a4-307cea0dd416)
-
-![AppserverVM_creation_10](https://github.com/user-attachments/assets/1c0a77b6-dd99-445d-89f8-03881dc1e51c)
-
-![AppserverVM_creation_11](https://github.com/user-attachments/assets/f07b8363-014f-4fc6-bcd8-a6c64ae4c444)
-
 ![AppserverVM_creation_12](https://github.com/user-attachments/assets/a84ed9b7-3e2e-457b-a95b-6c4847a5b4c5)
 
 ![AppserverVM_creation_13](https://github.com/user-attachments/assets/6a0a3bfa-325a-44ef-a406-f8712c19f47d)
+
+
+**Format this logical volume using a file system**
+
+`mkfs.ext4 /dev/mapper/vg_u01-lv_u01`
 
 ![AppserverVM_creation_14](https://github.com/user-attachments/assets/0c1bf296-69b7-46cd-99b8-0d18ddbb5882)
 
@@ -115,6 +121,8 @@ vgcreate vg_u01 /dev/sdb1
 **Mount the volume permanently in /etc/fstab or else it will get removed after the server reboots.**
 
 1. Add the line below in /etc/fstab
+
+`sudo vi /etc/fstab`
 
 `/dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2`
 
