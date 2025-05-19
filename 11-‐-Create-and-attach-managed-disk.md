@@ -29,7 +29,7 @@
 
 Run “fdisk /dev/sdb” command 
 
-`fdisk /dev/sdb`
+`sudo fdisk /dev/sdb`
 
 2. Type “n” to create a new partition. 
 ---
@@ -38,12 +38,11 @@ Run “fdisk /dev/sdb” command
 
 1. Run "pvcreate /dev/sdb1" to create the physical volume
 
-`pvcreate /dev/sdb1`
+`sudo pvcreate /dev/sdb1`
 
 2. Run "pvdisplay /dev/sdb1" to display the physical volume created
 
-`pvdisplay /dev/sdb1`
----
+`sudo pvdisplay /dev/sdb1`
 
 
 ![AppserverVM_creation_8](https://github.com/user-attachments/assets/e2ef46a3-0436-433c-89f5-41eb0739a49e)
@@ -57,12 +56,12 @@ Run “fdisk /dev/sdb” command
 1. Run "vgcreate vg_u01 /dev/sdb1" to create the volume group
 
 ```
-vgcreate vg_u01 /dev/sdb1
+sudo vgcreate vg_u01 /dev/sdb1
 ```
 
 2. Run “vgdisplay vg_u01” to display the volume group created and to see the Number of Physical Extent.
 
-`vgdisplay vg_u01`
+`sudo vgdisplay vg_u01`
 
 ![AppserverVM_creation_10](https://github.com/user-attachments/assets/1c0a77b6-dd99-445d-89f8-03881dc1e51c)
 
@@ -74,7 +73,7 @@ vgcreate vg_u01 /dev/sdb1
 
 1. Run the below commands to create the logical volume
 
-`lvcreate -l 12799 -n lv_u01 vg_u01`
+`sudo lvcreate -l 12799 -n lv_u01 vg_u01`
 
 `ls -l /dev/mapper/vg_u01-lv_u01`
 
@@ -90,7 +89,7 @@ vgcreate vg_u01 /dev/sdb1
 
 **Format this logical volume using a file system**
 
-`mkfs.ext4 /dev/mapper/vg_u01-lv_u01`
+`sudo mkfs.ext4 /dev/mapper/vg_u01-lv_u01`
 
 ![AppserverVM_creation_14](https://github.com/user-attachments/assets/0c1bf296-69b7-46cd-99b8-0d18ddbb5882)
 ---
@@ -102,7 +101,7 @@ vgcreate vg_u01 /dev/sdb1
 
 `mkdir /u01`
 
-`mount -t ext4  /dev/mapper/vg_u01-lv_u01  /u01`
+`sudo mount -t ext4  /dev/mapper/vg_u01-lv_u01  /u01`
 
 2. Now we are able to see that the logical volume is mounted.
 
