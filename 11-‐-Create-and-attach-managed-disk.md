@@ -19,7 +19,7 @@
 
 Run lsblk command to check the existing volumes in the server.
 
-``` lsblk ```
+`lsblk`
 
 ![AppserverVM_creation_8](https://github.com/user-attachments/assets/e2ef46a3-0436-433c-89f5-41eb0739a49e)
 
