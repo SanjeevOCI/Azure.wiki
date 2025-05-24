@@ -1,4 +1,39 @@
-## Steps to Create and attach managed disk :-
+# 💾 Create and Attach a Managed Disk to an Azure VM
+
+This lab demonstrates how to **create a managed disk** and **attach it** to an existing **Azure Virtual Machine** using the **Azure Portal**.
+
+---
+
+## 🧱 Prerequisites
+
+- An active Azure subscription
+- An existing Azure Virtual Machine (VM)
+- Appropriate permissions to create disks and modify VMs
+
+---
+
+## 🔹 Step 1: Navigate to “Disks”
+
+1. Go to the [Azure Portal](https://portal.azure.com/)
+2. Use the top search bar to search for **Disks**
+3. Click **+ Add** to create a new managed disk
+
+📷 *Refer to Screenshot 1*
+
+---
+
+## 🔹 Step 2: Create a New Managed Disk
+
+Fill in the disk creation details:
+
+- **Subscription** and **Resource Group**: Match the VM’s
+- **Disk Name**: e.g., `DataDisk1`
+- **Region**: Same as the VM’s region
+- **Availability Zone**: Optional; align with the VM if needed
+- **Size and Performance**: Choose a disk type (Standard HDD, Standard SSD, Premium SSD) and size (e.g., 128 GiB)
+
+Click **Review + Create**, then **C**
+
 
 
 ![11_Create_Attach_Managed_Disk_1](https://github.com/user-attachments/assets/e569efe2-c0d8-4e43-a50d-d03fbe43462b)
