@@ -39,6 +39,7 @@ By default, when a VM is created in a public subnet with an associated public IP
 
 ```bash
 ping google.com
+```
 
 📷 Refer to Screenshot 4: Successful Ping to google.com
 ![17_Internet_Gateway_Azure_4](https://github.com/user-attachments/assets/6ffc3bf0-7475-43c7-b42e-3ff62b1e6836)
