@@ -12,7 +12,7 @@ This lab demonstrates how to **create a managed disk** and **attach it** to an e
 
 ---
 
-## 🔹 Step 1: Navigate to “Disks”
+## 🔹 Step 1: From BastionVM, SSH to PrivateVM. Now Navigate to “Disks” in the Private VM
 
 1. Go to the [Azure Portal](https://portal.azure.com/)
 2. Use the top search bar to search for **Disks**
