@@ -18,6 +18,7 @@
 ![30_Send-data-to-blob-storage-from-instance_4](https://github.com/user-attachments/assets/759eedac-88f0-42ac-a57e-32c6e2e2d113)
 
 6. Create upload file in VM
+
 ![30_Send-data-to-blob-storage-from-instance_6](https://github.com/user-attachments/assets/aae104e0-7a49-4d42-94e0-d1c0b17a79bf)
 
 ---
