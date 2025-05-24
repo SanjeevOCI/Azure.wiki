@@ -18,7 +18,15 @@ This lab demonstrates how to **create a managed disk** and **attach it** to an e
 2. Use the top search bar to search for **Disks**
 3. Click **+ Add** to create a new managed disk
 
-📷 *Refer to Screenshot 1*
+📷 *Refer to below screenshots*
+
+![11_Create_Attach_Managed_Disk_1](https://github.com/user-attachments/assets/e569efe2-c0d8-4e43-a50d-d03fbe43462b)
+
+![11_Create_Attach_Managed_Disk_2](https://github.com/user-attachments/assets/cb2df1bc-fec3-4344-9884-8b3d07b4be4d)
+
+![11_Create_Attach_Managed_Disk_3](https://github.com/user-attachments/assets/bd53339a-eafb-4e33-889a-bd458f031f47)
+
+![AppserverVM_creation_3](https://github.com/user-attachments/assets/ba57292b-8438-47d6-a4ae-5f53483cdb27)
 
 ---
 
@@ -33,16 +41,6 @@ Fill in the disk creation details:
 - **Size and Performance**: Choose a disk type (Standard HDD, Standard SSD, Premium SSD) and size (e.g., 128 GiB)
 
 Click **Review + Create**, then **C**
-
-
-
-![11_Create_Attach_Managed_Disk_1](https://github.com/user-attachments/assets/e569efe2-c0d8-4e43-a50d-d03fbe43462b)
-
-![11_Create_Attach_Managed_Disk_2](https://github.com/user-attachments/assets/cb2df1bc-fec3-4344-9884-8b3d07b4be4d)
-
-![11_Create_Attach_Managed_Disk_3](https://github.com/user-attachments/assets/bd53339a-eafb-4e33-889a-bd458f031f47)
-
-![AppserverVM_creation_3](https://github.com/user-attachments/assets/ba57292b-8438-47d6-a4ae-5f53483cdb27)
 
 ![AppserverVM_creation_4](https://github.com/user-attachments/assets/c0ae43c6-e2c1-4bcc-9a62-f19ba4afbdfa)
 
