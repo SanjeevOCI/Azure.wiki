@@ -1,22 +1,63 @@
-## Create Resource Group
+# 🌐 Application Gateway in Azure
 
-Create a Resource Group for the Application Gateway.
+This lab demonstrates the steps to set up an **Azure Application Gateway**, including the creation of necessary resources and configuration of a backend web server.
 
-![18_Application_Gateway_Azure_1](https://github.com/user-attachments/assets/b444a87b-b4ec-4652-8c4b-d3abf12500df)
+---
+
+## 🧱 Prerequisites
+
+- An active Azure subscription
+- Basic understanding of Azure networking components
+
+---
+
+## 🔹 Step 1: Create a Resource Group
+
+1. Navigate to the [Azure Portal](https://portal.azure.com/).
+2. Search for **Resource groups** and click **+ Create**.
+3. Fill in the required details:
+   - **Subscription**: Select your subscription.
+   - **Resource Group**: Enter a name (e.g., `AppGatewayRG`).
+   - **Region**: Choose a region (e.g., `East US`).
+4. Click **Review + Create**, then **Create**.
+
+📷 *Refer to Screenshot: ![18_Application_Gateway_Azure_1](https://github.com/user-attachments/assets/b444a87b-b4ec-4652-8c4b-d3abf12500df)
 
 
 
-## Create Virtual Network
-Create a Virtual Network for the Application Gateway. Also create two Subnets of VNet
+---
 
-![18_Application_Gateway_Azure_2](https://github.com/user-attachments/assets/8b7ab1ac-ae52-4c8c-90e2-c2d40f6c148e)
+## 🔹 Step 2: Create a Virtual Network and Subnets
+
+1. In the Azure Portal, search for **Virtual networks** and click **+ Create**.
+2. Fill in the required details:
+   - **Name**: Enter a name (e.g., `AppGatewayVNet`).
+   - **Address space**: Define the address space (e.g., `10.0.0.0/16`).
+3. Under **Subnets**, create two subnets:
+   - **AppGatewaySubnet**: e.g., `10.0.1.0/24`
+   - **BackendSubnet**: e.g., `10.0.2.0/24`
+4. Click **Review + Create**, then **Create**.
+
+📷 *Refer to Screenshot: ![18_Application_Gateway_Azure_2](https://github.com/user-attachments/assets/8b7ab1ac-ae52-4c8c-90e2-c2d40f6c148e)
 
 
 
-## Create Virtual Machine
-Create a Virtual Machine for the Application Gateway. 
+---
 
-![19_Application_Gateway_Azure_3](https://github.com/user-attachments/assets/560a1273-2bf7-4f35-acd9-f24a32f06140)
+## 🔹 Step 3: Create a Virtual Machine
+
+1. Navigate to **Virtual machines** and click **+ Create**.
+2. Fill in the required details:
+   - **Name**: Enter a name (e.g., `BackendVM`).
+   - **Region**: Same as the Resource Group.
+   - **Image**: Choose a Linux distribution (e.g., `CentOS`).
+   - **Size**: Select an appropriate size.
+   - **Authentication type**: Choose SSH public key or password.
+   - **Inbound port rules**: Allow **HTTP (80)** and **SSH (22)**.
+3. Under **Networking**, place the VM in the **BackendSubnet** of `AppGatewayVNet`.
+4. Click **Review + Create**, then **Create**.
+
+📷 *Refer to Screenshot: ![19_Application_Gateway_Azure_3](https://github.com/user-attachments/assets/560a1273-2bf7-4f35-acd9-f24a32f06140)
 
 
 ## After creating the VM, we need to follow the below steps :
