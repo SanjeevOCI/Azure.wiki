@@ -1,4 +1,4 @@
-### In-Place vs Out-of-Place Upgrade: Cloud Examples (OCI, Azure, AWS, GCP)
+### In-Place vs Out-of-Place Upgrade:
 
 ---
 
