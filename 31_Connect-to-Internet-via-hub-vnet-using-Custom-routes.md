@@ -8,11 +8,13 @@
 
 ### **Step 1: Deploy Hub and Spoke VNets**
 
-1. **Create Hub VNet** (`10.0.0.0/24`) with a NATSubnet (`10.0.0.0/27`).
-2. **Create Spoke VNet** (`10.1.0.0/24`) with a AppSubnet (`10.1.0.0/27`).
+1. **Create Hub VNet** (`10.0.0.0/24`) with a **Private** NATSubnet (`10.0.0.0/27`).
+2. **Create Spoke VNet** (`10.1.0.0/24`) with a **Private** AppSubnet (`10.1.0.0/27`).
 
 ![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_1](https://github.com/user-attachments/assets/206ea28d-415f-4f26-bbab-4542a025d837)
+
 ![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_2](https://github.com/user-attachments/assets/43d90a67-59ed-4828-bcf9-c417ac622bd5)
+
 ![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_3](https://github.com/user-attachments/assets/2c05b221-eb20-46a3-a4c3-e71637695392)
 
 
@@ -23,12 +25,23 @@
 - Set up **VNet peering** between spoke and the hub.
 - In peering settings, **enable “Use remote gateway”** on the spoke side and **“Allow gateway transit”** on the hub side.
 
+![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_4](https://github.com/user-attachments/assets/25d8673a-9a49-46d1-a37f-27205f382b1c)
+
 ---
 
 ### **Step 3: Deploy NAT Gateway or Azure Firewall in Hub VNet**
 
 - Create a **NAT Gateway** in NATSubnet in the Hub VNet.
+
 - Attach the NAT Gateway to the NATSubnet.
+
+![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_5](https://github.com/user-attachments/assets/79aab378-8ea1-4fa5-8621-95ac3d9cf2e0)
+
+![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_6](https://github.com/user-attachments/assets/99a782c6-a017-4486-83e4-79a0367818a6)
+
+![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_7](https://github.com/user-attachments/assets/68e7c1a6-6b4e-421f-8717-219a13112160)
+
+![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_8](https://github.com/user-attachments/assets/0ed25a5d-df68-4d66-80a7-08cc4daf3be0)
 
 ---
 
