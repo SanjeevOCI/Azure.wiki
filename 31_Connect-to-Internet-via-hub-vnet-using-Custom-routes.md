@@ -8,8 +8,13 @@
 
 ### **Step 1: Deploy Hub and Spoke VNets**
 
-1. **Create Hub VNet** (`10.0.0.0/24`) with a NATSubnet (`10.0.1.0/27`).
+1. **Create Hub VNet** (`10.0.0.0/24`) with a NATSubnet (`10.0.0.0/27`).
 2. **Create Spoke VNet** (`10.1.0.0/24`) with a AppSubnet (`10.1.0.0/27`).
+
+![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_1](https://github.com/user-attachments/assets/206ea28d-415f-4f26-bbab-4542a025d837)
+![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_2](https://github.com/user-attachments/assets/43d90a67-59ed-4828-bcf9-c417ac622bd5)
+![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_3](https://github.com/user-attachments/assets/2c05b221-eb20-46a3-a4c3-e71637695392)
+
 
 ---
 
