@@ -44,7 +44,7 @@
 
 ---
 
-### **Step 4: Create a Route Table for Spoke Subnets**
+### **Step 4: Create a Route Table for Spoke Subnets** --> **This step is not needed**
 
 1. Go to **Route tables** > **Create**.
 2. Add a route:
@@ -55,7 +55,7 @@
 
 ---
 
-### **Step 5: Associate Route Table with Spoke Subnet**
+### **Step 5: Associate Route Table with Spoke Subnet** --> **This step is not needed**
 
 - Associate the custom route table with **spoke subnet**.
 
@@ -63,7 +63,8 @@
 
 ### **Step 6: Test Connectivity**
 
-- Deploy a VM in a spoke AppSubnet.
+- Deploy a BastionVM in Hub BastionSubnet and a ApppVM in spoke AppSubnet.
+- Connect to BastionVM in Hub BastionSubnet and then SSH to ApppVM in spoke AppSubnet.
 - Try to access the internet (e.g., `curl https://www.microsoft.com`).
 - The traffic will route through the hub VNet’s NAT Gateway or Firewall.
 
