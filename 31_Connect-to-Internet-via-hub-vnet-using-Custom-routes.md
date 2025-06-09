@@ -9,7 +9,7 @@
 ### **Step 1: Deploy Hub and Spoke VNets**
 
 1. **Create Hub VNet** (e.g., `10.0.0.0/24`) with a subnet (e.g., `10.0.1.0/27`).
-2. **Create Spoke VNet(s)** (e.g., `10.1.0.0/24`, `10.2.0.0/27`) with their own subnets.
+2. **Create Spoke VNet(s)** (e.g., `10.1.0.0/24`, `10.2.0.0/24`) with their own subnets.
 
 ---
 
