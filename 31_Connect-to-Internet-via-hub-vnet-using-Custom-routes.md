@@ -1,7 +1,3 @@
-Certainly! Here’s how you can **connect to the internet via a hub VNet using custom routes** in Azure (Hub-and-Spoke architecture):
-
----
-
 ## **Steps to Connect to Internet via Hub VNet Using Custom Routes**
 
 ### **Scenario**
