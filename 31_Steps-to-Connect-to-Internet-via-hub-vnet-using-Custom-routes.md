@@ -1,4 +1,3 @@
-```markdown
 ## Steps to Allow AppVM in Spoke to Access Internet via Hub NAT Gateway
 
 ---
