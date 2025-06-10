@@ -7,11 +7,17 @@
   - `NatSubnet` → `10.0.0.0/27`
   - `BastionSubnet` → `10.0.0.32/27`
 
+![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_1](https://github.com/user-attachments/assets/0a12fe15-814d-4c18-8e81-2973d940f6c7)
+
+![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_2](https://github.com/user-attachments/assets/4f0b1027-9e5b-4c90-891b-1ec3c0c04d1b)
+
 ---
 
 ### 2. Create Spoke VNet
 - **Address space:** `10.1.0.0/24`
 - **Subnet:** `AppSubnet` → `10.1.0.0/27`
+
+![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_3](https://github.com/user-attachments/assets/0ff7c2a2-fefd-453e-843b-f8048dc1bb8f)
 
 ---
 
