@@ -28,6 +28,20 @@
 
 ---
 
+### **Step 3: Create NSG for AppSubnet in Spoke**
+
+- Inbound Rules:
+	Allow from VirtualNetwork → Port: 22, 443, 80
+- Outbound Rules:
+	Allow to 0.0.0.0/0 → Port: 443, 80 (Priority: 100)
+
+Create a **NAT Gateway** in NATSubnet in the Hub VNet.
+
+- Attach the NAT Gateway to the NATSubnet.
+
+---
+
+
 ### **Step 3: Deploy NAT Gateway or Azure Firewall in Hub VNet**
 
 - Create a **NAT Gateway** in NATSubnet in the Hub VNet.
