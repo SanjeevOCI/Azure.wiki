@@ -107,7 +107,7 @@ sudo netfilter-persistent save
 - **Route Name:** `Custom_Route_To_NATGateway_in_Hub`
 - **Address prefix:** `0.0.0.0/0`
 - **Next hop type:** Virtual Appliance
-- **Next hop address:** `10.0.0.4` (private IP of NVA)
+- **Next hop address:** `10.1.0.4` (private IP of NVA)
 
 ![31_Connect_Internet_via_hub_ vnet_using_Custom_routes_9](https://github.com/user-attachments/assets/fa15b993-b3b5-4df2-a81a-f6ec54b4ecb5)
 
