@@ -1,3 +1,13 @@
+## OCI to Azure Migration – Short Interview-Ready Version
+
+I led the migration of a core application from OCI to Azure to standardize platforms and leverage Azure-native integration and security. We used ExpressRoute private peering to connect OCI to Azure’s Hub VNet, where traffic was routed through a Palo Alto Firewall and Application Gateway before reaching the appropriate tier in a Spoke VNet (web, app, DB).
+
+I designed the network and infrastructure using modular Terraform code, stored and version-controlled in GitHub. Existing resources were imported into Terraform state; new ones were created as needed. The workflow included `terraform init`, `plan`, and `apply`, followed by DevOps review and CI/CD integration in Azure DevOps.
+
+This approach ensured secure, automated, and auditable infrastructure provisioning, with clear network segmentation and governance between OCI and Azure.
+
+---
+
 ## 🔹 OCI to Azure Migration – Realistic Interview Narrative
 
 I led a critical migration from **Oracle Cloud Infrastructure (OCI) to Azure** for a core application called **CSL Services**, which handled customer loyalty and partner transactions. The migration was driven by a business requirement to standardize platforms, improve integration with Microsoft 365, and leverage Azure-native monitoring and security.
