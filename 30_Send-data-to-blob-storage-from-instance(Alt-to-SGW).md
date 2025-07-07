@@ -1,4 +1,4 @@
-**step-by-step guide to send data from an Azure VM to Azure Blob Storage** (an alternative to using Storage Gateway/SGW):
+**Objective :- Send data from an Azure VM to Azure Blob Storage** (an alternative to using Storage Gateway/SGW):
 
 ---
 
