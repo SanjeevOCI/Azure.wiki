@@ -1,4 +1,4 @@
-## Steps to Allow AppVM in Spoke to Access Internet via Hub NAT Gateway
+## Objective :- Allow AppVM in Spoke to Access Internet via Hub NAT Gateway
 
 
 ### 1. Create Hub VNet
