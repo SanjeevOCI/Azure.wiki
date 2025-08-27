@@ -1,4 +1,4 @@
-# 13 ‐ Azure_Key_Vault_Keys_and_Rotation
+# Azure_Key_Vault_Keys_and_Rotation
 
 This guide walks through creating an **Azure Key Vault**, generating a **Key**, handling **RBAC permission issues**, and setting up **manual and automated key rotation**.
 
