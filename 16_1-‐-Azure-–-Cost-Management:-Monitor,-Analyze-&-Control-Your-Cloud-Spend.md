@@ -44,5 +44,3 @@ This ensures proactive monitoring of Azure spending.
 
 ---
 
-## ✅ Suggested Wiki Page Title  
-**Azure – Cost Management: Monitor, Analyze & Control Your Cloud Spend**
