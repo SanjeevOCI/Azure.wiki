@@ -84,5 +84,3 @@ Now, only your personal laptop can connect to the VM.
 
 ---
 
-## ✅ Suggested Wiki Page Title  
-**Azure – Internet Access Control using NSG Rules (Outbound & Inbound Scenarios)**
