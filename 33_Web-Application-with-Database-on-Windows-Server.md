@@ -49,6 +49,8 @@ By the end of this lab, you will have:
    - Region: East US (or your preferred region)
 5. Click "Review + Create" → "Create"
 
+<img width="805" height="220" alt="33_Web-Application-with-Database-on-Windows-Server_!" src="https://github.com/user-attachments/assets/e9d19f8f-4b3f-45dd-a19a-6b5292712fb0" />
+
 ---
 
 ## Step 2: Create Virtual Network
@@ -68,6 +70,12 @@ By the end of this lab, you will have:
 5. Security tab: Leave defaults
 6. Click "Review + Create" → "Create"
 
+
+<img width="826" height="182" alt="33_Web-Application-with-Database-on-Windows-Server_2" src="https://github.com/user-attachments/assets/b705bfd5-065d-45a5-8095-a57d603b8702" />
+
+<img width="859" height="224" alt="33_Web-Application-with-Database-on-Windows-Server_3" src="https://github.com/user-attachments/assets/57322682-4de6-4ecf-822d-5023acb880ca" />
+
+
 ---
 
 ## Step 3: Create Network Security Group (NSG)
@@ -82,6 +90,12 @@ By the end of this lab, you will have:
 5. Once created, click "Go to resource"
 6. Add inbound security rules:
 
+<img width="827" height="244" alt="33_Web-Application-with-Database-on-Windows-Server_4" src="https://github.com/user-attachments/assets/42780d56-6e5a-46fe-b728-341aa984f995" />
+
+<img width="949" height="260" alt="33_Web-Application-with-Database-on-Windows-Server_5" src="https://github.com/user-attachments/assets/139127e4-7d94-45eb-8730-33af619edb73" />
+
+---
+
 ### Rule 1: Allow RDP
 - Click "Inbound security rules" → "+ Add"
   - Source: My IP address (or specific IP)
@@ -94,6 +108,9 @@ By the end of this lab, you will have:
   - Priority: 300
   - Name: Allow-RDP
 - Click "Add"
+
+<img width="297" height="408" alt="33_Web-Application-with-Database-on-Windows-Server_6" src="https://github.com/user-attachments/assets/b45626fa-46df-4ce2-9170-68832e06819d" />
+
 
 ### Rule 2: Allow HTTP
 - Click "+ Add"
@@ -108,6 +125,9 @@ By the end of this lab, you will have:
   - Name: Allow-HTTP
 - Click "Add"
 
+<img width="287" height="406" alt="33_Web-Application-with-Database-on-Windows-Server_7" src="https://github.com/user-attachments/assets/c5f730b5-0e42-471e-b9e7-fdbbff920e01" />
+
+
 ### Rule 3: Allow HTTPS
 - Click "+ Add"
   - Source: Any
@@ -119,6 +139,10 @@ By the end of this lab, you will have:
   - Priority: 320
   - Name: Allow-HTTPS
 - Click "Add"
+
+<img width="285" height="406" alt="33_Web-Application-with-Database-on-Windows-Server_8" src="https://github.com/user-attachments/assets/cacac416-1573-4a1a-8dbe-51fda12141b5" />
+
+<img width="950" height="272" alt="33_Web-Application-with-Database-on-Windows-Server_9" src="https://github.com/user-attachments/assets/c0d072de-617a-4ba7-be03-9ef60975cc42" />
 
 ---
 
@@ -145,6 +169,12 @@ By the end of this lab, you will have:
 - Select inbound ports: RDP (3389)
 - Licensing: Check the box if you have Windows Server license
 
+
+<img width="430" height="383" alt="33_Web-Application-with-Database-on-Windows-Server_10" src="https://github.com/user-attachments/assets/d85bc101-c917-4c3e-936e-7ab549d31064" />
+
+<img width="416" height="344" alt="33_Web-Application-with-Database-on-Windows-Server_11" src="https://github.com/user-attachments/assets/d7649800-1bdc-4cd8-8d7a-d9766b27b6c7" />
+
+
 ### Disks Tab:
 - OS disk type: Standard SSD
 - Leave other defaults
@@ -157,6 +187,9 @@ By the end of this lab, you will have:
 - Configure network security group: Select NSG-WebServer
 - Delete public IP and NIC when VM is deleted: Check this box
 
+<img width="398" height="340" alt="33_Web-Application-with-Database-on-Windows-Server_12" src="https://github.com/user-attachments/assets/f0a8d792-aab3-4f5d-8bfb-abd06471a6ec" />
+
+
 ### Management Tab:
 - Enable auto-shutdown: On (optional, set to 7:00 PM)
 - Boot diagnostics: Enable with managed storage account
@@ -167,6 +200,10 @@ By the end of this lab, you will have:
 4. Verify all settings
 5. Click "Create"
 6. Wait 5-10 minutes for deployment to complete
+
+<img width="490" height="401" alt="33_Web-Application-with-Database-on-Windows-Server_13" src="https://github.com/user-attachments/assets/90d6cc0f-83a1-431a-82e4-e57710130477" />
+
+<img width="948" height="237" alt="33_Web-Application-with-Database-on-Windows-Server_14" src="https://github.com/user-attachments/assets/feb31b85-5c96-4e8e-83d5-7f5f1fc5c7ca" />
 
 ---
 
