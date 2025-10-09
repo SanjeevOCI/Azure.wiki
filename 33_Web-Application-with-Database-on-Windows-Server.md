@@ -232,11 +232,22 @@ By the end of this lab, you will have:
   - Select "Basic" (5 DTUs, 2GB storage) - Cost effective for testing
   - Click "Apply"
 
+
+<img width="419" height="399" alt="33_Web-Application-with-Database-on-Windows-Server_15" src="https://github.com/user-attachments/assets/ce530926-325c-45a8-a424-5025695f8a95" />
+
+<img width="470" height="408" alt="33_Web-Application-with-Database-on-Windows-Server_16" src="https://github.com/user-attachments/assets/96fd524b-412e-4c77-9563-9e8899716da9" />
+
+
 ### Networking Tab:
 - Connectivity method: Public endpoint
 - Firewall rules:
   - Allow Azure services and resources to access this server: Yes
   - Add current client IP address: Yes
+
+<img width="422" height="391" alt="33_Web-Application-with-Database-on-Windows-Server_17" src="https://github.com/user-attachments/assets/ac20d887-f8df-40e4-8bc1-4fc917ef589d" />
+
+<img width="374" height="410" alt="33_Web-Application-with-Database-on-Windows-Server_18" src="https://github.com/user-attachments/assets/843f2013-e903-4342-b41c-cb66fb8fca77" />
+
 
 ### Security Tab: Leave defaults
 
@@ -246,6 +257,8 @@ By the end of this lab, you will have:
 
 3. Click "Review + Create" → "Create"
 4. Wait 3-5 minutes for deployment
+
+<img width="929" height="227" alt="33_Web-Application-with-Database-on-Windows-Server_19" src="https://github.com/user-attachments/assets/2425ee26-e0d7-4f1b-90d5-76f6ac79f1ce" />
 
 ---
 
@@ -262,6 +275,8 @@ By the end of this lab, you will have:
      - End IP: Same IP
    - Click "Save"
 
+<img width="626" height="409" alt="33_Web-Application-with-Database-on-Windows-Server_20" src="https://github.com/user-attachments/assets/a0b53c11-db8f-4c36-88d3-25805d600875" />
+
 ---
 
 # PHASE 4: Configure Windows Server & IIS
@@ -277,6 +292,13 @@ By the end of this lab, you will have:
    - Password: TechStore@2024!
 6. Click "Yes" to accept certificate warning
 
+
+<img width="616" height="403" alt="33_Web-Application-with-Database-on-Windows-Server_21" src="https://github.com/user-attachments/assets/40eabc8e-77de-46e8-9e0f-e50ad5d3246b" />
+
+<img width="517" height="350" alt="33_Web-Application-with-Database-on-Windows-Server_22" src="https://github.com/user-attachments/assets/3a559bf0-c717-42df-9b74-148ba03a5c35" />
+
+<img width="329" height="320" alt="33_Web-Application-with-Database-on-Windows-Server_23" src="https://github.com/user-attachments/assets/fe813946-e596-457c-a95e-144dc4e779b4" />
+
 ---
 
 ## Step 8: Initial Server Configuration
@@ -289,6 +311,10 @@ Once logged into the VM:
    - Click "On" next to IE Enhanced Security Configuration
    - Set both Administrators and Users to "Off"
    - Click "OK"
+
+<img width="767" height="442" alt="33_Web-Application-with-Database-on-Windows-Server_24" src="https://github.com/user-attachments/assets/53f85c6b-f599-4395-b712-1c98a075a2a8" />
+
+<img width="787" height="441" alt="33_Web-Application-with-Database-on-Windows-Server_25" src="https://github.com/user-attachments/assets/2196db6d-e70b-4404-8028-76eb2d16880f" />
 
 ---
 
@@ -306,17 +332,31 @@ Once logged into the VM:
    - ✅ ASP
    - ✅ ISAPI Extensions
    - ✅ ISAPI Filters
+
+<img width="786" height="439" alt="33_Web-Application-with-Database-on-Windows-Server_26" src="https://github.com/user-attachments/assets/e4dd84d8-f32e-4eeb-83e7-ae5a6d5ed67e" />
+
+
 8. Click "Add Features" if prompted
 9. Also check under "Common HTTP Features":
    - ✅ Default Document
    - ✅ Directory Browsing
    - ✅ HTTP Errors
    - ✅ Static Content
+
+<img width="674" height="409" alt="33_Web-Application-with-Database-on-Windows-Server_27" src="https://github.com/user-attachments/assets/69dd7430-285d-4a1e-9e2e-400a8848f7aa" />
+
+
 10. Under "Management Tools":
     - ✅ IIS Management Console
 11. Click "Next" → "Install"
 12. Wait for installation (5-10 minutes)
 13. Click "Close"
+
+<img width="605" height="383" alt="33_Web-Application-with-Database-on-Windows-Server_28" src="https://github.com/user-attachments/assets/7a40313a-744e-47da-b3e0-8d4168393bd3" />
+
+<img width="683" height="401" alt="33_Web-Application-with-Database-on-Windows-Server_29" src="https://github.com/user-attachments/assets/5beccb7e-ceae-4301-ae43-0951dc0b2cae" />
+
+<img width="647" height="407" alt="33_Web-Application-with-Database-on-Windows-Server_30" src="https://github.com/user-attachments/assets/d599216c-fec4-422f-8d95-bdb04bfff152" />
 
 ---
 
@@ -325,6 +365,8 @@ Once logged into the VM:
 1. Open Internet Explorer on the VM
 2. Navigate to: http://localhost
 3. You should see the default IIS welcome page
+
+<img width="787" height="434" alt="33_Web-Application-with-Database-on-Windows-Server_31" src="https://github.com/user-attachments/assets/7dc50f7e-fbbc-45be-b901-d2a44e8ae6ba" />
 
 ---
 
@@ -338,6 +380,8 @@ Once logged into the VM:
 4. Run the installer and follow prompts (15-20 minutes)
 5. Restart the server if prompted
 
+<img width="762" height="364" alt="33_Web-Application-with-Database-on-Windows-Server_32" src="https://github.com/user-attachments/assets/b47ea4b0-5a5a-4bc7-96ee-1bf85503627f" />
+
 ---
 
 ## Step 12: Test Database Connection
@@ -350,6 +394,10 @@ Once logged into the VM:
    - Password: TechStore@SQL2024!
 3. Click "Connect"
 4. Expand Databases → you should see sqldb-employeedirectory
+
+<img width="564" height="410" alt="33_Web-Application-with-Database-on-Windows-Server_33" src="https://github.com/user-attachments/assets/5b2a1df8-f98a-4d15-bc01-cde90d155d58" />
+
+<img width="868" height="451" alt="33_Web-Application-with-Database-on-Windows-Server_34" src="https://github.com/user-attachments/assets/38a2c6d1-0028-4848-bb76-e647ec42e0d8" />
 
 ---
 
@@ -386,6 +434,8 @@ SELECT * FROM Employees;
 
 3. Click "Execute" or press F5
 4. Verify 5 employees are displayed
+
+<img width="865" height="402" alt="33_Web-Application-with-Database-on-Windows-Server_35" src="https://github.com/user-attachments/assets/691fa1cb-416f-424f-a13d-1c06a1941c58" />
 
 ---
 
@@ -579,6 +629,8 @@ asp
 </body>
 </html>
 
+<img width="742" height="242" alt="33_Web-Application-with-Database-on-Windows-Server_36" src="https://github.com/user-attachments/assets/e7922507-f05c-43ea-b1e7-56e229b7fb01" />
+
 
 ### File 2: Default.aspx.cs
 
@@ -676,6 +728,7 @@ public partial class _Default : System.Web.UI.Page
 }
 
 
+
 3. IMPORTANT: In Default.aspx.cs, replace sqlserver-techstore-XXXXX with your actual SQL server name
 
 ---
@@ -692,6 +745,8 @@ public partial class _Default : System.Web.UI.Page
 8. Click OK
 9. Click Application Pools → Select DefaultAppPool → Click Recycle on the right
 
+<img width="604" height="446" alt="33_Web-Application-with-Database-on-Windows-Server_37" src="https://github.com/user-attachments/assets/53c00345-1df5-4607-8873-e5444b19169f" />
+
 ---
 
 ## Step 16: Set Folder Permissions
@@ -706,6 +761,8 @@ public partial class _Default : System.Web.UI.Page
 8. Check Modify and Write permissions
 9. Click Apply → OK
 
+<img width="557" height="427" alt="33_Web-Application-with-Database-on-Windows-Server_38" src="https://github.com/user-attachments/assets/364309c2-3f76-4fc2-b791-3921c828a2b7" />
+
 ---
 
 # PHASE 6: Testing and Validation
@@ -719,6 +776,10 @@ public partial class _Default : System.Web.UI.Page
    - Click "Add Employee"
    - Verify the new employee appears in the grid
 
+<img width="818" height="446" alt="33_Web-Application-with-Database-on-Windows-Server_39" src="https://github.com/user-attachments/assets/dc92f79d-6aa3-48c4-a8a4-7e16541a1b56" />
+
+<img width="861" height="415" alt="33_Web-Application-with-Database-on-Windows-Server_40" src="https://github.com/user-attachments/assets/27df410a-5c4b-4fdd-a61d-e29908e6bc22" />
+
 ---
 
 ## Step 18: Test from Your Local Computer
@@ -729,6 +790,15 @@ public partial class _Default : System.Web.UI.Page
 3. Navigate to: http://[VM-PUBLIC-IP]/Default.aspx
 4. You should see the Employee Directory application
 5. Add a test employee and verify it works
+
+
+<img width="865" height="506" alt="33_Web-Application-with-Database-on-Windows-Server_41" src="https://github.com/user-attachments/assets/f64366b0-baa0-44a6-bb11-8c5426dc139b" />
+
+<img width="799" height="475" alt="33_Web-Application-with-Database-on-Windows-Server_42" src="https://github.com/user-attachments/assets/dbba8ba2-fb37-4abf-bf93-a96efea10cdd" />
+
+<img width="866" height="377" alt="33_Web-Application-with-Database-on-Windows-Server_43" src="https://github.com/user-attachments/assets/7dbfd669-0c52-4833-ab52-4179401973c3" />
+
+<img width="931" height="497" alt="33_Web-Application-with-Database-on-Windows-Server_44" src="https://github.com/user-attachments/assets/9161b73c-554c-4721-b7e0-40f062e75684" />
 
 ---
 
@@ -744,6 +814,8 @@ SELECT * FROM Employees ORDER BY EmployeeID DESC;
 
 4. Verify you see all employees including the ones you just added
 
+<img width="621" height="357" alt="33_Web-Application-with-Database-on-Windows-Server_45" src="https://github.com/user-attachments/assets/1c589903-2dd4-4163-84c5-a0c3bd05dab8" />
+
 ---
 
 # PHASE 7: Monitoring and Management
@@ -756,11 +828,19 @@ SELECT * FROM Employees ORDER BY EmployeeID DESC;
 3. Click Enable
 4. Wait for deployment
 
+<img width="677" height="408" alt="33_Web-Application-with-Database-on-Windows-Server_46" src="https://github.com/user-attachments/assets/00cccbc3-3591-433e-b628-7dcfedc43668" />
+
+
 ### View SQL Database Metrics:
 1. Go to your SQL Database resource
 2. Click Metrics under Monitoring
 3. Add metric: DTU percentage
 4. Add metric: Database size
+
+<img width="953" height="409" alt="33_Web-Application-with-Database-on-Windows-Server_47" src="https://github.com/user-attachments/assets/e89e2f33-3a2b-48f2-95d6-2938450af58d" />
+
+<img width="959" height="414" alt="33_Web-Application-with-Database-on-Windows-Server_48" src="https://github.com/user-attachments/assets/8bbc4797-2d31-4cea-9a09-d365d74b7db8" />
+
 
 ---
 
