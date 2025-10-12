@@ -174,3 +174,17 @@ Restart the VM and run "lsblk" and "df -h" command to check the new partition
 ![AppserverVM_creation_22](https://github.com/user-attachments/assets/539afaa1-5a3a-427c-9c40-76ba621e28ab)
 
 ![AppserverVM_creation_23](https://github.com/user-attachments/assets/52c5b988-40fa-4721-8f03-3b9715008aab)
+
+
+## ✅ Summary
+
+In this lab, we successfully **created and attached a managed disk** to an existing Azure VM.  
+we learned how to:
+
+- Provision a **new managed disk** using the Azure Portal  
+- **Attach** the disk to a VM through the *Disks* blade  
+- **Discover**, **partition**, **format**, and **mount** the disk inside the VM  
+- Configure **persistent mounting** using `/etc/fstab` to ensure the disk remains mounted after reboots
+
+This is a foundational step for **extending storage** on Azure VMs, commonly used for hosting application data, logs, or backups in production environments. 🚀
+
