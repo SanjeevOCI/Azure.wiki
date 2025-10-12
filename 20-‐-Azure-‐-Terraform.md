@@ -1,4 +1,16 @@
-### **Steps to Create Azure Resources Using Terraform in Azure Cloud Shell**
+# 20 - Deploy Azure Infrastructure with Terraform (Azure Cloud Shell)
+
+**Platform:** Azure Portal + Cloud Shell + Terraform  
+**Goal:** Use Terraform from Azure Cloud Shell to provision a resource group, VNet, subnet, public IP, NIC, and Linux VM in Azure.
+
+---
+
+## ✅ Prerequisites
+
+- Azure subscription  
+- Permissions to create Resource Groups, VNets, VMs  
+- Basic familiarity with Terraform syntax  
+- Use Cloud Shell (Azure portal) which comes with Terraform pre-installed  
 
 ---
 
