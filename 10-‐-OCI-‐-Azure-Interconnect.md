@@ -114,14 +114,13 @@ Establish a **private, high-speed connection between OCI and Azure** using OCI F
 
 ![FastConnect to ExpressRoute_51](https://github.com/user-attachments/assets/eff6bcbe-95f5-418d-906d-9c1f6aaa8744)
 
-![FastConnect to ExpressRoute_52](https://github.com/user-attachments/assets/1e9b862d-dfca-49d5-a1e3-5a312a8bb19e)
 
 ### Validation
 - Launch a test **VM in OCI** and **VM in Azure**.  
 - SSH or ping between the two private IPs.  
-- Use `traceroute` or `tracert` to verify path via FastConnect/ExpressRoute.
 
-![Ping Validation](images/oci-azure-interconnect/08-ping-validation.png)
+![FastConnect to ExpressRoute_52](https://github.com/user-attachments/assets/1e9b862d-dfca-49d5-a1e3-5a312a8bb19e)
+
 
 ### Cleanup (Optional)
 - Delete Virtual Circuit, DRG, ExpressRoute circuit if this was a lab setup.
