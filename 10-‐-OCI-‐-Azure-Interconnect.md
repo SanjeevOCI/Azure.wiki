@@ -1,4 +1,14 @@
-## OCI ‐ Azure Interconnection steps :-
+# OCI–Azure Interconnect: End-to-End Private Connectivity
+
+## 🧭 Objective
+Establish a **private, high-speed connection between OCI and Azure** using OCI FastConnect and Azure ExpressRoute.
+
+## 📋 Prerequisites
+- OCI tenancy with permissions to create DRG, FastConnect, and Virtual Circuits.
+- Azure subscription with permissions for ExpressRoute setup.
+- Existing VCN (OCI) and VNet (Azure) with non-overlapping CIDRs.
+- Admin access to both portals.
+
 
 ---
 
@@ -105,3 +115,28 @@
 ![FastConnect to ExpressRoute_51](https://github.com/user-attachments/assets/eff6bcbe-95f5-418d-906d-9c1f6aaa8744)
 
 ![FastConnect to ExpressRoute_52](https://github.com/user-attachments/assets/1e9b862d-dfca-49d5-a1e3-5a312a8bb19e)
+
+### Validation
+- Launch a test **VM in OCI** and **VM in Azure**.  
+- SSH or ping between the two private IPs.  
+- Use `traceroute` or `tracert` to verify path via FastConnect/ExpressRoute.
+
+![Ping Validation](images/oci-azure-interconnect/08-ping-validation.png)
+
+### Cleanup (Optional)
+- Delete Virtual Circuit, DRG, ExpressRoute circuit if this was a lab setup.
+
+---
+
+## 📝 Troubleshooting
+- **VCN/VNet CIDR Overlap** → Ensure distinct IP ranges.  
+- **Circuit not provisioning** → Check provider selection and authorization key.  
+- **Routing issues** → Verify DRG & Route Table entries on both sides.
+
+---
+
+## 📚 References
+- [OCI FastConnect Documentation](https://docs.oracle.com/en-us/iaas/Content/Network/Tasks/fastconnectpartner.htm)  
+- [Azure ExpressRoute Documentation](https://learn.microsoft.com/en-us/azure/expressroute/)  
+- [OCI–Azure Interconnect Overview](https://www.oracle.com/cloud/networking/azure-interconnect/)
+
