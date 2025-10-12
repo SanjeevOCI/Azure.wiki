@@ -183,7 +183,7 @@ It will take 5 mins to get created, after that we can see the Application Gatewa
 ## ✅ Summary
 
 In this lab, we successfully deployed an **Azure Application Gateway** fronting a backend VM.  
-Welearned how to:
+We learned how to:
 
 - Create a **Resource Group**, **VNet**, and separate subnets (frontend & backend)  
 - Provision a **VM**, install HTTP service, and configure firewall rules  
