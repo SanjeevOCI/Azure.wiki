@@ -135,6 +135,8 @@ CREATE TABLE my_table (
   name VARCHAR(100),
   age INT
 );
+```
+
 Option B — Azure SQL Database (alt)
 ☰ → SQL databases → Create → Single database
 
@@ -171,11 +173,15 @@ Install Python & Flask app
 bash
 Copy code
 # On App VM
+```
 sudo dnf install -y python3-pip || sudo apt-get update && sudo apt-get install -y python3-pip
 pip3 install --upgrade pip
 pip3 install flask psycopg2-binary  # postgres driver
+```
+
 Create simple app /var/www/html/app.py:
 
+```
 python
 Copy code
 from flask import Flask, render_template_string, request
@@ -245,7 +251,11 @@ export DB_HOST="<pg-hostname>"
 export DB_USER="<db-admin>"
 export DB_PASS="<db-pass>"
 export DB_NAME="appdb"
+```
+
+```
 python3 /var/www/html/app.py
+```
 Image placeholders:
 
 Expected Result: Flask app listening on 5000 on the App VM.
