@@ -55,7 +55,11 @@ Copy code
 
 **Azure Portal:**  
 - Navigate: **☰ → Resource groups → Create**  
-- Name: `<rg>` | Region: `<region>` → **Review + Create → Create**
+- Fill in the required details:
+   - **Subscription**: Select your subscription.
+   - **Resource Group**: Enter a name (e.g., `3_Tier_RG`).
+   - **Region**: Choose a region (e.g., `East US`).
+4. Click **Review + Create**, then **Create**.
 
 **Image placeholders:**  
 ![Create RG](images/azure-3tier/02-create-rg.png)
