@@ -42,9 +42,6 @@
 
 Client → Public IP (App Gateway) → Backend Pool (App VM:5000) → DB (private)
 
-markdown
-Copy code
-
 **Image placeholder:**  
 ![High-level architecture](images/azure-3tier/01-arch.png)  
 *Expected Result:* You understand the target topology and components.
@@ -59,31 +56,30 @@ Copy code
    - **Subscription**: Select your subscription.
    - **Resource Group**: Enter a name (e.g., `3_Tier_RG`).
    - **Region**: Choose a region (e.g., `East US`).
-4. Click **Review + Create**, then **Create**.
+- Click **Review + Create**, then **Create**.
 
 **Image placeholders:**  
-![Create RG](images/azure-3tier/02-create-rg.png)
+<img width="772" height="224" alt="Azure_3_Tier_RG_1" src="https://github.com/user-attachments/assets/35389971-af47-4bb4-bbcf-a9ccb273d104" />
 
-*Expected Result:* Resource group `<rg>` is created.
+*Expected Result:* Resource group `3_Tier_RG` is created.
 
 ---
 
 ## 3) Networking: VNet & Subnets
 
 **VNet & three subnets (recommended CIDRs):**
-- VNet: `<vnetCidr>` (e.g., `10.10.0.0/16`)
-- **WebSubnet:** `10.10.1.0/24` (for App Gateway; must be dedicated)
-- **AppSubnet:** `10.10.2.0/24`
-- **DbSubnet:** `10.10.3.0/24`
+- VNet: `<vnetCidr>` (e.g., `172.16.0.0/16`)
+- **Spoke_Web_Subnet:** `172.16.1.0/24` (for App Gateway; must be dedicated)
+- **Spoke_App_Subnet:** `172.16.2.0/24`
+- **Spoke_DB_Subnet:** `172.16.3.0/24`
 
 **Azure Portal:**  
 - **☰ → Virtual networks → Create**  
-- Name: `vnet-3tier` | Address space: `<vnetCidr>`  
-- Add subnets: `WebSubnet` (dedicated to AppGW), `AppSubnet`, `DbSubnet` → **Create**
+- Name: `Spoke_VNet` | Address space: `172.16.0.0/16`  
+- Add subnets: `Spoke_Web_Subnet` (dedicated to AppGW), `Spoke_App_Subnet`, `Spoke_DB_Subnet` → **Create**
 
 **Image placeholders:**  
-![Create VNet](images/azure-3tier/03-vnet.png)  
-![Add Subnets](images/azure-3tier/04-subnets.png)
+<img width="758" height="260" alt="Azure_3_Tier_Vnet_3_Subnets_2" src="https://github.com/user-attachments/assets/17cc0d0b-9024-4878-88eb-dde533bffa8f" />
 
 *Expected Result:* A VNet with 3 subnets is provisioned.
 
