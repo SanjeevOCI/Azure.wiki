@@ -146,7 +146,9 @@ For private connectivity: create Private Endpoint in DbSubnet.
 
 Create table later via sqlcmd/Azure Data Studio.
 
-6) Create App VM (App Tier)
+---
+
+## 6) Create App VM (App Tier)
 ☰ → Virtual machines → Create → Azure virtual machine
 
 Image: Oracle Linux 8/9 or Ubuntu LTS
@@ -163,7 +165,9 @@ Image placeholders:
 
 Expected Result: App VM deployed in AppSubnet, private IP only.
 
-7) Install App & Connect to DB
+---
+
+## 7) Install App & Connect to DB
 Connect to App VM (via Bastion or Azure CLI SSH)
 
 ☰ → Virtual machines → App VM → Connect → Bastion (recommended)
@@ -260,7 +264,9 @@ Image placeholders:
 
 Expected Result: Flask app listening on 5000 on the App VM.
 
-8) Create Application Gateway (Web Tier)
+---
+
+## 8) Create Application Gateway (Web Tier)
 ☰ → Create a resource → Networking → Application Gateway
 
 Tier: Standard v2/WAF v2 (choose per need)
@@ -286,7 +292,9 @@ Image placeholders:
 
 Expected Result: App Gateway deployed with a public IP and a backend referencing the App VM on port 5000.
 
-9) Backend Pool, Health Probe & Rule
+---
+
+## 9) Backend Pool, Health Probe & Rule
 Azure Portal:
 
 App Gateway → Backend pools: ensure App VM IP present
@@ -304,7 +312,9 @@ Image placeholders:
 
 Expected Result: Backend shows Healthy; listener & rule active.
 
-10) Security Rules Recap
+---
+
+## 10) Security Rules Recap
 From → To	Protocol	Port	Purpose
 Internet → AppGW (Web)	TCP	80	Public HTTP access to App Gateway
 AppGW → App VM (App)	TCP	5000	Forward traffic to Flask app
@@ -314,7 +324,9 @@ Image placeholder:
 
 Expected Result: NSGs allow only the required ports between tiers.
 
-11) Validation
+---
+
+## 11) Validation
 Get AppGW Public IP:
 
 App Gateway → Frontend public IP address
