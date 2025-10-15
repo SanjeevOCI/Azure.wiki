@@ -1,7 +1,6 @@
 # Azure 3-Tier Architecture — App Gateway (Web) + App VM + Database
 
 **File:** `Azure-3-Tier-Architecture-AppGW-Web-App-DB.md`  
-**Estimated time:** 60–90 minutes  
 **Goal:** Deploy a production-style **3-tier** app on Azure with **Application Gateway (L7) in Web tier**, a **Linux App VM** hosting a simple Flask app in the App tier, and a **database** in the DB tier (choose **Azure Database for PostgreSQL Flexible Server** or **Azure SQL**). Validate end-to-end traffic through App Gateway → App VM → DB.
 
 ---
