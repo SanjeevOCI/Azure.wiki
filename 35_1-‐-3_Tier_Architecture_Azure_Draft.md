@@ -63,6 +63,18 @@
 4. Enable firewalld service in VM.
 5. Add port 80 in firewall.
 
+```
+dnf install -y httpd
+systemctl enable httpd
+systemctl start httpd
+systemctl status httpd
+sudo firewall-cmd --permanent --add-service=http
+sudo firewall-cmd --permanent --add-service=https
+sudo firewall-cmd --reload
+curl http://localhost
+netstat -plan| grep -i 80
+```
+
 <img width="491" height="101" alt="Azure_3_Tier_VM_login_6" src="https://github.com/user-attachments/assets/8de792db-a97c-47a5-a2ec-47bbacf82503" />
 
 <img width="949" height="473" alt="Azure_3_Tier_VM_httpd_config_7" src="https://github.com/user-attachments/assets/eb7a0633-43ec-4cff-8872-89d21fd55de0" />
