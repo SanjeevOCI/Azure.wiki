@@ -182,20 +182,3 @@ It will take 5 mins to get created, after that we can see the Application Gatewa
 
 ![19_Application_Gateway_Azure_31](https://github.com/user-attachments/assets/66d2ee65-3cf6-4574-9ee8-55b4de28c7f5)
 
-
-## ✅ Summary
-
-In this lab, we successfully deployed an **Azure Application Gateway** fronting a backend VM.  
-We learned how to:
-
-- Create a **Resource Group**, **VNet**, and separate subnets (frontend & backend)  
-- Provision a **VM**, install HTTP service, and configure firewall rules  
-- Allocate a **Public IP** and bind it in Application Gateway’s frontend  
-- Configure **backend pool**, **HTTP listener**, and **routing rules**  
-- Validate the setup: check **backend health**, access via the Application Gateway’s public IP and reach the VM’s index page  
-
-This hands-on walkthrough demonstrates how to set up an L7 load balancer in Azure, enabling scalable, secure delivery of web applications. 🚀
-
-
-
-
