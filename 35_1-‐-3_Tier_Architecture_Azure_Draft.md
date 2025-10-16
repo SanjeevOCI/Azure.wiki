@@ -96,6 +96,31 @@ netstat -plan| grep -i 80
 
 <img width="359" height="137" alt="Azure_3_Tier_VM_index_html_10_1" src="https://github.com/user-attachments/assets/516a1853-47cd-4ba4-8c05-2e285f248f0c" />
 
+## Using Custom Image of WebVM, Created AppVM in Spoke_App_Subnet with no Public IP.
+
+<img width="815" height="185" alt="Azure_3_Tier_AppVM_using custom image_23_1" src="https://github.com/user-attachments/assets/f17f2cf5-3ff3-4200-86db-060ca598a9ef" />
+
+1. Used WebVM in Spoke_Web_Subnet 172.16.1.0/24 to SSH to AppVM
+
+ssh azureadmin@172.16.2.4
+
+<img width="645" height="310" alt="Azure_3_Tier_AppVM_using custom image_24" src="https://github.com/user-attachments/assets/aab01e5d-4852-4e41-bca8-a11d28c0d0d1" />
+
+
+2. Updated index.html in /var/www/html to reflect AppVm's Private IP
+
+3. on AppVM, Checked httpd server and did a curl test
+
+systemctl status httpd
+curl http://localhost
+
+<img width="837" height="464" alt="Azure_3_Tier_AppVM_index html_25" src="https://github.com/user-attachments/assets/6381f6f5-6e18-499f-b522-e6d3ba840853" />
+
+
+4. For AppSubnet NSG, created inbound rule to Inbound Allow TCP 80 from AppGatewaySubnet (172.16.10.0/24).
+
+<img width="938" height="227" alt="Azure_3_Tier_Allow_port80_fromAppGatewaySubnet_42" src="https://github.com/user-attachments/assets/9bf83c86-2945-4394-a796-a88bbfbe87ae" />
+
 
 ## Create a Public IP Address
 Create a Public IP for the Application Gateway.
