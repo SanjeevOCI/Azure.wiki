@@ -100,85 +100,64 @@ netstat -plan| grep -i 80
 ## Create a Public IP Address
 Create a Public IP for the Application Gateway.
 
-![19_Application_Gateway_Azure_15](https://github.com/user-attachments/assets/eee9e238-eab0-43df-a8df-f350d1b74188)
-
+<img width="862" height="161" alt="Azure_3_Tier_Public IP Application Gateway_19" src="https://github.com/user-attachments/assets/df9576c8-0269-4c06-9064-3e55eb7d6929" />
 
 
 ## Create Application Gateway
-Now we have have to create the Application Gateway , Fill the Basic Part.
 
-![19_Application_Gateway_Azure_16](https://github.com/user-attachments/assets/ebeadc63-5a85-4ea4-bbea-c99d5e78beb6)
+1. Now we have have to create the Application Gateway , Fill the Basic Part.
+2. In the Frontends section, select the Public IP
+3. In the Backends section, Click on Add a Backend Pool
+4. Fill the below details and click on Add
+5. Now we can see the backend pool is Added.
+6. Click on Next, In the Configuration section, we will connect the frontends and backend pools
+7. Click on Add a routing role, Now In Listener section, fill the below details ,
+8. And in Backend Targets section, select the Backend Target and for Backend Settings, click on Add new
+9. Fill the below details in Backend settings,
+10. Now we have added both the Listener and Backend Targets, Click on Add.
+11. Now the Routing rule is added.
+12. Click on Next , Review and Create.
+13. It will take 5 mins to get created, after that we can see the Application Gateway is created,
 
+<img width="473" height="402" alt="Azure_3_Tier_ApplicationGateway_Creation_26" src="https://github.com/user-attachments/assets/a94a97f3-cfea-4f55-aa33-425a29a256b9" />
+<BR>
+<img width="401" height="401" alt="Azure_3_Tier_ApplicationGateway_Creation_27" src="https://github.com/user-attachments/assets/8b7dfb8a-f3c8-4ed0-814b-e9714078e67c" />
+<BR>
+<img width="406" height="151" alt="Azure_3_Tier_ApplicationGateway_Creation_28" src="https://github.com/user-attachments/assets/b8afc4b4-10ab-4c80-8da0-2933f558af38" />
+<BR>
+<img width="286" height="407" alt="Azure_3_Tier_ApplicationGateway_Creation_29" src="https://github.com/user-attachments/assets/8086ae6d-f98b-457a-97d1-5643765551e0" />
+<BR>
+<img width="478" height="397" alt="Azure_3_Tier_ApplicationGateway_Creation_30" src="https://github.com/user-attachments/assets/86e3a657-69c6-4a72-b1d8-14563c88a15a" />
+<BR>
+<img width="920" height="245" alt="Azure_3_Tier_ApplicationGateway_Creation_31" src="https://github.com/user-attachments/assets/f7422284-c75b-4a53-9fbd-fb14b3ec8972" />
+<BR>
+<img width="428" height="368" alt="Azure_3_Tier_ApplicationGateway_Creation_32" src="https://github.com/user-attachments/assets/4510ec29-8410-423c-9b8c-1450af3f982e" />
+<BR>
+<img width="425" height="347" alt="Azure_3_Tier_ApplicationGateway_Creation_33" src="https://github.com/user-attachments/assets/ed6dc628-7ec9-4d15-929e-172ac53d0392" />
+<BR>
+<img width="418" height="413" alt="Azure_3_Tier_ApplicationGateway_Creation_34" src="https://github.com/user-attachments/assets/6e547766-ad47-423b-a76e-5c61e76b5d00" />
 
-In the Frontends section, select the Public IP
+<img width="423" height="412" alt="Azure_3_Tier_ApplicationGateway_Creation_35" src="https://github.com/user-attachments/assets/8b534ba4-7eaa-4fc6-bc55-27c84add6658" />
 
-![19_Application_Gateway_Azure_17](https://github.com/user-attachments/assets/b94a18dd-bc1c-4822-845d-20137f349b6a)
+<img width="950" height="215" alt="Azure_3_Tier_ApplicationGateway_Creation_36" src="https://github.com/user-attachments/assets/372fb9dc-e609-4969-b8c7-c37bfd5a9e7b" />
 
+<img width="465" height="399" alt="Azure_3_Tier_ApplicationGateway_Creation_37" src="https://github.com/user-attachments/assets/2e6b04e2-e9e7-4236-895b-678ff3590db0" />
 
-In the Backends section, Click on Add a Backend Pool
-
-![19_Application_Gateway_Azure_18](https://github.com/user-attachments/assets/d300fe69-a960-4fe5-b97f-9da9fbee90c9)
-
-
-Fill the below details and click on Add
-
-![19_Application_Gateway_Azure_19](https://github.com/user-attachments/assets/ee5cca9c-190d-47ac-901c-de3fe7a5ad61)
-
-
-Now we can see the backend pool is Added.
-
-![19_Application_Gateway_Azure_20](https://github.com/user-attachments/assets/d6a010e4-333e-4fa8-9f2e-64480d2a0b39)
-
-
-Click on Next, In the Configuration section, we will connect the frontends and backend pools
-
-![19_Application_Gateway_Azure_21](https://github.com/user-attachments/assets/3be569b4-bf11-4240-9359-2376227e94f3)
-
-Click on Add a routing role, Now In Listener section, fill the below details ,
-
-![19_Application_Gateway_Azure_22](https://github.com/user-attachments/assets/9095c8ae-1d19-41dc-8b0a-50a4942de33c)
-
-
-And in Backend Targets section, select the Backend Target and for Backend Settings, click on Add new
-
-![19_Application_Gateway_Azure_23](https://github.com/user-attachments/assets/42fcadf4-433d-4168-814f-e8d3fa4d52a9)
-
-
-Fill the below details in Backend settings,
-
-![19_Application_Gateway_Azure_24](https://github.com/user-attachments/assets/fcd68395-5ce6-47f1-b889-7bf9db8bd45b)
-
-
-Now we have added both the Listener and Backend Targets, Click on Add.
-
-![19_Application_Gateway_Azure_25](https://github.com/user-attachments/assets/8425cbba-16c2-47c7-aa96-c7d416e9c546)
-
-
-Now the Routing rule is added.
-
-![19_Application_Gateway_Azure_26](https://github.com/user-attachments/assets/960de451-d95e-42c6-b3e2-300ba5d78548)
-
-Click on Next , Review and Create.
-
-![19_Application_Gateway_Azure_27](https://github.com/user-attachments/assets/ea109034-83f3-46bc-8d48-12d222023164)
-
-
-It will take 5 mins to get created, after that we can see the Application Gateway is created,
-
-![19_Application_Gateway_Azure_28](https://github.com/user-attachments/assets/46e1f68f-fa2f-448c-b17c-2b9db2a327a5)
+<img width="942" height="157" alt="Azure_3_Tier_ApplicationGateway_Creation_38" src="https://github.com/user-attachments/assets/adb319ac-71f3-44b8-948a-eddc8376c01b" />
 
 
 ## Check the Backend Health of the Application Gateway to ensure it is Healthy
 
-![19_Application_Gateway_Azure_29](https://github.com/user-attachments/assets/0f49f2a0-cc4e-43d8-9fac-9391ad717974)
+<img width="938" height="356" alt="Azure_3_Tier_ApplicationGateway_Creation_39" src="https://github.com/user-attachments/assets/a807883b-8471-4d8e-b1ba-fe0904a63ea3" />
 
 
 ## Copy the Public IP of Application Gateway - http://52.226.176.40/
 
-![19_Application_Gateway_Azure_30](https://github.com/user-attachments/assets/dc249f31-1a6d-4ba5-8fc0-e75155880d08)
+<img width="892" height="204" alt="Azure_3_Tier_ApplicationGateway_Creation_40" src="https://github.com/user-attachments/assets/40ddac0c-72ed-4bff-bf62-3f949e67c432" />
 
 
 ## Try to open the link - http://52.226.176.40/index.html
 
-![19_Application_Gateway_Azure_31](https://github.com/user-attachments/assets/66d2ee65-3cf6-4574-9ee8-55b4de28c7f5)
+<img width="340" height="75" alt="Azure_3_Tier_ApplicationGateway_Creation_41" src="https://github.com/user-attachments/assets/862653b5-8886-4d00-84eb-c6128b0d79cf" />
+
 
