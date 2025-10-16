@@ -151,12 +151,12 @@ Create a Public IP for the Application Gateway.
 <img width="938" height="356" alt="Azure_3_Tier_ApplicationGateway_Creation_39" src="https://github.com/user-attachments/assets/a807883b-8471-4d8e-b1ba-fe0904a63ea3" />
 
 
-## Copy the Public IP of Application Gateway - http://52.226.176.40/
+## Copy the Public IP of Application Gateway - http://51.8.197.173
 
 <img width="892" height="204" alt="Azure_3_Tier_ApplicationGateway_Creation_40" src="https://github.com/user-attachments/assets/40ddac0c-72ed-4bff-bf62-3f949e67c432" />
 
 
-## Try to open the link - http://52.226.176.40/index.html
+## Try to open the link - http://51.8.197.173/index.html
 
 <img width="340" height="75" alt="Azure_3_Tier_ApplicationGateway_Creation_41" src="https://github.com/user-attachments/assets/862653b5-8886-4d00-84eb-c6128b0d79cf" />
 
