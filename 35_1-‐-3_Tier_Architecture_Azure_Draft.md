@@ -1,3 +1,71 @@
+# 🧭 Step 0: Define Source and Destination
+
+## **Step 0.1 – What is the source OCI architecture?**
+
+We are migrating an existing **3-Tier architecture** from **Oracle Cloud Infrastructure (OCI)** to Azure.
+
+👉 Refer to the original OCI Lab for details:  
+🔗 [OCI 3-Tier Architecture Lab](https://github.com/SanjeevOCI/Ocidocs/wiki/60-%E2%80%90-3-Tier-Architecture)
+
+**Source OCI design includes:**
+- **Spoke VCN:** `10.1.0.0/16`  
+- **Web Subnet:** `10.1.1.0/24` — attached to Internet Gateway  
+- **App Subnet:** `10.1.2.0/24` — private  
+- **DB Subnet:** `10.1.3.0/24` — private (database tier)  
+
+This serves as the reference point for our migration to Azure.
+
+---
+
+## **Step 0.2 – What is the destination Azure architecture?**
+
+Our **target architecture on Azure** mirrors the OCI 3-Tier layout with some Azure-specific differences (like a dedicated Application Gateway subnet):
+
+- **Spoke VNet:** `172.16.0.0/16`  
+- **Web Subnet:** `172.16.1.0/24` — initially hosts WebVM (optional)  
+- **App Subnet:** `172.16.2.0/24` — private AppVM  
+- **DB Subnet:** `172.16.3.0/24` — delegated subnet for Oracle Autonomous DB private endpoint  
+- **AppGatewaySubnet:** `172.16.10.0/24` — dedicated subnet for Application Gateway (required by Azure)
+
+**Traffic Flow:**  
+Application Gateway → AppVM (App Subnet) → Autonomous DB (DB Subnet)
+
+---
+
+## **Step 0.3 – What is your mind map of services?**
+
+Before building, visualize the overall solution:
+
+- **Networking:** VNet, Subnets, NSGs, (optional) UDRs  
+- **Compute:** WebVM (optional), AppVM (from Managed Image)  
+- **Ingress:** Application Gateway (L7 public ingress)  
+- **Database:** Oracle Autonomous Database (Oracle Database@Azure)  
+- **Security:** NSGs, subnet isolation, private endpoints, firewall rules  
+- **Management & Access:** Resource Groups, SSH from WebVM, Run Command, Bastion (optional)
+
+This **mind map** clarifies what’s being built and why at each step.
+
+---
+
+## **Step 0.4 – OCI vs Azure Services Mapping**
+
+Maintain a simple **Excel or table** to track service mapping and progress:
+
+| **OCI Service**                 | **Azure Equivalent**                     | **Configured in this Lab?**        |
+|----------------------------------|--------------------------------------------|------------------------------------|
+| VCN                              | Virtual Network (VNet)                    | ✅ Yes                             |
+| Subnets (Web/App/DB)            | Subnets (Web/App/DB)                      | ✅ Yes                             |
+| Internet Gateway                 | Public IP + Application Gateway          | ✅ Yes                             |
+| Route Table                      | UDR (User Defined Route)                  | ⏳ Optional                        |
+| NSG (Network Security Group)    | NSG                                      | ✅ Yes                             |
+| Compute Instance (WebVM)        | WebVM                                    | ✅ Yes                             |
+| Custom Image / Clone            | Managed Image → AppVM                    | ✅ Yes                             |
+| Load Balancer                    | Application Gateway (L7)                 | ✅ Yes                             |
+| Autonomous Database             | Oracle Autonomous DB on Azure            | ⏳ Next Step                       |
+| Bastion / Jump Host             | Azure Bastion / SSH hop via WebVM       | Optional                          |
+
+⚠️ The **OCI side will typically have more services** initially; the Azure mapping will gradually fill as the lab progresses. This gives a clear **“source vs implemented” snapshot** at any point.
+
 
 ## 🔹 Step 1: Create a Resource Group
 
