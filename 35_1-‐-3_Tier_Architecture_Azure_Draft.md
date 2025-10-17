@@ -183,41 +183,48 @@ ssh azureadmin@172.16.2.4
 ```bash
 sudo systemctl status httpd
 curl http://localhost
+```
 
 
-📷 Refer to Screenshot:
+## 📷 Refer to Screenshot:
 
 <img width="837" height="464" alt="Azure_3_Tier_AppVM_index_html_25" src="https://github.com/user-attachments/assets/6381f6f5-6e18-499f-b522-e6d3ba840853" />
+
+
 🌐 NSG Update for AppSubnet
 
-Update AppSubnet NSG — allow inbound TCP 80 from AppGatewaySubnet (172.16.10.0/24).
+- Update AppSubnet NSG — allow inbound TCP 80 from AppGatewaySubnet (172.16.10.0/24).
 
-📷 Refer to Screenshot:
+
+## 📷 Refer to Screenshot:
 
 <img width="938" height="227" alt="Azure_3_Tier_Allow_port80_fromAppGatewaySubnet_42" src="https://github.com/user-attachments/assets/9bf83c86-2945-4394-a796-a88bbfbe87ae" />
+
+
 🔹 Step 5: Create Application Gateway
+
 🌍 Public IP for Application Gateway
 
-📷 Refer to Screenshot:
+## 📷 Refer to Screenshot:
 
 <img width="862" height="161" alt="Azure_3_Tier_Public_IP_Application_Gateway_19" src="https://github.com/user-attachments/assets/df9576c8-0269-4c06-9064-3e55eb7d6929" />
 ⚙️ Create Application Gateway
 
-Create Application Gateway in AppGatewaySubnet.
+- Create Application Gateway in AppGatewaySubnet.
 
-Use the Public IP (created above) as Frontend.
+- Use the Public IP (created above) as Frontend.
 
-Add a Backend Pool with AppVM’s private IP.
+- Add a Backend Pool with AppVM’s private IP.
 
-Create HTTP settings and Health Probe (path / or /index.html).
+- Create HTTP settings and Health Probe (path / or /index.html).
 
-Configure Listener on port 80.
+- Configure Listener on port 80.
 
-Create a Routing Rule mapping Listener → Backend Pool.
+- Create a Routing Rule mapping Listener → Backend Pool.
 
-Click Review + Create.
+- Click Review + Create.
 
-📷 Refer to Screenshots:
+## 📷 Refer to Screenshots:
 
 <img width="473" height="402" alt="Azure_3_Tier_ApplicationGateway_Creation_26" src="https://github.com/user-attachments/assets/a94a97f3-cfea-4f55-aa33-425a29a256b9" /><br>
 <img width="401" height="401" alt="Azure_3_Tier_ApplicationGateway_Creation_27" src="https://github.com/user-attachments/assets/8b7dfb8a-f3c8-4ed0-814b-e9714078e67c" /><br>
@@ -235,13 +242,13 @@ Click Review + Create.
 
 ✅ Check Backend Health
 
-📷 Refer to Screenshot:
+## 📷 Refer to Screenshot:
 
 <img width="938" height="356" alt="Azure_3_Tier_ApplicationGateway_Creation_39" src="https://github.com/user-attachments/assets/a807883b-8471-4d8e-b1ba-fe0904a63ea3" />
 🌐 Test Application Gateway Public IP
 
 Copy the Public IP of the Application Gateway (e.g., http://51.8.197.173) and open it in a browser.
 
-📷 Refer to Screenshots:
+## 📷 Refer to Screenshots:
 
 <img width="892" height="204" alt="Azure_3_Tier_ApplicationGateway_Creation_40" src="https://github.com/user-attachments/assets/40ddac0c-72ed-4bff-bf62-3f949e67c432" /> <img width="340" height="75" alt="Azure_3_Tier_ApplicationGateway_Creation_41" src="https://github.com/user-attachments/assets/862653b5-8886-4d00-84eb-c6128b0d79cf" /> ```
