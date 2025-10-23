@@ -292,15 +292,11 @@ src="https://github.com/user-attachments/assets/4e8e7f40-40b8-4e83-a422-4d16b1cd
 
 <img width="941" height="233" alt="Azure_3_Tier_DBSubnet_NSG_81" src="https://github.com/user-attachments/assets/1e70b322-4bcf-40ec-b18c-3c975aa10b39" />
 
-<img width="950" height="342" alt="Azure_3_Tier_AppGateway_Healthy_Backend_82" src="https://github.com/user-attachments/assets/fe143c9b-72aa-4af3-a3c6-e3e4482950c2" />
-
-<img width="811" height="470" alt="Azure_3_Tier_DB_connectivity_83" src="https://github.com/user-attachments/assets/9e393542-a27a-48ce-91b2-91c6223b01f0" />
-
 <img width="956" height="356" alt="Azure_3_Tier_AppGateway_Healthy_Backend_5000_84" src="https://github.com/user-attachments/assets/cca36b5d-1d47-4359-974d-8ab72d570b5c" />
 
-<img width="778" height="373" alt="Azure_3_Tier_AppGateway_IP_Browser_Connect_85" src="https://github.com/user-attachments/assets/be940e6d-7de2-41dc-bab2-a82927f58b41" />
-
 <img width="839" height="497" alt="Azure_3_Tier_app_py_86" src="https://github.com/user-attachments/assets/2b1f31fe-d4ea-4bb4-805d-7e983c5ea080" />
+
+<img width="778" height="373" alt="Azure_3_Tier_AppGateway_IP_Browser_Connect_85" src="https://github.com/user-attachments/assets/be940e6d-7de2-41dc-bab2-a82927f58b41" />
 
 <img width="662" height="361" alt="Azure_3_Tier_DB_Connect_87" src="https://github.com/user-attachments/assets/b4e2f8e8-5ec0-44ee-9c01-4cd71a40e44b" />
 
