@@ -252,3 +252,57 @@ Copy the Public IP of the Application Gateway (e.g., http://51.8.197.173) and op
 ## 📷 Refer to Screenshots:
 
 <img width="892" height="204" alt="Azure_3_Tier_ApplicationGateway_Creation_40" src="https://github.com/user-attachments/assets/40ddac0c-72ed-4bff-bf62-3f949e67c432" /> <img width="340" height="75" alt="Azure_3_Tier_ApplicationGateway_Creation_41" src="https://github.com/user-attachments/assets/862653b5-8886-4d00-84eb-c6128b0d79cf" /> ```
+
+---
+
+
+
+<img width="948" height="254" alt="Azure_3_Tier_WebVM_AppVM_using custom image_65" 
+src="https://github.com/user-attachments/assets/4e8e7f40-40b8-4e83-a422-4d16b1cd61eb" />
+
+<img width="668" height="412" alt="Azure_3_Tier_AppVM_NSG_66" src="https://github.com/user-attachments/assets/0293977e-7727-48b0-bfdc-92f5a7e966d3" />
+
+<img width="955" height="331" alt="Azure_3_Tier_VNet_Subnets_68" src="https://github.com/user-attachments/assets/335cc54b-0ae3-4fcb-9794-749418d950a3" />
+
+<img width="953" height="264" alt="Azure_3_Tier_VNet_Subnets_69" src="https://github.com/user-attachments/assets/9484a830-4d41-4999-bf63-c58316797980" />
+
+<img width="955" height="248" alt="Azure_3_Tier_AppSubnet_NSG_70" src="https://github.com/user-attachments/assets/d05f0d46-d39a-4e3e-ae55-66a6846f30da" />
+
+<img width="902" height="357" alt="Azure_3_Tier_AppGateway_Created_71" src="https://github.com/user-attachments/assets/ee438664-eb66-4161-a485-1d28d06493d9" />
+
+<img width="438" height="146" alt="Azure_3_Tier_AppGateway_Index_html_72" src="https://github.com/user-attachments/assets/944aef12-ab07-4f72-9128-e50e4405371b" />
+
+<img width="937" height="357" alt="Azure_3_Tier_AppGateway_Healthy_Backend_72" src="https://github.com/user-attachments/assets/86474019-b50e-4750-9e5e-ba34f7c652e3" />
+
+<img width="821" height="347" alt="Azure_3_Tier_AzureDB_73" src="https://github.com/user-attachments/assets/dabfcccd-9efb-4118-a7b5-c976b6d3ac88" />
+
+<img width="375" height="371" alt="Azure_3_Tier_AzureDB_74" src="https://github.com/user-attachments/assets/f42daea2-9587-4df0-816a-fe6a2d2df2d9" />
+
+<img width="371" height="398" alt="Azure_3_Tier_AzureDB_75" src="https://github.com/user-attachments/assets/c7bd2776-67cd-47dd-bd86-c6d3d20c5c81" />
+
+<img width="363" height="296" alt="Azure_3_Tier_AzureDB_76" src="https://github.com/user-attachments/assets/efd8f16b-ad33-46d4-9e5e-271dd407547a" />
+
+<img width="374" height="167" alt="Azure_3_Tier_AzureDB_77" src="https://github.com/user-attachments/assets/088de40c-e592-4106-9f99-8a529f468b08" />
+
+<img width="363" height="160" alt="Azure_3_Tier_AzureDB_78" src="https://github.com/user-attachments/assets/ffa64199-ad65-41c9-8219-392dac92d6f9" />
+
+<img width="528" height="409" alt="Azure_3_Tier_AzureDB_79" src="https://github.com/user-attachments/assets/c9102e14-2700-4ad6-b5c7-a65af5a02bbd" />
+
+<img width="956" height="238" alt="Azure_3_Tier_DBSubnet_NSG_80" src="https://github.com/user-attachments/assets/46fbd953-7a0c-445a-8a7d-91acf5ce3c08" />
+
+<img width="941" height="233" alt="Azure_3_Tier_DBSubnet_NSG_81" src="https://github.com/user-attachments/assets/1e70b322-4bcf-40ec-b18c-3c975aa10b39" />
+
+<img width="950" height="342" alt="Azure_3_Tier_AppGateway_Healthy_Backend_82" src="https://github.com/user-attachments/assets/fe143c9b-72aa-4af3-a3c6-e3e4482950c2" />
+
+<img width="811" height="470" alt="Azure_3_Tier_DB_connectivity_83" src="https://github.com/user-attachments/assets/9e393542-a27a-48ce-91b2-91c6223b01f0" />
+
+<img width="956" height="356" alt="Azure_3_Tier_AppGateway_Healthy_Backend_5000_84" src="https://github.com/user-attachments/assets/cca36b5d-1d47-4359-974d-8ab72d570b5c" />
+
+<img width="778" height="373" alt="Azure_3_Tier_AppGateway_IP_Browser_Connect_85" src="https://github.com/user-attachments/assets/be940e6d-7de2-41dc-bab2-a82927f58b41" />
+
+<img width="839" height="497" alt="Azure_3_Tier_app_py_86" src="https://github.com/user-attachments/assets/2b1f31fe-d4ea-4bb4-805d-7e983c5ea080" />
+
+<img width="662" height="361" alt="Azure_3_Tier_DB_Connect_87" src="https://github.com/user-attachments/assets/b4e2f8e8-5ec0-44ee-9c01-4cd71a40e44b" />
+
+<img width="761" height="416" alt="Azure_3_Tier_DB_Connect_88" src="https://github.com/user-attachments/assets/ed8d47d5-1a3d-42bf-98cb-797fc46afd54" />
+
