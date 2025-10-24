@@ -5,16 +5,6 @@
 
 ---
 
-## ✅ Prerequisites
-
-- Azure subscription Owner/Contributor permissions  
-- Azure Portal access + Azure CLI installed (optional)  
-- Basic understanding of VNets, subnets, NSGs, and PaaS DB services  
-- Local SSH key pair (or generate in portal)  
-- Replace placeholders like `<rg>`, `<region>`, `<vnetCidr>`, `<appSubnetCidr>`, `<dbSubnetCidr>`, `<appvm-ip>`, `<db-admin>`, `<db-pass>`.
-
----
-
 ## 🗂 Table of Contents
 
 1. [Architecture](#1-architecture)  
