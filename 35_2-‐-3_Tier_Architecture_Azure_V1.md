@@ -213,6 +213,192 @@ curl http://localhost
 <img width="837" height="464" alt="Azure_3_Tier_AppVM_index_html_25" src="https://github.com/user-attachments/assets/6381f6f5-6e18-499f-b522-e6d3ba840853" />
 
 
+---
+
+## One‑time DB Table Creation (db_connection.py)
+
+Create `/var/www/html/db_connection.py`:
+
+```python
+# /var/www/html/db_connection.py
+import psycopg2
+from psycopg2 import extensions
+
+PG_HOST = "testdb12.postgres.database.azure.com"
+PG_ADMIN_DB = "postgres"        # always exists
+PG_TARGET_DB = "testdb"         # the DB you want to use
+PG_USER = "azureuser"
+PG_PASS = "xxxxxxxxxxxxxxx"
+PG_PORT = 5432
+
+def exec_sql(dbname, sql, params=None, fetch=False, autocommit=False):
+    conn = psycopg2.connect(
+        host=PG_HOST, dbname=dbname, user=PG_USER, password=PG_PASS, port=PG_PORT
+    )
+    if autocommit:
+        # Required for CREATE DATABASE
+        conn.set_isolation_level(extensions.ISOLATION_LEVEL_AUTOCOMMIT)
+
+    cur = conn.cursor()
+    cur.execute(sql, params or ())
+    rows = cur.fetchall() if fetch else None
+
+    if not autocommit:
+        conn.commit()
+
+    cur.close()
+    conn.close()
+    return rows
+
+# 1) Does target DB exist?
+exists = exec_sql(
+    PG_ADMIN_DB,
+    "SELECT 1 FROM pg_database WHERE datname = %s;",
+    (PG_TARGET_DB,),
+    fetch=True,
+)
+
+# 2) Create DB if missing (autocommit required)
+if not exists:
+    exec_sql(PG_ADMIN_DB, f'CREATE DATABASE "{PG_TARGET_DB}";', autocommit=True)
+    print(f"Database '{PG_TARGET_DB}' created.")
+else:
+    print(f"Database '{PG_TARGET_DB}' already exists.")
+
+# 3) Ensure table exists in target DB
+exec_sql(
+    PG_TARGET_DB,
+    """
+    CREATE TABLE IF NOT EXISTS users (
+        id   SERIAL PRIMARY KEY,
+        name VARCHAR(100) NOT NULL,
+        age  INT NOT NULL
+    );
+    """,
+)
+print("Table 'users' is ready.")
+
+```
+
+Run it:
+
+```bash
+cd /var/www/html
+python db_connection.py
+# Output: Table created successfully.
+```
+
+## Build the Web UI (index.html)
+
+Create `/var/www/html/index.html`:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Database Entry</title>
+  <style>
+    body { background-color:#0074D9; color:#fff; font-family:Arial, sans-serif; }
+    .container { margin:100px auto; width:300px; padding:20px; background:rgba(0,0,0,0.2); border-radius:8px; }
+    input,button { width:100%; margin:8px 0; padding:8px; border-radius:4px; border:none; }
+    button { background:#001f3f; color:#fff; cursor:pointer; }
+    button:hover { background:#005fa3; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Enter Data</h2>
+    <form action="/insert" method="post">
+      <input type="text" name="name" placeholder="Name" required>
+      <input type="number" name="age" placeholder="Age" required>
+      <button type="submit">Submit</button>
+    </form>
+    <form action="/view" method="get">
+      <button type="submit">View Data</button>
+    </form>
+  </div>
+</body>
+</html>
+```
+
+---
+
+## Flask App (app.py)
+
+Create `/var/www/html/app.py`:
+
+```python
+# /var/www/html/app.py
+from flask import Flask, render_template, request, redirect, url_for
+import psycopg2
+import psycopg2.extras
+
+# --- DB settings (use private FQDN; DNS resolves inside your VNet) ---
+PG_HOST = "testdb12.postgres.database.azure.com"  # your private FQDN
+PG_DB   = "testdb"
+PG_USER = "azureuser"
+PG_PASS = "Opccompute@2025"
+PG_PORT = 5432
+# ---------------------------------------------------------------------
+
+app = Flask(__name__, template_folder="/var/www/html")
+
+def get_conn():
+    return psycopg2.connect(
+        host=PG_HOST, dbname=PG_DB, user=PG_USER, password=PG_PASS, port=PG_PORT
+    )
+
+@app.route("/", methods=["GET"])
+def home():
+    # just render the form
+    return render_template("index.html")
+
+@app.route("/insert", methods=["POST"])
+def insert():
+    name = request.form.get("name")
+    age  = request.form.get("age")
+    message = ""
+    try:
+        conn = get_conn()
+        cur  = conn.cursor()
+        cur.execute("INSERT INTO users (name, age) VALUES (%s, %s)", (name, age))
+        conn.commit()
+        message = "Data submitted successfully."
+    except Exception as e:
+        message = f"Error: {e}"
+    finally:
+        try:
+            cur.close(); conn.close()
+        except Exception:
+            pass
+    # Re-render with message
+    return render_template("index.html", message=message)
+
+@app.route("/view", methods=["GET"])
+def view():
+    rows = []
+    try:
+        conn = get_conn()
+        cur  = conn.cursor()
+        cur.execute("SELECT id, name, age FROM users ORDER BY id DESC")
+        rows = cur.fetchall()
+    except Exception as e:
+        return render_template("index.html", message=f"Error: {e}")
+    finally:
+        try:
+            cur.close(); conn.close()
+        except Exception:
+            pass
+    return render_template("index.html", rows=rows)
+
+if __name__ == "__main__":
+    # App Gateway will forward to this port (match your backend setting)
+    app.run(host="0.0.0.0", port=5000)
+```bash
+
+```
+
+
 🌐 NSG Update for AppSubnet
 
 - Update AppSubnet NSG — allow inbound TCP 80 from AppGatewaySubnet (172.16.10.0/24).
