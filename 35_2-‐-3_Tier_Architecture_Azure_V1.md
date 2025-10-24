@@ -6,6 +6,9 @@
 
 ## **Architecture Diagram**
 
+[3_tier_azure.drawio](https://github.com/user-attachments/files/23130620/3_tier_azure.drawio)
+
+
 ---
 
 ## **What is the source OCI architecture?**
