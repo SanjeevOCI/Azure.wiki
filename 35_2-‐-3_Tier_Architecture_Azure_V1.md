@@ -1,6 +1,10 @@
-# 🧭 Step 0: Define Source and Destination
+# Azure 3-Tier Architecture — App Gateway (Web) + App VM + Database
 
-## **Step 0.1 – What is the source OCI architecture?**
+**Goal:** Deploy a production-style **3-tier** app on Azure with **Application Gateway (L7) in Web tier**, a **Linux App VM** hosting a simple Flask app in the App tier, and a **database** in the DB tier (choose **Azure Database for PostgreSQL Flexible Server** or **Azure SQL**). Validate end-to-end traffic through App Gateway → App VM → DB.
+
+---
+
+## **What is the source OCI architecture?**
 
 We are migrating an existing **3-Tier architecture** from **Oracle Cloud Infrastructure (OCI)** to Azure.
 
@@ -17,14 +21,14 @@ This serves as the reference point for our migration to Azure.
 
 ---
 
-## **Step 0.2 – What is the destination Azure architecture?**
+## **What is the destination Azure architecture?**
 
 Our **target architecture on Azure** mirrors the OCI 3-Tier layout with Azure specifics (notably a **dedicated subnet** for Application Gateway):
 
 - **Spoke VNet:** `172.16.0.0/16`  
-- **Web Subnet:** `172.16.1.0/24` — optional WebVM  
-- **App Subnet:** `172.16.2.0/24` — private AppVM  
-- **DB Subnet:** `172.16.3.0/24` — delegated/private endpoint for Oracle Autonomous DB  
+- **Spoke_Web_Subnet:** `172.16.1.0/24` — optional WebVM  
+- **Spoke_App_Subnet:** `172.16.2.0/24` — private AppVM  
+- **Spoke_DB_Subnet:** `172.16.3.0/24` — delegated/private endpoint for Oracle Autonomous DB  
 - **AppGatewaySubnet:** `172.16.10.0/24` — dedicated subnet for Application Gateway (required)
 
 **Traffic flow:**  
@@ -61,7 +65,7 @@ Maintain a simple **Excel or table** to track service mapping and progress:
 | Compute Instance (WebVM)     | WebVM                                 | ✅ Yes                      |
 | Custom Image / Clone         | Managed Image → AppVM                | ✅ Yes                      |
 | Load Balancer                | Application Gateway (L7)             | ✅ Yes                      |
-| Autonomous Database          | Oracle Autonomous DB on Azure        | ⏳ Next Step                |
+| Autonomous Database          | Due to Cost, utilizing native services in Azure        | ⏳ Next Step                |
 | Bastion / Jump Host          | Azure Bastion / SSH hop via WebVM    | Optional                    |
 
 ⚠️ The **OCI side will typically have more services** initially; the Azure mapping will gradually fill as the lab progresses. This gives a clear **“source vs implemented”** snapshot at any point.
