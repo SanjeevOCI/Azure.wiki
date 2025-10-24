@@ -4,6 +4,10 @@
 
 ---
 
+## **Architecture Diagram**
+
+---
+
 ## **What is the source OCI architecture?**
 
 We are migrating an existing **3-Tier architecture** from **Oracle Cloud Infrastructure (OCI)** to Azure.
@@ -36,7 +40,7 @@ Application Gateway → AppVM (App Subnet) → Autonomous DB (DB Subnet)
 
 ---
 
-## **Step 0.3 – What is your mind map of services?**
+## **What is the mind map of services?**
 
 Before building, visualize the overall solution:
 
@@ -51,7 +55,7 @@ This **mind map** clarifies what’s being built and why at each step.
 
 ---
 
-## **Step 0.4 – OCI vs Azure Services Mapping**
+## **OCI vs Azure Services Mapping**
 
 Maintain a simple **Excel or table** to track service mapping and progress:
 
@@ -65,7 +69,7 @@ Maintain a simple **Excel or table** to track service mapping and progress:
 | Compute Instance (WebVM)     | WebVM                                 | ✅ Yes                      |
 | Custom Image / Clone         | Managed Image → AppVM                | ✅ Yes                      |
 | Load Balancer                | Application Gateway (L7)             | ✅ Yes                      |
-| Autonomous Database          | Due to Cost, utilizing native services in Azure        | ⏳ Next Step                |
+| Autonomous Database          | Due to Cost, utilizing native services in Azure        | ✅ Yes                |
 | Bastion / Jump Host          | Azure Bastion / SSH hop via WebVM    | Optional                    |
 
 ⚠️ The **OCI side will typically have more services** initially; the Azure mapping will gradually fill as the lab progresses. This gives a clear **“source vs implemented”** snapshot at any point.
@@ -79,7 +83,7 @@ Maintain a simple **Excel or table** to track service mapping and progress:
 3. Fill in:  
    - **Subscription:** select your subscription  
    - **Resource Group:** e.g., `3_Tier_RG`  
-   - **Region:** e.g., `East US`  
+   - **Region:** e.g., `East US 2`  
 4. Click **Review + Create**, then **Create**.
 
 📷 *Refer to Screenshot:*  
@@ -93,10 +97,11 @@ Maintain a simple **Excel or table** to track service mapping and progress:
 2. Fill in:  
    - **Name:** `Spoke_VNet`  
    - **Address space:** `172.16.0.0/16`  
-3. Under **Subnets**, create three subnets:  
+3. Under **Subnets**, create four subnets:  
    - **Spoke_Web_Subnet:** `172.16.1.0/24`  
    - **Spoke_App_Subnet:** `172.16.2.0/24`  
    - **Spoke_DB_Subnet:** `172.16.3.0/24`  
+   - **Spoke_AppGateway_Subnet:** `172.16.4.0/24` 
 4. **Create**.
 
 📷 *Refer to Screenshot:*  
@@ -125,15 +130,22 @@ Maintain a simple **Excel or table** to track service mapping and progress:
 
 ---
 
-## Configure WebVM (Install Apache)
+## Configure WebVM
 
 ```bash
 sudo dnf install -y httpd
 sudo systemctl enable httpd
 sudo systemctl start httpd
 sudo systemctl status httpd
+sudo dnf install -y python3-pip
+sudo pip3 install flask psycopg2-binary
+python3 --version
+pip3 --version
+pip3 show flask
+pip3 show psycopg2-binary
 sudo firewall-cmd --permanent --add-service=http
 sudo firewall-cmd --permanent --add-service=https
+sudo firewall-cmd --add-port=5000/tcp --permanent
 sudo firewall-cmd --reload
 curl http://localhost
 sudo netstat -plan | grep -i 80
@@ -162,14 +174,20 @@ sudo netstat -plan | grep -i 80
 
 ---
 
-## 🔹 Step 4: Create AppVM using Custom Image
+## 🔹 Step 4: Create Custom Image using fully configured WebVM
 
-- Create a **Managed Image** from WebVM.  
+<img width="881" height="228" alt="Azure_3_Tier_Latest_Custom_Image_98" src="https://github.com/user-attachments/assets/1badc113-1a90-4a5a-aa2a-4f3df90d4be3" />
+
+
+---
+
+## 🔹 Step 5: Create AppVM using Custom Image
+
 - Deploy **AppVM** in **Spoke_App_Subnet** with **no public IP**.  
 - SSH from **WebVM → AppVM**:
 
 ```bash
-ssh azureadmin@172.16.2.4
+ssh azureadmin@172.16.2.5
 ```
 
 ## 📷 Refer to Screenshots
@@ -205,7 +223,7 @@ curl http://localhost
 <img width="938" height="227" alt="Azure_3_Tier_Allow_port80_fromAppGatewaySubnet_42" src="https://github.com/user-attachments/assets/9bf83c86-2945-4394-a796-a88bbfbe87ae" />
 
 
-🔹 Step 5: Create Application Gateway
+🔹 Step 6: Create Application Gateway
 
 🌍 Public IP for Application Gateway
 
