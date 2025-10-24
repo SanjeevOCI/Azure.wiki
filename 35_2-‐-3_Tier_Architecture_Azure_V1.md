@@ -337,7 +337,7 @@ import psycopg2.extras
 PG_HOST = "testdb12.postgres.database.azure.com"  # your private FQDN
 PG_DB   = "testdb"
 PG_USER = "azureuser"
-PG_PASS = "Opccompute@2025"
+PG_PASS = "xxxxxxxxxxx"
 PG_PORT = 5432
 # ---------------------------------------------------------------------
 
@@ -408,8 +408,9 @@ if __name__ == "__main__":
 
 <img width="938" height="227" alt="Azure_3_Tier_Allow_port80_fromAppGatewaySubnet_42" src="https://github.com/user-attachments/assets/9bf83c86-2945-4394-a796-a88bbfbe87ae" />
 
+---
 
-🔹 Step 6: Create Application Gateway
+## 🔹 Step 6: Create Application Gateway
 
 🌍 Public IP for Application Gateway
 
@@ -426,7 +427,7 @@ if __name__ == "__main__":
 
 - Create HTTP settings and Health Probe (path / or /index.html).
 
-- Configure Listener on port 80.
+- Configure Listener on port 5000.
 
 - Create a Routing Rule mapping Listener → Backend Pool.
 
