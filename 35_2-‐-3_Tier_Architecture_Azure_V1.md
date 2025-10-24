@@ -6,8 +6,7 @@
 
 ## **Architecture Diagram**
 
-[3_tier_azure.drawio](https://github.com/user-attachments/files/23130620/3_tier_azure.drawio)
-
+<img width="399" height="310" alt="Azure_3_Tier_3_Tier_Architecture_99" src="https://github.com/user-attachments/assets/133bfb93-6152-4215-aedc-14dcf725b2e7" />
 
 ---
 
