@@ -1,4 +1,10 @@
-**Objective :- Send data from an Azure VM to Azure Blob Storage** (an alternative to using Storage Gateway/SGW):
+# Send Data to Azure Blob Storage from VM (Alternative to Storage Gateway)
+
+## Objective
+
+This lab demonstrates how to **send data from an Azure Virtual Machine to Azure Blob Storage** using **AzCopy and SAS authentication**, without using **Azure Storage Gateway**.
+
+This approach is lightweight, secure, and ideal for **direct VM-to-Blob data transfer scenarios**.
 
 ---
 
