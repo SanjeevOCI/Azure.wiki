@@ -1,4 +1,4 @@
-# OCI–Azure Interconnect: End-to-End Private Connectivity
+# OCI–Azure Interconnect: Building Secure End-to-End Private Connectivity
 
 ## 🧭 Objective
 Establish a **private, high-speed connection between OCI and Azure** using OCI FastConnect and Azure ExpressRoute.
